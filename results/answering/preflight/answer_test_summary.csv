@@ -1,0 +1,10 @@
+﻿split,policy,question_type,expected_questions,completed_questions,complete,answer_em,answer_f1,partial_em_completed_only,partial_f1_completed_only,usage_reported_questions,total_input_tokens,total_cached_input_tokens,total_output_tokens
+test,primary,all,150,0,False,,,,,0,0,0,0
+test,primary,bridge,114,0,False,,,,,0,0,0,0
+test,primary,comparison,36,0,False,,,,,0,0,0,0
+test,bm25_top5,all,150,0,False,,,,,0,0,0,0
+test,bm25_top5,bridge,114,0,False,,,,,0,0,0,0
+test,bm25_top5,comparison,36,0,False,,,,,0,0,0,0
+test,dense_top5,all,150,0,False,,,,,0,0,0,0
+test,dense_top5,bridge,114,0,False,,,,,0,0,0,0
+test,dense_top5,comparison,36,0,False,,,,,0,0,0,0

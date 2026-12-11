@@ -1,0 +1,22 @@
+{
+  "question_id": "5a77321355429972597f1493",
+  "dataset_index": 359,
+  "selected_indices": [
+    8,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "75b23aeedd11239302324358ef2c7f99abb839a182d91336d951e06efcec97a1",
+  "request_fingerprint": "aa94e56c0c8ce20f313b4a366bbe525259ff048e57b147d4501a590d099f3867",
+  "status": "completed",
+  "answer": "The Agronomist",
+  "raw_output_text": "{\"answer\": \"The Agronomist\"}",
+  "response_id": "resp_8fdceb15cdb05f25",
+  "input_tokens": 192,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

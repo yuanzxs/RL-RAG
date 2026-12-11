@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7744555542994aec3b725b",
+  "dataset_index": 136,
+  "selected_indices": [
+    4,
+    1,
+    3,
+    5,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "03676d746b6fd4c1350f3ed5d44903c30ac1bd2c83335d9847fc05456f3023b9",
+  "request_fingerprint": "addab9ebb664987672ebf2610721ef9b283a0b77d3fffbdc12df0a882e76f250",
+  "status": "completed",
+  "answer": "Elkmont, Tennessee",
+  "raw_output_text": "{\"answer\": \"Elkmont, Tennessee\"}",
+  "response_id": "resp_aa0b575e1aa86607",
+  "input_tokens": 598,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

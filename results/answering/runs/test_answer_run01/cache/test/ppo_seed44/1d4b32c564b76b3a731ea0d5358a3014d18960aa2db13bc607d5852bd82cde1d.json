@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae588cb55429960a22e0300",
+  "dataset_index": 316,
+  "selected_indices": [
+    2,
+    0,
+    7,
+    4,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "e042b49015bdc37b80e3cb55e4c185366054dc47686311f2b3b69be1ee106f63",
+  "request_fingerprint": "1d4b32c564b76b3a731ea0d5358a3014d18960aa2db13bc607d5852bd82cde1d",
+  "status": "completed",
+  "answer": "Chaerophyllum",
+  "raw_output_text": "{\"answer\": \"Chaerophyllum\"}",
+  "response_id": "resp_903224465bd69652",
+  "input_tokens": 842,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

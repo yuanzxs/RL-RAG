@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab3c0d255429969a97a81ad",
+  "dataset_index": 64,
+  "selected_indices": [
+    8,
+    3,
+    4,
+    6,
+    5
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "37922d84ced45d4c56da083246dc9cc57270451fded9a168c0abeea6ff8099a1",
+  "request_fingerprint": "66c312dcc11b6b3b94d28ba15f487bb3e1bb7040c72720a5f8ade7ea01d804c7",
+  "status": "completed",
+  "answer": "San Bernardino County",
+  "raw_output_text": "{\"answer\":\"San Bernardino County\"}",
+  "response_id": "resp_06d6b5f289165074016b17bcccf2a887d0a8db7811e3451a85",
+  "input_tokens": 600,
+  "cached_input_tokens": 0,
+  "output_tokens": 18
+}

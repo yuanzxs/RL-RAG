@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac25fa955429951e9e6858c",
+  "dataset_index": 298,
+  "selected_indices": [
+    0,
+    3,
+    2,
+    9,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "12725d5ad6151cc5453cbd91ecaae40dd445f640331043e05c3d2f9f53842f59",
+  "request_fingerprint": "d51746b5be7b53502ba805df9d51bd2be68bb58f593c3ed2ede71554a82816a3",
+  "status": "completed",
+  "answer": "car design",
+  "raw_output_text": "{\"answer\": \"car design\"}",
+  "response_id": "resp_84ff3065f1625dd0",
+  "input_tokens": 798,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

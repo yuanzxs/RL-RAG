@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae2d8fb55429928c42394fa",
+  "dataset_index": 36,
+  "selected_indices": [
+    7,
+    2,
+    3,
+    8,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "0ea7fad954d1fa478de8d68c8e212886e84f19022897698aecf172d23fcf5fce",
+  "request_fingerprint": "77d106b7912242ec6c402e1ef2db55da28fb324e41d25a2891ee41965d427f07",
+  "status": "completed",
+  "answer": "Robins Air Force Base",
+  "raw_output_text": "{\"answer\": \"Robins Air Force Base\"}",
+  "response_id": "resp_9333ed8cff6054e6",
+  "input_tokens": 452,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

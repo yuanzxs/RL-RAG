@@ -1,0 +1,25 @@
+{
+  "question_id": "5a8f44135542992414482a24",
+  "dataset_index": 54,
+  "selected_indices": [
+    8,
+    7,
+    6,
+    0,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "2a6d480895c61a9ded096b5fe3b2747220b4f6e81a03d509cb0347c4259d50cc",
+  "request_fingerprint": "f0984409a3e8a17ec2b1dada864dc813ef22adfeb990d27ecdf081c54769fe65",
+  "status": "completed",
+  "answer": "Sedgwick",
+  "raw_output_text": "{\"answer\": \"Sedgwick\"}",
+  "response_id": "resp_b339fa1a8e2bd652",
+  "input_tokens": 582,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae7bdc05542993210983f29",
+  "dataset_index": 43,
+  "selected_indices": [
+    2,
+    3,
+    8,
+    7,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "a7fc4a97a66f290875224ddf0542ce3511b37e51c576faf92a9e172ade1f178b",
+  "request_fingerprint": "e01d72907e9a823c1819427a35239b28e34ba93cfe4b6771f3c61d095ee1a146",
+  "status": "completed",
+  "answer": "Alpine climate and landscapes",
+  "raw_output_text": "{\"answer\": \"Alpine climate and landscapes\"}",
+  "response_id": "resp_a96c24166e375139",
+  "input_tokens": 434,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

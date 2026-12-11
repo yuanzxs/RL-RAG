@@ -1,0 +1,25 @@
+{
+  "question_id": "5a89dca8554299669944a5dd",
+  "dataset_index": 367,
+  "selected_indices": [
+    0,
+    9,
+    6,
+    7,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "a31d363dbbe87122940bb1a2bec8d8ebb0fdb3255d8d88505e9a303c81c6332a",
+  "request_fingerprint": "8a170416268f9ba0cc85a77244b4f354e406e1452703bb82d99c69b4549fcdb4",
+  "status": "completed",
+  "answer": "Latka",
+  "raw_output_text": "{\"answer\": \"Latka\"}",
+  "response_id": "resp_b87c59cf7728f7f5",
+  "input_tokens": 702,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

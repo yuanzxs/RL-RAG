@@ -1,0 +1,25 @@
+{
+  "question_id": "5a80f4c2554299260e20a1da",
+  "dataset_index": 213,
+  "selected_indices": [
+    2,
+    0,
+    6,
+    3,
+    7
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "edc355d9b2ea6e34e31693d2f443d3bfcc186ff6358c4f888d3fe6ea5df4229d",
+  "request_fingerprint": "22998334854c99d25e1d190dc0c48ab6a42c4bd3596773954acedb0dde78afef",
+  "status": "completed",
+  "answer": "Big Mamie",
+  "raw_output_text": "{\"answer\": \"Big Mamie\"}",
+  "response_id": "resp_9ab88a4c78306da3",
+  "input_tokens": 691,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

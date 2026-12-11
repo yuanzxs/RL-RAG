@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae629215542995703ce8b34",
+  "dataset_index": 361,
+  "selected_indices": [
+    9,
+    6,
+    1,
+    4,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "b1dc2b499eb492af5ff6332eddfbb526df6aae3fa0553cb55cc135eae7e31bd5",
+  "request_fingerprint": "a05a48e5a39d5dbf888535847ea2a70a4ca66231e2a13650d6d927c12476a6c7",
+  "status": "completed",
+  "answer": "Adelaide",
+  "raw_output_text": "{\"answer\": \"Adelaide\"}",
+  "response_id": "resp_a0c7966d86f88a3f",
+  "input_tokens": 536,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

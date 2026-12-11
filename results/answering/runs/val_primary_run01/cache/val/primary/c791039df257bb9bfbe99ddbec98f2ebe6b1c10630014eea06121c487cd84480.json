@@ -1,0 +1,25 @@
+{
+  "question_id": "5add787a5542990dbb2f7e55",
+  "dataset_index": 374,
+  "selected_indices": [
+    5,
+    0,
+    8,
+    9,
+    3
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "4388eeaadb9d64ae2a5db6bd509dcd344ffa6b158d0ef61c92711c335e6a74ac",
+  "request_fingerprint": "c791039df257bb9bfbe99ddbec98f2ebe6b1c10630014eea06121c487cd84480",
+  "status": "completed",
+  "answer": "Australia",
+  "raw_output_text": "{\"answer\":\"Australia\"}",
+  "response_id": "resp_06fe69eeb1621032016b17bcd749e887d0b39b0445ed24fd63",
+  "input_tokens": 590,
+  "cached_input_tokens": 0,
+  "output_tokens": 16
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "5a8cf064554299585d9e3775",
+  "dataset_index": 401,
+  "selected_indices": [
+    1,
+    2,
+    6,
+    7,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "4f6533f871ea230fc1b9b67bab5ced4a4bebc16ec17e21686c7ad52fd3141163",
+  "request_fingerprint": "a0fc89de064a7d72f166271000aba130985d71fbd3c876d892d69a2234fc4fa4",
+  "status": "completed",
+  "answer": "board games",
+  "raw_output_text": "{\"answer\": \"board games\"}",
+  "response_id": "resp_9db58d3d689fafbb",
+  "input_tokens": 422,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

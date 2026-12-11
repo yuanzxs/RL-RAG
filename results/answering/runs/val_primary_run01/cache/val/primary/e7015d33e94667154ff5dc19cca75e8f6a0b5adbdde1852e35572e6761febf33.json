@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae208885542997283cd233d",
+  "dataset_index": 481,
+  "selected_indices": [
+    1,
+    7,
+    3,
+    5,
+    6
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "eca577c0c2990a4ea2e1e598e6fa1753cbc7cb2d83bbd485775b4da9f0cf4fff",
+  "request_fingerprint": "e7015d33e94667154ff5dc19cca75e8f6a0b5adbdde1852e35572e6761febf33",
+  "status": "completed",
+  "answer": "Al Pacino and Michelle Pfeiffer",
+  "raw_output_text": "{\"answer\":\"Al Pacino and Michelle Pfeiffer\"}",
+  "response_id": "resp_0cc292549687b0ba016b17bcdcb78c87d088d4b7b112b35fb8",
+  "input_tokens": 484,
+  "cached_input_tokens": 0,
+  "output_tokens": 22
+}

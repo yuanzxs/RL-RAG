@@ -1,0 +1,25 @@
+{
+  "question_id": "5a85ee635542994775f606b4",
+  "dataset_index": 333,
+  "selected_indices": [
+    9,
+    0,
+    3,
+    6,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "b39e7fa34a8823e30ed92785f6d556f8f29cb44d6887b88b63b01a36e6ae0a48",
+  "request_fingerprint": "afb97538f7b820f98ed150d287114220a4258ae400ab2059550cfb8c18759ae0",
+  "status": "completed",
+  "answer": "Waterton Lake",
+  "raw_output_text": "{\"answer\": \"Waterton Lake\"}",
+  "response_id": "resp_a4f54a9a2d6dfa9c",
+  "input_tokens": 656,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

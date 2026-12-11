@@ -1,0 +1,25 @@
+{
+  "question_id": "5a8b515e55429971feec46bb",
+  "dataset_index": 25,
+  "selected_indices": [
+    7,
+    3,
+    0,
+    2,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "fbe4e2095eb1210d8618f81eeb29346a09fb2cabdda9296db8af72dbd7f13a50",
+  "request_fingerprint": "0ac8359e68ec3f920f1a5e4fa0651545807bd0d5e6845e7656738f51ed071291",
+  "status": "completed",
+  "answer": "Red Dead Redemption",
+  "raw_output_text": "{\"answer\": \"Red Dead Redemption\"}",
+  "response_id": "resp_bb02f023132d5434",
+  "input_tokens": 720,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

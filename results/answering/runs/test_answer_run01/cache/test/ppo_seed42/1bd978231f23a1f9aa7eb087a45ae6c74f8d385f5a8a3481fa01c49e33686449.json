@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7568805542992db9473658",
+  "dataset_index": 203,
+  "selected_indices": [
+    4,
+    3,
+    1,
+    2,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d96b0418689f1417fd47a40fba0ce5887df0a6dc42eff37f885a57b668433b40",
+  "request_fingerprint": "1bd978231f23a1f9aa7eb087a45ae6c74f8d385f5a8a3481fa01c49e33686449",
+  "status": "completed",
+  "answer": "Antonio Lippi",
+  "raw_output_text": "{\"answer\": \"Antonio Lippi\"}",
+  "response_id": "resp_8e8dae8edf872908",
+  "input_tokens": 717,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

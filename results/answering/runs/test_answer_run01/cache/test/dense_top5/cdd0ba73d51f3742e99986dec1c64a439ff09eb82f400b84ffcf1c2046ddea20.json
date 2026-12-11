@@ -1,0 +1,25 @@
+{
+  "question_id": "5a73f2035542993a88ae2ea8",
+  "dataset_index": 262,
+  "selected_indices": [
+    4,
+    6,
+    2,
+    0,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "9e397dca2f72cca5d586b1e76f057cb855f1ec66ab4009aeb6071aea0a10a621",
+  "request_fingerprint": "cdd0ba73d51f3742e99986dec1c64a439ff09eb82f400b84ffcf1c2046ddea20",
+  "status": "completed",
+  "answer": "Blue (Da Ba Dee)",
+  "raw_output_text": "{\"answer\": \"Blue (Da Ba Dee)\"}",
+  "response_id": "resp_ad9fd042dd9c1656",
+  "input_tokens": 714,
+  "cached_input_tokens": 0,
+  "output_tokens": 12
+}

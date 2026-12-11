@@ -1,0 +1,113 @@
+{
+  "encoder_fingerprint": "82da37b5db369663492f18a96aa87aadb474edcd4294c7d66d25b74385e35bde",
+  "observation_size": 1943,
+  "dtype": "float32",
+  "range": [
+    -1.0,
+    1.0
+  ],
+  "fields": [
+    {
+      "name": "question_embedding",
+      "start": 0,
+      "stop_exclusive": 384,
+      "normalization": "L2-normalized cache vector; mean for read evidence"
+    },
+    {
+      "name": "mean_read_embedding",
+      "start": 384,
+      "stop_exclusive": 768,
+      "normalization": "L2-normalized cache vector; mean for read evidence"
+    },
+    {
+      "name": "next_bm25_embedding",
+      "start": 768,
+      "stop_exclusive": 1152,
+      "normalization": "L2-normalized cache vector; mean for read evidence"
+    },
+    {
+      "name": "next_dense_embedding",
+      "start": 1152,
+      "stop_exclusive": 1536,
+      "normalization": "L2-normalized cache vector; mean for read evidence"
+    },
+    {
+      "name": "next_expansion_embedding",
+      "start": 1536,
+      "stop_exclusive": 1920,
+      "normalization": "L2-normalized cache vector; mean for read evidence"
+    },
+    {
+      "name": "bm25_next_over_first",
+      "start": 1920,
+      "stop_exclusive": 1921,
+      "normalization": "next original BM25 score / first BM25 score"
+    },
+    {
+      "name": "dense_next_cosine",
+      "start": 1921,
+      "stop_exclusive": 1922,
+      "normalization": "cached cosine score, already in [-1, 1]"
+    },
+    {
+      "name": "expanded_bm25_squashed",
+      "start": 1922,
+      "stop_exclusive": 1923,
+      "normalization": "max(expanded score, 0) / (1 + max(score, 0))"
+    },
+    {
+      "name": "read_fraction",
+      "start": 1923,
+      "stop_exclusive": 1924,
+      "normalization": "number of read documents / max_docs"
+    },
+    {
+      "name": "remaining_fraction",
+      "start": 1924,
+      "stop_exclusive": 1925,
+      "normalization": "remaining document slots / max_docs"
+    },
+    {
+      "name": "candidate_fraction",
+      "start": 1925,
+      "stop_exclusive": 1926,
+      "normalization": "candidate count / max_candidates"
+    },
+    {
+      "name": "read_word_tokens_scaled",
+      "start": 1926,
+      "stop_exclusive": 1927,
+      "normalization": "min(read regex-word count / 1024, 1)"
+    },
+    {
+      "name": "query_word_tokens_scaled",
+      "start": 1927,
+      "stop_exclusive": 1928,
+      "normalization": "min(current query regex-word count / 64, 1)"
+    },
+    {
+      "name": "expansion_keyword_fraction",
+      "start": 1928,
+      "stop_exclusive": 1929,
+      "normalization": "number of expansion keywords / 2"
+    },
+    {
+      "name": "read_candidate_mask",
+      "start": 1929,
+      "stop_exclusive": 1939,
+      "normalization": "1 if the candidate has been read, otherwise 0; padded with 0"
+    },
+    {
+      "name": "previous_action_one_hot",
+      "start": 1939,
+      "stop_exclusive": 1943,
+      "normalization": "one-hot action 0/1/2/3; all zero immediately after reset"
+    }
+  ],
+  "normalization_fit": "fixed constants only; no statistics fitted on any split",
+  "label_perturbation_questions_checked": 20,
+  "answer_or_support_labels_in_observation": false,
+  "test_split_loaded": false,
+  "validation_reset_observation_min": -0.24308626353740692,
+  "validation_reset_observation_max": 1.0
+}

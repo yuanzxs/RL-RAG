@@ -1,0 +1,6 @@
+﻿policy,k,threshold,questions,mean_support_recall,complete_hit_rate,mean_selected_docs,mean_retrieved_word_tokens
+fixed_bm25,3,,4000,0.73575,0.50925,2.998,265.48875
+evidence_expansion,3,,4000,0.810625,0.66825,2.998,259.538
+fixed_bm25,5,,4000,0.841,0.69625,4.99125,464.24575
+evidence_expansion,5,,4000,0.889875,0.79875,4.99125,463.952
+rule_stop,,0.5,4000,0.7205,0.46075,3.0285,271.661

@@ -1,0 +1,25 @@
+{
+  "question_id": "5abb66c05542992ccd8e7f3e",
+  "dataset_index": 373,
+  "selected_indices": [
+    1,
+    4,
+    6,
+    0,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "6a8fc8fcfeda4b4ef7d9d06bf2db3e2af2158ae378f13c89a9258d15926eb3e7",
+  "request_fingerprint": "aded116eef5350d89a5078aa8df2fccaa25d38b068cb0ce4c9d731a65e89540c",
+  "status": "completed",
+  "answer": "spot-fixing",
+  "raw_output_text": "{\"answer\": \"spot-fixing\"}",
+  "response_id": "resp_be32ee8b9931b888",
+  "input_tokens": 686,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

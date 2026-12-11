@@ -1,0 +1,25 @@
+{
+  "question_id": "5adf0ae45542992d7e9f9286",
+  "dataset_index": 480,
+  "selected_indices": [
+    8,
+    9,
+    2,
+    7,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "0d27dae37275277e573d228f0ca6a9ba5cff6c5626a01606e94ec7b7a98f06cf",
+  "request_fingerprint": "5bd394e595c8a3f87bbff54b5ced304701f83946be98b69c96d28b1affd76d3e",
+  "status": "completed",
+  "answer": "Rabba Main Kya Karoon",
+  "raw_output_text": "{\"answer\": \"Rabba Main Kya Karoon\"}",
+  "response_id": "resp_be520e595542fc6d",
+  "input_tokens": 798,
+  "cached_input_tokens": 0,
+  "output_tokens": 13
+}

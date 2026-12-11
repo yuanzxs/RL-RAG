@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac325495542995ef918c12e",
+  "dataset_index": 310,
+  "selected_indices": [
+    9,
+    3,
+    5,
+    4,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "789a514670468cc9dd46adc3b58fa4ee8c662bac12cbfa94273537e1b25c80ce",
+  "request_fingerprint": "c0c6fc8fcb54a20be836cd9b092d236a8600c15d2f8b1d0873156be291cd031c",
+  "status": "completed",
+  "answer": "Ashanti Region",
+  "raw_output_text": "{\"answer\": \"Ashanti Region\"}",
+  "response_id": "resp_b952f5c4e3377d96",
+  "input_tokens": 919,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

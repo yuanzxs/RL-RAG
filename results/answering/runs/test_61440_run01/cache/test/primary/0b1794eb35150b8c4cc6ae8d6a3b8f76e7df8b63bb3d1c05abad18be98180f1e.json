@@ -1,0 +1,25 @@
+{
+  "question_id": "5a888d535542997e5c09a617",
+  "dataset_index": 56,
+  "selected_indices": [
+    8,
+    1,
+    0,
+    5,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3bec5424c0184fcf9a94173e669ddd5e5bdf141b3794f57e9564cf78ae7d0d33",
+  "request_fingerprint": "0b1794eb35150b8c4cc6ae8d6a3b8f76e7df8b63bb3d1c05abad18be98180f1e",
+  "status": "completed",
+  "answer": "Cheshire County",
+  "raw_output_text": "{\"answer\": \"Cheshire County\"}",
+  "response_id": "resp_94ed2096333daafd",
+  "input_tokens": 884,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

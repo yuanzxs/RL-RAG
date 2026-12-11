@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae1b1aa5542997283cd223f",
+  "dataset_index": 363,
+  "selected_indices": [
+    3,
+    0,
+    6,
+    9,
+    7
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "977b9c15485ab466d1fe92e52cabd34512ecf2ad8867af80ef4129cfb3618dc8",
+  "request_fingerprint": "1e719c7ef106d83147f24a77f585321efa62ad04400c69b110a466ed9d17effe",
+  "status": "completed",
+  "answer": "Los Angeles Lakers",
+  "raw_output_text": "{\"answer\": \"Los Angeles Lakers\"}",
+  "response_id": "resp_bc4fda27ea396b73",
+  "input_tokens": 1037,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

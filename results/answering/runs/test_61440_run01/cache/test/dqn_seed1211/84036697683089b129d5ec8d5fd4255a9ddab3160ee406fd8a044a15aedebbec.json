@@ -1,0 +1,24 @@
+{
+  "question_id": "5a8db348554299068b959dc2",
+  "dataset_index": 202,
+  "selected_indices": [
+    5,
+    6,
+    9,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "86f9109d4126c10a3836f34ceac91b0ac00f747a09ead1aeac14fd7e7eea435e",
+  "request_fingerprint": "84036697683089b129d5ec8d5fd4255a9ddab3160ee406fd8a044a15aedebbec",
+  "status": "completed",
+  "answer": "Universal Music Group",
+  "raw_output_text": "{\"answer\": \"Universal Music Group\"}",
+  "response_id": "resp_8c716f9057357ec7",
+  "input_tokens": 417,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

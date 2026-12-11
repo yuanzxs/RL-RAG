@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae4bbf05542995ad6573e32",
+  "dataset_index": 429,
+  "selected_indices": [
+    9,
+    8,
+    5,
+    4,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "e7c4ff7da35a98b288a567b56000a0f505afa0d1d8727075daac7e44c4ca7faf",
+  "request_fingerprint": "5c6d914354aa2870b1bf168e1c025ca83ce6e05a89a295cbed1746d0cac12da6",
+  "status": "completed",
+  "answer": "People v. Turner",
+  "raw_output_text": "{\"answer\": \"People v. Turner\"}",
+  "response_id": "resp_813aea6ae0134491",
+  "input_tokens": 710,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

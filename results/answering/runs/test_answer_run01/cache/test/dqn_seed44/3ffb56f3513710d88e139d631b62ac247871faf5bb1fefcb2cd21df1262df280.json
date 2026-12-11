@@ -1,0 +1,24 @@
+{
+  "question_id": "5ae2eb7f55429928c423955b",
+  "dataset_index": 473,
+  "selected_indices": [
+    4,
+    9,
+    0,
+    5
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "0477d2a43d99f94f993418a45ec993eeba583b00d241dce88539c2d24c0d7d43",
+  "request_fingerprint": "3ffb56f3513710d88e139d631b62ac247871faf5bb1fefcb2cd21df1262df280",
+  "status": "completed",
+  "answer": "Dave Malloy",
+  "raw_output_text": "{\"answer\": \"Dave Malloy\"}",
+  "response_id": "resp_82209d67da3dd76b",
+  "input_tokens": 1098,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

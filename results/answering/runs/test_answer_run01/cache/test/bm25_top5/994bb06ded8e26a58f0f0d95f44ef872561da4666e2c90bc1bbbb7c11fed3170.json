@@ -1,0 +1,25 @@
+{
+  "question_id": "5a84f5195542994c784dda9d",
+  "dataset_index": 404,
+  "selected_indices": [
+    4,
+    8,
+    6,
+    9,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d42e1945151c4cc037f3d08b42af5e0e3ae575d9e3a5165298bfb93cd0521865",
+  "request_fingerprint": "994bb06ded8e26a58f0f0d95f44ef872561da4666e2c90bc1bbbb7c11fed3170",
+  "status": "completed",
+  "answer": "Ron Dermer",
+  "raw_output_text": "{\"answer\": \"Ron Dermer\"}",
+  "response_id": "resp_91d5afbe3b5441fb",
+  "input_tokens": 523,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

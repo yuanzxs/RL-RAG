@@ -1,0 +1,24 @@
+{
+  "question_id": "5a8db348554299068b959dc2",
+  "dataset_index": 202,
+  "selected_indices": [
+    5,
+    6,
+    8,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "a3501581a0cba65d80af7e6cfe1ae6be18164a2b8673fea8b34ec4389557642b",
+  "request_fingerprint": "c616c11fdf3c3acb04822e8afa602ed084ce37bd6412cd18be5ffb0729e0ccea",
+  "status": "completed",
+  "answer": "Interscope and Mad Love",
+  "raw_output_text": "{\"answer\": \"Interscope and Mad Love\"}",
+  "response_id": "resp_ae3b945b054f2689",
+  "input_tokens": 584,
+  "cached_input_tokens": 0,
+  "output_tokens": 12
+}

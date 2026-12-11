@@ -1,0 +1,24 @@
+{
+  "question_id": "5add61d65542995b365fab21",
+  "dataset_index": 274,
+  "selected_indices": [
+    7,
+    5,
+    6,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "25f72ee53da2801559e419727ba396c1b5a1f5c2c45fe835631c6fa0ce312991",
+  "request_fingerprint": "c36b6f0024ceeb1c66ecea2a604a21415f1dfa4fe417b0c7a8e5c58ea531ce36",
+  "status": "completed",
+  "answer": "World Summit of Nobel Peace Laureates",
+  "raw_output_text": "{\"answer\": \"World Summit of Nobel Peace Laureates\"}",
+  "response_id": "resp_8d564121541f1da6",
+  "input_tokens": 680,
+  "cached_input_tokens": 0,
+  "output_tokens": 13
+}

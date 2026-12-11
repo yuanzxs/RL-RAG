@@ -1,0 +1,23 @@
+{
+  "question_id": "5ae26fad554299495565da6f",
+  "dataset_index": 447,
+  "selected_indices": [
+    5,
+    4,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d844f5e333f69fcd3ee8abdc26dd88a62fb3499e488f43339caa1d58693690dd",
+  "request_fingerprint": "b9690b7ad07549ed11a4183f03d617350d83066899fdb2370843f513ed95d6e0",
+  "status": "completed",
+  "answer": "Russian Ark",
+  "raw_output_text": "{\"answer\": \"Russian Ark\"}",
+  "response_id": "resp_b45afab9f8949338",
+  "input_tokens": 346,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

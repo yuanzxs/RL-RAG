@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae3d67f5542992f92d8238f",
+  "dataset_index": 406,
+  "selected_indices": [
+    1,
+    3,
+    0,
+    9,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "041f61c4e74f330641b2f36bb9eb6bf76603b7b22930d89d4417ad3ed078094e",
+  "request_fingerprint": "c1e6536056adeacb45ed8d9b7e53572d68086b0355a48ce762e23f94d66bd374",
+  "status": "completed",
+  "answer": "University of Tennessee",
+  "raw_output_text": "{\"answer\": \"University of Tennessee\"}",
+  "response_id": "resp_825c68c222091726",
+  "input_tokens": 716,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

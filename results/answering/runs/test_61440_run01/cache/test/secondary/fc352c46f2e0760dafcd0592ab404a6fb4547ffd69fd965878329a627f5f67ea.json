@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac373195542995ef918c199",
+  "dataset_index": 294,
+  "selected_indices": [
+    6,
+    1,
+    0,
+    3,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "2b3a4c51351deea17446a0e15b8c0f0367a668e92481e513efe11fb2b97a759a",
+  "request_fingerprint": "fc352c46f2e0760dafcd0592ab404a6fb4547ffd69fd965878329a627f5f67ea",
+  "status": "completed",
+  "answer": "the Bronx, New York",
+  "raw_output_text": "{\"answer\": \"the Bronx, New York\"}",
+  "response_id": "resp_bca5554b4870091e",
+  "input_tokens": 1296,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

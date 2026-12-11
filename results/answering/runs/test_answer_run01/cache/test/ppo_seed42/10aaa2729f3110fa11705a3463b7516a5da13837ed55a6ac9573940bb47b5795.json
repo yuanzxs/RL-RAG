@@ -1,0 +1,25 @@
+{
+  "question_id": "5a8b78775542997f31a41d3d",
+  "dataset_index": 66,
+  "selected_indices": [
+    3,
+    7,
+    1,
+    0,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "53d3d614c69d9c8949bf704b346b2002ea09f1dea85571f1eb748e1f9247fecc",
+  "request_fingerprint": "10aaa2729f3110fa11705a3463b7516a5da13837ed55a6ac9573940bb47b5795",
+  "status": "completed",
+  "answer": "Peshwa (Prime Minister)",
+  "raw_output_text": "{\"answer\": \"Peshwa (Prime Minister)\"}",
+  "response_id": "resp_8d4452b859760b46",
+  "input_tokens": 1022,
+  "cached_input_tokens": 0,
+  "output_tokens": 13
+}

@@ -1,0 +1,24 @@
+{
+  "question_id": "5abbfa8f55429965836003cc",
+  "dataset_index": 177,
+  "selected_indices": [
+    1,
+    6,
+    9,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "4ed857a39f9d0e8f04fc0b7523a88f372417fae895ad70cf3d37e7be739a5e12",
+  "request_fingerprint": "cad3584cee6fa4d2f5db767c9d1cbb0f2931bef3f77988a2d87bd02b7c755579",
+  "status": "completed",
+  "answer": "Regional League North",
+  "raw_output_text": "{\"answer\": \"Regional League North\"}",
+  "response_id": "resp_9bee3db256571996",
+  "input_tokens": 779,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

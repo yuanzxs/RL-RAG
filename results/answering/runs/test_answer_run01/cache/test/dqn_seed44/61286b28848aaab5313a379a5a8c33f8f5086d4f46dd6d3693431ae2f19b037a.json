@@ -1,0 +1,24 @@
+{
+  "question_id": "5ae207a65542994d89d5b317",
+  "dataset_index": 137,
+  "selected_indices": [
+    0,
+    7,
+    6,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3a830e63d10438a1da9d3786f1a4142a47245b1c507bfe8d8a9522e9a36f4a54",
+  "request_fingerprint": "61286b28848aaab5313a379a5a8c33f8f5086d4f46dd6d3693431ae2f19b037a",
+  "status": "completed",
+  "answer": "Lavatera",
+  "raw_output_text": "{\"answer\": \"Lavatera\"}",
+  "response_id": "resp_98e8acd6d47ff063",
+  "input_tokens": 662,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

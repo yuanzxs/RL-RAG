@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab313e455429976abd1bc55",
+  "dataset_index": 99,
+  "selected_indices": [
+    0,
+    1,
+    2,
+    7,
+    5
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "87fc3db9e4d346bbf5479a2d6f6cd5c1b4ea3758f222ed4cae61e4622fcf084c",
+  "request_fingerprint": "a628a4dcd4193ea6f6721bac19d825f0418d10ff6e68bf893a0a684937eb4825",
+  "status": "completed",
+  "answer": "Film director",
+  "raw_output_text": "{\"answer\":\"Film director\"}",
+  "response_id": "resp_08be25005f50d77e016b17bcce7ac487d0947f1af9c2696f28",
+  "input_tokens": 684,
+  "cached_input_tokens": 0,
+  "output_tokens": 17
+}

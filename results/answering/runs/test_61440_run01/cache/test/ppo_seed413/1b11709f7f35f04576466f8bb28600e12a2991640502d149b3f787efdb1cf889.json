@@ -1,0 +1,25 @@
+{
+  "question_id": "5a81456855429938b614231e",
+  "dataset_index": 312,
+  "selected_indices": [
+    6,
+    2,
+    1,
+    9,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "ef412a0e1e864c1a3d3358a332e6279b16e67c2085f1edb4e3c9e37c079f3277",
+  "request_fingerprint": "1b11709f7f35f04576466f8bb28600e12a2991640502d149b3f787efdb1cf889",
+  "status": "completed",
+  "answer": "Old Dominion University",
+  "raw_output_text": "{\"answer\": \"Old Dominion University\"}",
+  "response_id": "resp_99fe2cd90c482023",
+  "input_tokens": 637,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

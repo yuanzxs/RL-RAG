@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab3c0d255429969a97a81ad",
+  "dataset_index": 64,
+  "selected_indices": [
+    8,
+    3,
+    4,
+    6,
+    5
+  ],
+  "provider": "deepseek",
+  "api_style": "responses",
+  "model": "deepseek-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3a2c5633d3b18757484cad0fe7d7eae68aff4091687a5498e3fca7f68aa8fbeb",
+  "request_fingerprint": "515994e23e1c1d6c1fff819ef7370ffe29dfcc4a3fc3970b2969e3261d9c6707",
+  "status": "completed",
+  "answer": "San Bernardino County",
+  "raw_output_text": "{\"answer\": \"San Bernardino County\"}",
+  "response_id": "24805da2-20f9-4252-850a-b756fa5c3d12",
+  "input_tokens": 619,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

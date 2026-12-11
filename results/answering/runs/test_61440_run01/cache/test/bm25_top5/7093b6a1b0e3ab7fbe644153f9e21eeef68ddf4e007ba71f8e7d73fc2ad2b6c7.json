@@ -1,0 +1,25 @@
+{
+  "question_id": "5a84b5ac5542991dd0999da4",
+  "dataset_index": 407,
+  "selected_indices": [
+    9,
+    8,
+    1,
+    7,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "9481e9084a1fdbd7c3a9a5a0b14195b6e80649a26d7f76fd4af76021c80853d2",
+  "request_fingerprint": "7093b6a1b0e3ab7fbe644153f9e21eeef68ddf4e007ba71f8e7d73fc2ad2b6c7",
+  "status": "completed",
+  "answer": "American Bulldog",
+  "raw_output_text": "{\"answer\": \"American Bulldog\"}",
+  "response_id": "resp_bce67415892b69a8",
+  "input_tokens": 931,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

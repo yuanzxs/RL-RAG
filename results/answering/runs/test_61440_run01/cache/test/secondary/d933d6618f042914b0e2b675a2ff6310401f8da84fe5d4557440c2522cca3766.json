@@ -1,0 +1,25 @@
+{
+  "question_id": "5a83d7d05542992ef85e237a",
+  "dataset_index": 4,
+  "selected_indices": [
+    1,
+    3,
+    9,
+    7,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d87de44dedbd2ba4d6668cb03939c008655c50fd489d64ed0fe8b739eef7a75f",
+  "request_fingerprint": "d933d6618f042914b0e2b675a2ff6310401f8da84fe5d4557440c2522cca3766",
+  "status": "completed",
+  "answer": "Statue of Liberty",
+  "raw_output_text": "{\"answer\": \"Statue of Liberty\"}",
+  "response_id": "resp_b5dfec25f032be5f",
+  "input_tokens": 711,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

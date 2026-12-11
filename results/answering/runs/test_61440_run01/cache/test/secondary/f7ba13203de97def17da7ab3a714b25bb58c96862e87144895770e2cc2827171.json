@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae2d8fb55429928c42394fa",
+  "dataset_index": 36,
+  "selected_indices": [
+    7,
+    2,
+    5,
+    4,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "a7d75ba17a10e217e17b5e13904708fc6a71097d31f47e5850ffa533e61b7481",
+  "request_fingerprint": "f7ba13203de97def17da7ab3a714b25bb58c96862e87144895770e2cc2827171",
+  "status": "completed",
+  "answer": "Brig Gen Augustine Warner Robins",
+  "raw_output_text": "{\"answer\": \"Brig Gen Augustine Warner Robins\"}",
+  "response_id": "resp_b1a1382954df5683",
+  "input_tokens": 466,
+  "cached_input_tokens": 0,
+  "output_tokens": 13
+}

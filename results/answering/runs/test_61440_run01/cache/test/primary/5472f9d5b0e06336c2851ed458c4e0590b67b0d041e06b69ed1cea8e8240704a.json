@@ -1,0 +1,25 @@
+{
+  "question_id": "5ade24e35542992fa25da6e6",
+  "dataset_index": 424,
+  "selected_indices": [
+    4,
+    3,
+    5,
+    7,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3209aed0a4d1150539b7681dd3d008b8b0949100f4ce4b46569aeb04df0a2c01",
+  "request_fingerprint": "5472f9d5b0e06336c2851ed458c4e0590b67b0d041e06b69ed1cea8e8240704a",
+  "status": "completed",
+  "answer": "CBS",
+  "raw_output_text": "{\"answer\": \"CBS\"}",
+  "response_id": "resp_932df02ec3355fcb",
+  "input_tokens": 941,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae40d405542996836b02c28",
+  "dataset_index": 458,
+  "selected_indices": [
+    3,
+    6,
+    7,
+    5,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "41ab4558bb8fcd559107c897a5c020b70fdb8d8f869fa4875be0f22bd359a2b1",
+  "request_fingerprint": "b0acef40ab1ffb76ca6f2fb8d2e47868d0a385a75539d341860794574db07047",
+  "status": "completed",
+  "answer": "North Avenue and First Avenue",
+  "raw_output_text": "{\"answer\": \"North Avenue and First Avenue\"}",
+  "response_id": "resp_bea12161ac3fbd51",
+  "input_tokens": 667,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

@@ -1,0 +1,4 @@
+﻿algorithm,seed,actual_timesteps,cost_lambda,mean_return,complete_hit_rate,mean_support_recall,mean_selected_docs,mean_word_tokens,stop_frequency,immediate_stop_frequency,training_seconds
+ppo,42,61440,0.1,1.220896875,0.898,0.946,4.99,445.704,0.0,0.0,161.859
+ppo,413,61440,0.1,1.20237890625,0.862,0.928,4.62,400.95,0.222,0.002,160.5
+ppo,1211,61440,0.1,1.2270828125,0.892,0.943,4.784,414.508,0.12,0.0,160.859

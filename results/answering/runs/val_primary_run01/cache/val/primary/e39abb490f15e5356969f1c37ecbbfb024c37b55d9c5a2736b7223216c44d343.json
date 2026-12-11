@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7de2d05542991319bc93fe",
+  "dataset_index": 317,
+  "selected_indices": [
+    4,
+    2,
+    9,
+    3,
+    5
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "1552594d082a7fe03c2ad9fc81524cb9b2941cd0833181fffd6c89b5229de9cc",
+  "request_fingerprint": "e39abb490f15e5356969f1c37ecbbfb024c37b55d9c5a2736b7223216c44d343",
+  "status": "completed",
+  "answer": "350 million legal crossings annually",
+  "raw_output_text": "{\"answer\":\"350 million legal crossings annually\"}",
+  "response_id": "resp_0485e664e7f7aa0f016b17bcd15ca487d08ffad7873d335cb9",
+  "input_tokens": 863,
+  "cached_input_tokens": 0,
+  "output_tokens": 20
+}

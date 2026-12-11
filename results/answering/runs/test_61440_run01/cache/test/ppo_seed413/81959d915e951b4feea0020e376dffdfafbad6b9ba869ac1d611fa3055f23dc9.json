@@ -1,0 +1,25 @@
+{
+  "question_id": "5a78f59755429970f5fffdf8",
+  "dataset_index": 34,
+  "selected_indices": [
+    9,
+    5,
+    0,
+    4,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "b5e99077f5c6b3ef71707ae5f3534f48a70b2a2603f57b90467326006151557e",
+  "request_fingerprint": "81959d915e951b4feea0020e376dffdfafbad6b9ba869ac1d611fa3055f23dc9",
+  "status": "completed",
+  "answer": "Michael Monroe",
+  "raw_output_text": "{\"answer\": \"Michael Monroe\"}",
+  "response_id": "resp_9652603af1f5026f",
+  "input_tokens": 611,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

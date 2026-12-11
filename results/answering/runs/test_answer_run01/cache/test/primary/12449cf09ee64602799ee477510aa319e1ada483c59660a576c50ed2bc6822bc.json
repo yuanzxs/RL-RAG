@@ -1,0 +1,25 @@
+{
+  "question_id": "5a8b99c355429950cd6afd28",
+  "dataset_index": 16,
+  "selected_indices": [
+    8,
+    7,
+    2,
+    0,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "c0fd98a6e8af023aa8b74a9f6a04d2052ddec5740e9d99acf981bf0f7d65a3a4",
+  "request_fingerprint": "12449cf09ee64602799ee477510aa319e1ada483c59660a576c50ed2bc6822bc",
+  "status": "completed",
+  "answer": "Columbus",
+  "raw_output_text": "{\"answer\": \"Columbus\"}",
+  "response_id": "resp_8e7e2ff3ff0ca782",
+  "input_tokens": 411,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

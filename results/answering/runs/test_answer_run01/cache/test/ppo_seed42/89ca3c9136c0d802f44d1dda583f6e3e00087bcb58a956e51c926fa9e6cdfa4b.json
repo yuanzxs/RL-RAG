@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab32256554299233954ff22",
+  "dataset_index": 347,
+  "selected_indices": [
+    1,
+    7,
+    5,
+    6,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "7254503380953186a2bff0ce5c145746c4ed77ecd6050e0300d577127d9abb4c",
+  "request_fingerprint": "89ca3c9136c0d802f44d1dda583f6e3e00087bcb58a956e51c926fa9e6cdfa4b",
+  "status": "completed",
+  "answer": "Chief Strategy Officer",
+  "raw_output_text": "{\"answer\": \"Chief Strategy Officer\"}",
+  "response_id": "resp_bed20a4daecdc3e5",
+  "input_tokens": 666,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

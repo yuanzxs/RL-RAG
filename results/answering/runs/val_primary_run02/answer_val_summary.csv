@@ -1,0 +1,4 @@
+﻿split,policy,question_type,expected_questions,completed_questions,complete,answer_em,answer_f1,partial_em_completed_only,partial_f1_completed_only,usage_reported_questions,total_input_tokens,total_cached_input_tokens,total_output_tokens
+val,primary,all,10,10,True,0.6,0.7771428571428571,,,10,7161,0,77
+val,primary,bridge,6,6,True,0.6666666666666666,0.7619047619047619,,,6,4612,0,48
+val,primary,comparison,4,4,True,0.5,0.8,,,4,2549,0,29

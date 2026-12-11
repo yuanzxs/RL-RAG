@@ -1,0 +1,23 @@
+{
+  "question_id": "5ab283d9554299449642c8d8",
+  "dataset_index": 44,
+  "selected_indices": [
+    7,
+    8,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "8b251c44717098720926a1b99ae6d584d8fb39027e66d7c9f63a67e263531856",
+  "request_fingerprint": "64d57dc750fdbf1d1e86df29873f393ca4a6d52c68ebf14b61d5e8fa26a843be",
+  "status": "completed",
+  "answer": "Owensboro, Kentucky, is about 110 miles from Louisville.",
+  "raw_output_text": "{\"answer\": \"Owensboro, Kentucky, is about 110 miles from Louisville.\"}",
+  "response_id": "resp_89c77ddf091c90bf",
+  "input_tokens": 433,
+  "cached_input_tokens": 0,
+  "output_tokens": 20
+}

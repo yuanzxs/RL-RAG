@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae202655542997f29b3c1fb",
+  "dataset_index": 43,
+  "selected_indices": [
+    5,
+    0,
+    7,
+    9,
+    1
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3c0708581f703c7d61dc222150119215860a41f10ba9c27133ae4a3e8b614ec9",
+  "request_fingerprint": "48eda3f48c1e38410a6fa15c7251c72fed2bd7ade08addb2de22aba1c4a7a666",
+  "status": "completed",
+  "answer": "Aldous Huxley",
+  "raw_output_text": "{\"answer\":\"Aldous Huxley\"}",
+  "response_id": "resp_0f3446c520528cc1016b17bcc984a887d0907f22e467d0d593",
+  "input_tokens": 643,
+  "cached_input_tokens": 0,
+  "output_tokens": 21
+}

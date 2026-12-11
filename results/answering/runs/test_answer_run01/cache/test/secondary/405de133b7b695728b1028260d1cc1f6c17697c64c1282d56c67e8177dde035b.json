@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae346365542991a06ce9985",
+  "dataset_index": 224,
+  "selected_indices": [
+    3,
+    7,
+    1,
+    9,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d0ffe86eeefa87e4f3a6c8d4b6851827f25b70a4271fba70d79e923acc96d1e6",
+  "request_fingerprint": "405de133b7b695728b1028260d1cc1f6c17697c64c1282d56c67e8177dde035b",
+  "status": "completed",
+  "answer": "Walt Disney and Ub Iwerks",
+  "raw_output_text": "{\"answer\": \"Walt Disney and Ub Iwerks\"}",
+  "response_id": "resp_99f816fb6df78612",
+  "input_tokens": 734,
+  "cached_input_tokens": 0,
+  "output_tokens": 14
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "5a8c03415542995e66a4752a",
+  "dataset_index": 98,
+  "selected_indices": [
+    9,
+    3,
+    4,
+    2,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "56e7361f40817ea478721f0fda80361f28ff818d55e18e3f7bbc7817a8dd59eb",
+  "request_fingerprint": "b35e6ca3ef3a2de0cd9d160c85e7f0051b0cfe080278b09caf3d94d7ff8a01f8",
+  "status": "completed",
+  "answer": "Grand Duke Konstantin Konstantinovich of Russia",
+  "raw_output_text": "{\"answer\": \"Grand Duke Konstantin Konstantinovich of Russia\"}",
+  "response_id": "resp_abad31efafeea66e",
+  "input_tokens": 677,
+  "cached_input_tokens": 0,
+  "output_tokens": 15
+}

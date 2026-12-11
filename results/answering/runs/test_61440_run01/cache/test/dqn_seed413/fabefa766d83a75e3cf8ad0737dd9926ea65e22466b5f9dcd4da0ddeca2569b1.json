@@ -1,0 +1,22 @@
+{
+  "question_id": "5abbfa8f55429965836003cc",
+  "dataset_index": 177,
+  "selected_indices": [
+    1,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "b338b9764e7874e88439546b6eeff41264d77a27069c868918957f1112a7de1e",
+  "request_fingerprint": "fabefa766d83a75e3cf8ad0737dd9926ea65e22466b5f9dcd4da0ddeca2569b1",
+  "status": "completed",
+  "answer": "Regionalliga Nord",
+  "raw_output_text": "{\"answer\": \"Regionalliga Nord\"}",
+  "response_id": "resp_a8baaf0bdab5cc02",
+  "input_tokens": 283,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

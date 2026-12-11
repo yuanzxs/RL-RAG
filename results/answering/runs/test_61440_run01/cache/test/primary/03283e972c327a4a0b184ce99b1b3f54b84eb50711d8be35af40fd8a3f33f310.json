@@ -1,0 +1,25 @@
+{
+  "question_id": "5a88f180554299206df2b3cc",
+  "dataset_index": 207,
+  "selected_indices": [
+    8,
+    5,
+    6,
+    9,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "ff8ce02b99b081f4b718249133819292a9064acfab8aa0c9fb164903dfb1a73d",
+  "request_fingerprint": "03283e972c327a4a0b184ce99b1b3f54b84eb50711d8be35af40fd8a3f33f310",
+  "status": "completed",
+  "answer": "Unification Church",
+  "raw_output_text": "{\"answer\": \"Unification Church\"}",
+  "response_id": "resp_a3d710467a309af3",
+  "input_tokens": 1300,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

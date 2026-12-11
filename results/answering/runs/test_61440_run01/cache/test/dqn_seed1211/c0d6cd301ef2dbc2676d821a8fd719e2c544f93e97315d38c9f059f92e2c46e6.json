@@ -1,0 +1,23 @@
+{
+  "question_id": "5ae4e29855429908b63264a9",
+  "dataset_index": 362,
+  "selected_indices": [
+    8,
+    3,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "05f76d4a90408115bef80697636340c2328c4dafd66d0b432678b8407a8fb042",
+  "request_fingerprint": "c0d6cd301ef2dbc2676d821a8fd719e2c544f93e97315d38c9f059f92e2c46e6",
+  "status": "completed",
+  "answer": "Culiacán, Sinaloa",
+  "raw_output_text": "{\"answer\": \"Culiacán, Sinaloa\"}",
+  "response_id": "resp_8a6c8164f11c6c29",
+  "input_tokens": 420,
+  "cached_input_tokens": 0,
+  "output_tokens": 14
+}

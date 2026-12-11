@@ -1,0 +1,25 @@
+{
+  "question_id": "5abdd08d5542991f6610604c",
+  "dataset_index": 250,
+  "selected_indices": [
+    6,
+    5,
+    9,
+    3,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "8b51fd6aae5700f0ccae30208cef6370e85996d3d6b5243522cb73a3774febf7",
+  "request_fingerprint": "5592afdb1996963bef0f115d5882b450884f5a646c65c00d9f964cf735f9502e",
+  "status": "completed",
+  "answer": "Guardians of the Galaxy Vol. 2",
+  "raw_output_text": "{\"answer\": \"Guardians of the Galaxy Vol. 2\"}",
+  "response_id": "resp_8740a463f80707ea",
+  "input_tokens": 678,
+  "cached_input_tokens": 0,
+  "output_tokens": 15
+}

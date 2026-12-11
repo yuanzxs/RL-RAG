@@ -1,0 +1,25 @@
+{
+  "question_id": "5a85ee635542994775f606b4",
+  "dataset_index": 333,
+  "selected_indices": [
+    9,
+    5,
+    6,
+    0,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "01a612419c9bc5a31df53a9ad137b58a47aebc32ddaa7c9f4b879e682512e4d6",
+  "request_fingerprint": "10fbc59826d765105771230b16865006a01e65841adf651e5a494187261ea29d",
+  "status": "completed",
+  "answer": "Dal Lake",
+  "raw_output_text": "{\"answer\": \"Dal Lake\"}",
+  "response_id": "resp_8f7f3989c90053ab",
+  "input_tokens": 628,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

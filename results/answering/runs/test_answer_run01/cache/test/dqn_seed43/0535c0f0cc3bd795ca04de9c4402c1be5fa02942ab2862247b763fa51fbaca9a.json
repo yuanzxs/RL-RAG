@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac373195542995ef918c199",
+  "dataset_index": 294,
+  "selected_indices": [
+    6,
+    3,
+    1,
+    0,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d18e50de5514e736ee399d68b1dafbc9e3ac8221195927fffb425499694421a6",
+  "request_fingerprint": "0535c0f0cc3bd795ca04de9c4402c1be5fa02942ab2862247b763fa51fbaca9a",
+  "status": "completed",
+  "answer": "Hoffman Estates, Illinois",
+  "raw_output_text": "{\"answer\": \"Hoffman Estates, Illinois\"}",
+  "response_id": "resp_8d37eb32ce6cab8c",
+  "input_tokens": 1296,
+  "cached_input_tokens": 0,
+  "output_tokens": 13
+}

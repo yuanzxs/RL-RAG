@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac00278554299012d1db56b",
+  "dataset_index": 432,
+  "selected_indices": [
+    5,
+    3,
+    1,
+    6,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "ebbdc74eb6ef211aa729d894daf3304618374a626bdd873f8fb7e74951f6db97",
+  "request_fingerprint": "57246450b02050eb49734ba21217adc5c19fc58a03c14794c7a5a2684e4d8622",
+  "status": "completed",
+  "answer": "film director",
+  "raw_output_text": "{\"answer\": \"film director\"}",
+  "response_id": "resp_86c764c1f5a12ba7",
+  "input_tokens": 714,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab8372255429919ba4e226b",
+  "dataset_index": 380,
+  "selected_indices": [
+    0,
+    4,
+    6,
+    2,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "5a3b5782e5cfd40725381afe539d6d5b432107e32eba36bd034db5e69c511ea6",
+  "request_fingerprint": "1e4d2b91172daa18bc7388b7330baec0d2d9602afe08526378668462afe03870",
+  "status": "completed",
+  "answer": "Fleetwood Mac",
+  "raw_output_text": "{\"answer\": \"Fleetwood Mac\"}",
+  "response_id": "resp_be876cc44ce83891",
+  "input_tokens": 757,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

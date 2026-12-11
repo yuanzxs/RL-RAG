@@ -1,0 +1,49 @@
+{
+  "split": "val",
+  "seed": 42,
+  "cost_lambda": 0.1,
+  "gymnasium_check_env": "passed",
+  "random_policy": {
+    "questions": 500,
+    "mean_support_recall": 0.721,
+    "complete_hit_rate": 0.514,
+    "mean_selected_docs": 2.992,
+    "mean_word_tokens": 262.398,
+    "mean_return": 0.87550078125,
+    "stop_frequency": 0.694
+  },
+  "baselines": {
+    "bm25_top3": {
+      "questions": 500,
+      "mean_support_recall": 0.752,
+      "complete_hit_rate": 0.542,
+      "mean_selected_docs": 2.998,
+      "mean_word_tokens": 267.594,
+      "mean_return": 0.91847109375
+    },
+    "dense_top3": {
+      "questions": 500,
+      "mean_support_recall": 0.71,
+      "complete_hit_rate": 0.47,
+      "mean_selected_docs": 2.998,
+      "mean_word_tokens": 245.996,
+      "mean_return": 0.8489078125
+    },
+    "rule_stop": {
+      "questions": 500,
+      "mean_support_recall": 0.734,
+      "complete_hit_rate": 0.484,
+      "mean_selected_docs": 2.992,
+      "mean_word_tokens": 271.098,
+      "mean_return": 0.87010234375
+    },
+    "expansion_top3": {
+      "questions": 500,
+      "mean_support_recall": 0.83,
+      "complete_hit_rate": 0.702,
+      "mean_selected_docs": 2.998,
+      "mean_word_tokens": 259.346,
+      "mean_return": 1.07969296875
+    }
+  }
+}

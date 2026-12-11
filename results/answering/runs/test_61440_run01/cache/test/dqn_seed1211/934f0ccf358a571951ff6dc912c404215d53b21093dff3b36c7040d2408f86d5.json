@@ -1,0 +1,25 @@
+{
+  "question_id": "5adf0ae45542992d7e9f9286",
+  "dataset_index": 480,
+  "selected_indices": [
+    0,
+    8,
+    6,
+    7,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "6ceb2a766f5925649654f5b0b45c8a8121452016b818f4934bab13523072ad38",
+  "request_fingerprint": "934f0ccf358a571951ff6dc912c404215d53b21093dff3b36c7040d2408f86d5",
+  "status": "completed",
+  "answer": "rural Orissa",
+  "raw_output_text": "{\"answer\": \"rural Orissa\"}",
+  "response_id": "resp_af31e576c4f51386",
+  "input_tokens": 864,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

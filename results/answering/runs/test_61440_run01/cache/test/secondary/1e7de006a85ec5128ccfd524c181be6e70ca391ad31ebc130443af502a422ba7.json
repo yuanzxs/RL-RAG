@@ -1,0 +1,25 @@
+{
+  "question_id": "5a8f44135542992414482a24",
+  "dataset_index": 54,
+  "selected_indices": [
+    4,
+    8,
+    7,
+    6,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "19bfa9171dc0949f747b07e1ddca8e40968a121f8c2bb423ad83659185d00a08",
+  "request_fingerprint": "1e7de006a85ec5128ccfd524c181be6e70ca391ad31ebc130443af502a422ba7",
+  "status": "completed",
+  "answer": "Sedgwick County",
+  "raw_output_text": "{\"answer\": \"Sedgwick County\"}",
+  "response_id": "resp_824144cbd31e673e",
+  "input_tokens": 582,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

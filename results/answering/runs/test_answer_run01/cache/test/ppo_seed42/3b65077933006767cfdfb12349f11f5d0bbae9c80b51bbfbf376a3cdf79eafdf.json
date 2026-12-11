@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae0039555429942ec259be1",
+  "dataset_index": 27,
+  "selected_indices": [
+    4,
+    9,
+    5,
+    8,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "f9db727d3aad7027226405f0b87e2a8f7e469eeaabd40d73c593089e90b641ad",
+  "request_fingerprint": "3b65077933006767cfdfb12349f11f5d0bbae9c80b51bbfbf376a3cdf79eafdf",
+  "status": "completed",
+  "answer": "Chicago",
+  "raw_output_text": "{\"answer\": \"Chicago\"}",
+  "response_id": "resp_bdca2a1a83abe1be",
+  "input_tokens": 744,
+  "cached_input_tokens": 0,
+  "output_tokens": 7
+}

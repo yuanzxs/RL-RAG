@@ -1,0 +1,25 @@
+{
+  "question_id": "5a739323554299623ed4abff",
+  "dataset_index": 305,
+  "selected_indices": [
+    0,
+    2,
+    6,
+    1,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "32068032c5dfbe4256384de093d42f059408ad3bd95b1c11c89b018c2481c61c",
+  "request_fingerprint": "b116e1d0ba1cec3605646fb6303eb8e4a346a6c8f1f6a42f2f39bbc23ed16736",
+  "status": "completed",
+  "answer": "Salmita Mine",
+  "raw_output_text": "{\"answer\": \"Salmita Mine\"}",
+  "response_id": "resp_b62fdbeea9880ba1",
+  "input_tokens": 984,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

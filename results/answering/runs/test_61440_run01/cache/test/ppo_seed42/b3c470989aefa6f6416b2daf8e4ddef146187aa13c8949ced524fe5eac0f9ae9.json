@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae2d8fb55429928c42394fa",
+  "dataset_index": 36,
+  "selected_indices": [
+    7,
+    4,
+    2,
+    3,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d3da122203d85fdbca9b8bd1c8286169c5010d3720c92e83da469ad84a8e192f",
+  "request_fingerprint": "b3c470989aefa6f6416b2daf8e4ddef146187aa13c8949ced524fe5eac0f9ae9",
+  "status": "completed",
+  "answer": "Robins Air Force Base, Georgia",
+  "raw_output_text": "{\"answer\": \"Robins Air Force Base, Georgia\"}",
+  "response_id": "resp_b430f004847a30a8",
+  "input_tokens": 439,
+  "cached_input_tokens": 0,
+  "output_tokens": 13
+}

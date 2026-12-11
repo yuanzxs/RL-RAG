@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab5fddb554299110f2199af",
+  "dataset_index": 223,
+  "selected_indices": [
+    5,
+    8,
+    2,
+    6,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "cab4f89fcc980cf2f07dceefe68613c470de734a7848e2645d8e097405555370",
+  "request_fingerprint": "46bfb07c7bd4e7dcb1247a5eb68accf397fe640a2e5e27ed934dc1cf7486ab7b",
+  "status": "completed",
+  "answer": "Auditorium Theatre in Chicago, Illinois",
+  "raw_output_text": "{\"answer\": \"Auditorium Theatre in Chicago, Illinois\"}",
+  "response_id": "resp_99f54b85098166f6",
+  "input_tokens": 853,
+  "cached_input_tokens": 0,
+  "output_tokens": 14
+}

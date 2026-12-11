@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab2a32f554299706120967b",
+  "dataset_index": 128,
+  "selected_indices": [
+    1,
+    7,
+    4,
+    3,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "2a005e0a4fa4d81fe0efbd0461f95e083a3b28f3fa10cef493d2391f495e471d",
+  "request_fingerprint": "6ea08b37fda9795a5009c29acd93166b9242b3c1e3a98da82437cb99789c5de8",
+  "status": "completed",
+  "answer": "Tel Aviv University",
+  "raw_output_text": "{\"answer\": \"Tel Aviv University\"}",
+  "response_id": "resp_bcc83a49d07ce2da",
+  "input_tokens": 966,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

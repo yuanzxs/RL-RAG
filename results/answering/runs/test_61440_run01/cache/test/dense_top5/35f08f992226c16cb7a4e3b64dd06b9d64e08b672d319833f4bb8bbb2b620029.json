@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab283d9554299449642c8d8",
+  "dataset_index": 44,
+  "selected_indices": [
+    8,
+    2,
+    1,
+    6,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "fa5d20c866685579e2c3e6670d9f8cce515c0399b4a9da3e03566bebec6ded81",
+  "request_fingerprint": "35f08f992226c16cb7a4e3b64dd06b9d64e08b672d319833f4bb8bbb2b620029",
+  "status": "completed",
+  "answer": "Owensboro, Kentucky is approximately 111 miles southwest of Louisville.",
+  "raw_output_text": "{\"answer\": \"Owensboro, Kentucky is approximately 111 miles southwest of Louisville.\"}",
+  "response_id": "resp_aea521d3c8e756b0",
+  "input_tokens": 709,
+  "cached_input_tokens": 0,
+  "output_tokens": 20
+}

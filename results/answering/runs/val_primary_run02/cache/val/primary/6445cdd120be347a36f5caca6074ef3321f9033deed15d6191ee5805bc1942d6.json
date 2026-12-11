@@ -1,0 +1,25 @@
+{
+  "question_id": "5add787a5542990dbb2f7e55",
+  "dataset_index": 374,
+  "selected_indices": [
+    5,
+    0,
+    8,
+    9,
+    3
+  ],
+  "provider": "deepseek",
+  "api_style": "responses",
+  "model": "deepseek-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "5f257d3b73f20b5347f72afca15de49d205b5ebeb7a47c484f7ee12b31599dae",
+  "request_fingerprint": "6445cdd120be347a36f5caca6074ef3321f9033deed15d6191ee5805bc1942d6",
+  "status": "completed",
+  "answer": "Australia",
+  "raw_output_text": "{\"answer\": \"Australia\"}",
+  "response_id": "8fba8eef-266c-494e-bec8-865c9d7f5b12",
+  "input_tokens": 604,
+  "cached_input_tokens": 0,
+  "output_tokens": 6
+}

@@ -1,0 +1,23 @@
+{
+  "question_id": "5a8d9de2554299068b959d62",
+  "dataset_index": 272,
+  "selected_indices": [
+    2,
+    9,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "80a9601e0f822472df5164fffd945164b94ad649975b90c9bb14b3c492626de6",
+  "request_fingerprint": "1863ff586c64b982b5ac25edb3c829e1f95a41e9c418e32642740430252c420f",
+  "status": "completed",
+  "answer": "mathematician",
+  "raw_output_text": "{\"answer\": \"mathematician\"}",
+  "response_id": "resp_9205449690dbeb7d",
+  "input_tokens": 442,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

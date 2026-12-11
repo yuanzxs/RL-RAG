@@ -1,0 +1,64 @@
+{
+  "pilot_step_count": 5000,
+  "pilot_first_checkpoint_return_100": 1.1777578125000001,
+  "pilot_last_checkpoint_return_100": 1.24773046875,
+  "pilot_first_checkpoint_docs_100": 4.97,
+  "pilot_last_checkpoint_docs_100": 4.62,
+  "full_validation_final_model": {
+    "questions": 500,
+    "mean_support_recall": 0.923,
+    "complete_hit_rate": 0.85,
+    "mean_selected_docs": 4.67,
+    "mean_word_tokens": 401.696,
+    "mean_return": 1.1910875,
+    "stop_frequency": 0.23,
+    "immediate_stop_frequency": 0.0,
+    "action_counts": [
+      442,
+      693,
+      700,
+      115
+    ],
+    "action_fractions": [
+      0.22666666666666666,
+      0.3553846153846154,
+      0.358974358974359,
+      0.05897435897435897
+    ]
+  },
+  "reward_components": {
+    "mean_support_bonus": 0.923,
+    "mean_retrieval_cost": 0.1569125,
+    "mean_terminal_bonus": 0.425
+  },
+  "full_budget_fraction": 0.766,
+  "immediate_stop_collapse": false,
+  "always_read_five_collapse": false,
+  "baselines_at_five_documents": {
+    "bm25_top5": {
+      "questions": 500,
+      "mean_support_recall": 0.852,
+      "complete_hit_rate": 0.716,
+      "mean_selected_docs": 4.99,
+      "mean_word_tokens": 465.356,
+      "mean_return": 1.0282203125
+    },
+    "dense_top5": {
+      "questions": 500,
+      "mean_support_recall": 0.827,
+      "complete_hit_rate": 0.672,
+      "mean_selected_docs": 4.99,
+      "mean_word_tokens": 428.752,
+      "mean_return": 0.99551875
+    },
+    "expansion_top5": {
+      "questions": 500,
+      "mean_support_recall": 0.908,
+      "complete_hit_rate": 0.834,
+      "mean_selected_docs": 4.99,
+      "mean_word_tokens": 463.832,
+      "mean_return": 1.143815625
+    }
+  },
+  "interpretation": "No immediate-stop collapse; retrieval remains close to the five-document cap because the support and completion bonuses outweigh a typical single-document cost at lambda=0.1. Keep this provisional coefficient for equal-budget DQN/PPO runs, then sweep it on validation only."
+}

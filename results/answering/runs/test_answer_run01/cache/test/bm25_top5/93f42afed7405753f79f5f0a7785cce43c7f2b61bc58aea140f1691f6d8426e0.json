@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae0968955429924de1b7105",
+  "dataset_index": 448,
+  "selected_indices": [
+    7,
+    1,
+    6,
+    2,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "b52bfc4daae559cfc16ad8f3ebeae478b23e02c48e52d590e72c4168678c34de",
+  "request_fingerprint": "93f42afed7405753f79f5f0a7785cce43c7f2b61bc58aea140f1691f6d8426e0",
+  "status": "completed",
+  "answer": "late 1960s and early 1970s",
+  "raw_output_text": "{\"answer\": \"late 1960s and early 1970s\"}",
+  "response_id": "resp_b8bcfc047ec43d2d",
+  "input_tokens": 1153,
+  "cached_input_tokens": 0,
+  "output_tokens": 17
+}

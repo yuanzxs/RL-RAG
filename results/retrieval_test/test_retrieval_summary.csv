@@ -1,0 +1,7 @@
+﻿policy,model_run,questions,mean_support_recall,complete_hit_rate,mean_selected_docs,mean_word_tokens,mean_return,doc_budget_gap_from_primary,similar_doc_budget_to_primary
+primary,ppo_seed1211_61440steps,500,0.94,0.886,4.738,418.4,1.2195625,0.0,True
+secondary,dqn_seed42_61440steps,500,0.928,0.86,4.228,368.376,1.214103125,-0.5100000000000007,False
+bm25_top5,fixed,500,0.859,0.718,4.982,473.06,1.0332109375,0.24399999999999977,True
+dense_top5,fixed,500,0.831,0.678,4.982,443.45,0.99677734375,0.24399999999999977,True
+expansion_top5,fixed,500,0.903,0.814,4.982,473.768,1.124934375,0.24399999999999977,True
+rule_stop,fixed,500,0.739,0.484,3.088,286.174,0.86921328125,-1.6500000000000004,False

@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab2958a554299449642c911",
+  "dataset_index": 292,
+  "selected_indices": [
+    7,
+    3,
+    5,
+    9,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "8459abee9e1bace3cc830f091d896978c1ce5959f2665fb76c0b7d37fb2de298",
+  "request_fingerprint": "f3223b4efcda8185358f7526382ddbc4851ab15bfe07476a744bf32f59cac756",
+  "status": "completed",
+  "answer": "Alan Tudyk",
+  "raw_output_text": "{\"answer\": \"Alan Tudyk\"}",
+  "response_id": "resp_893e3c1a79827d3b",
+  "input_tokens": 972,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

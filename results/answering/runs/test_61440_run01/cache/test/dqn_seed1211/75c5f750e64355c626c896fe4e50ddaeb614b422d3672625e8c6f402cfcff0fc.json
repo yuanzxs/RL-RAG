@@ -1,0 +1,24 @@
+{
+  "question_id": "5ae3d67f5542992f92d8238f",
+  "dataset_index": 406,
+  "selected_indices": [
+    1,
+    0,
+    8,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "2e701fa6ecd43f6b1addbd88e8713ef31fc134cee4e5baae0e71ff55d5108940",
+  "request_fingerprint": "75c5f750e64355c626c896fe4e50ddaeb614b422d3672625e8c6f402cfcff0fc",
+  "status": "completed",
+  "answer": "Louisiana Tech",
+  "raw_output_text": "{\"answer\": \"Louisiana Tech\"}",
+  "response_id": "resp_86f4b215febc064e",
+  "input_tokens": 497,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

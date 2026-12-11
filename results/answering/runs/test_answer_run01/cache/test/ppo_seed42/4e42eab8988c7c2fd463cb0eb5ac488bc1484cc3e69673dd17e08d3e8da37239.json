@@ -1,0 +1,25 @@
+{
+  "question_id": "5a89e57f5542992e4fca845d",
+  "dataset_index": 192,
+  "selected_indices": [
+    8,
+    4,
+    6,
+    1,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "326eb89c7fd9e420989c2209c4dd103e64c92037ce48d5dbca6d222afb3d0c98",
+  "request_fingerprint": "4e42eab8988c7c2fd463cb0eb5ac488bc1484cc3e69673dd17e08d3e8da37239",
+  "status": "completed",
+  "answer": "Niger–Congo",
+  "raw_output_text": "{\"answer\": \"Niger–Congo\"}",
+  "response_id": "resp_b276a5b6e92db63e",
+  "input_tokens": 655,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

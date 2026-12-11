@@ -1,0 +1,23 @@
+{
+  "question_id": "5ac373195542995ef918c199",
+  "dataset_index": 294,
+  "selected_indices": [
+    6,
+    1,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "d19846e4b5c71b4a78b0bb7ef525b7ffec14cf694798fbeb0f1888e9d6977dbd",
+  "request_fingerprint": "94bf2b65a9826eaa62598f19d1cc432956838cfeb19ccac29c4bbcb1168b29a5",
+  "status": "completed",
+  "answer": "New York",
+  "raw_output_text": "{\"answer\": \"New York\"}",
+  "response_id": "resp_a4729298a046ed32",
+  "input_tokens": 874,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

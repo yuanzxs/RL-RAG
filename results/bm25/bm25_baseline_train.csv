@@ -1,0 +1,4 @@
+k,questions,mean_support_recall,complete_hit_rate,mean_selected_docs
+1,4000,0.41775,0.0,1.0
+3,4000,0.73575,0.50925,2.998
+5,4000,0.841,0.69625,4.99125

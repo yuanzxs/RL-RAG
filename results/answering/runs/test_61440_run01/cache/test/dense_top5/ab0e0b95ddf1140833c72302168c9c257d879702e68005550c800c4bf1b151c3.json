@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7a93115542995eb53be86f",
+  "dataset_index": 276,
+  "selected_indices": [
+    1,
+    5,
+    6,
+    7,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "aca503734cf17637180c435cc8321382d56d7fd344ac4c939a614e14b4bba150",
+  "request_fingerprint": "ab0e0b95ddf1140833c72302168c9c257d879702e68005550c800c4bf1b151c3",
+  "status": "completed",
+  "answer": "",
+  "raw_output_text": "{\"answer\": \"\"}",
+  "response_id": "resp_b2eeb114cac1ca76",
+  "input_tokens": 570,
+  "cached_input_tokens": 0,
+  "output_tokens": 6
+}

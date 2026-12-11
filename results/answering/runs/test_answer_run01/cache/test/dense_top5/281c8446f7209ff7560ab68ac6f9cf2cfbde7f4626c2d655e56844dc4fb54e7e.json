@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae30aa05542992decbdcdd7",
+  "dataset_index": 479,
+  "selected_indices": [
+    9,
+    7,
+    0,
+    5,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "80e15b051ea2d169ddd12f45323c0c3451cd68b098a8f400bff9050751920f3c",
+  "request_fingerprint": "281c8446f7209ff7560ab68ac6f9cf2cfbde7f4626c2d655e56844dc4fb54e7e",
+  "status": "completed",
+  "answer": "Aaron Allston's Strike Force",
+  "raw_output_text": "{\"answer\": \"Aaron Allston's Strike Force\"}",
+  "response_id": "resp_9dbc0fe0e1637352",
+  "input_tokens": 707,
+  "cached_input_tokens": 0,
+  "output_tokens": 12
+}

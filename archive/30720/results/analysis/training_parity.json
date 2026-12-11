@@ -1,0 +1,85 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "environment_steps_per_seed_and_algorithm": 30720,
+  "cost_lambda": 0.1,
+  "feature_fingerprint": "82da37b5db369663492f18a96aa87aadb474edcd4294c7d66d25b74385e35bde",
+  "test_split_used": false,
+  "checks": [
+    {
+      "seed": 42,
+      "environment_steps_each": 30720,
+      "checkpoint_steps": [
+        2048,
+        4096,
+        6144,
+        8192,
+        10240,
+        12288,
+        14336,
+        16384,
+        18432,
+        20480,
+        22528,
+        24576,
+        26624,
+        28672,
+        30720
+      ],
+      "same_feature_fingerprint": true,
+      "same_validation_indices": true,
+      "same_cost_lambda": true
+    },
+    {
+      "seed": 43,
+      "environment_steps_each": 30720,
+      "checkpoint_steps": [
+        2048,
+        4096,
+        6144,
+        8192,
+        10240,
+        12288,
+        14336,
+        16384,
+        18432,
+        20480,
+        22528,
+        24576,
+        26624,
+        28672,
+        30720
+      ],
+      "same_feature_fingerprint": true,
+      "same_validation_indices": true,
+      "same_cost_lambda": true
+    },
+    {
+      "seed": 44,
+      "environment_steps_each": 30720,
+      "checkpoint_steps": [
+        2048,
+        4096,
+        6144,
+        8192,
+        10240,
+        12288,
+        14336,
+        16384,
+        18432,
+        20480,
+        22528,
+        24576,
+        26624,
+        28672,
+        30720
+      ],
+      "same_feature_fingerprint": true,
+      "same_validation_indices": true,
+      "same_cost_lambda": true
+    }
+  ]
+}

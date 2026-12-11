@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae0de1455429924de1b71b4",
+  "dataset_index": 80,
+  "selected_indices": [
+    6,
+    8,
+    2,
+    4,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "8b566a2397ad335b17d83107e74e0b6292f03ee95428b9db6af1d5367b4ce596",
+  "request_fingerprint": "ee7e6aa30b4bbb19b5fc88340b9458a08f2b6cdab43e8798a33e7ddd708db6ad",
+  "status": "completed",
+  "answer": "a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",
+  "raw_output_text": "{\"answer\": \"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring\"}",
+  "response_id": "resp_81fdf31f40643ce0",
+  "input_tokens": 607,
+  "cached_input_tokens": 0,
+  "output_tokens": 26
+}

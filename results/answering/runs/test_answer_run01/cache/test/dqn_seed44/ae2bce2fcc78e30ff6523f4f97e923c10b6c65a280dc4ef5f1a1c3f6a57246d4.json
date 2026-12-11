@@ -1,0 +1,24 @@
+{
+  "question_id": "5a8b78775542997f31a41d3d",
+  "dataset_index": 66,
+  "selected_indices": [
+    3,
+    1,
+    9,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "cd59e71f5f85989fd538ae112b7c74de7c5ab64c9cdb32d93973ae53a104f451",
+  "request_fingerprint": "ae2bce2fcc78e30ff6523f4f97e923c10b6c65a280dc4ef5f1a1c3f6a57246d4",
+  "status": "completed",
+  "answer": "Peshwa",
+  "raw_output_text": "{\"answer\": \"Peshwa\"}",
+  "response_id": "resp_b3a737adff0516a1",
+  "input_tokens": 651,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

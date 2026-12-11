@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7633ad5542992db9473741",
+  "dataset_index": 409,
+  "selected_indices": [
+    1,
+    7,
+    2,
+    0,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "2c89626cbc9943437a5135851e82211076b5b6d79a8a8c2e497e4c8e38462097",
+  "request_fingerprint": "491005fa526e46541e9e4f4e24a1a12bef3523f6e114a6fa0d51dc0b391bdef4",
+  "status": "completed",
+  "answer": "Seven Days Battles",
+  "raw_output_text": "{\"answer\": \"Seven Days Battles\"}",
+  "response_id": "resp_8b657803a6f6e22b",
+  "input_tokens": 709,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

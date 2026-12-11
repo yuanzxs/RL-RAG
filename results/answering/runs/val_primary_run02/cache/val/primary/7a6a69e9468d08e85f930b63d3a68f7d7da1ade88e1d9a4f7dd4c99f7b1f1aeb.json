@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae208885542997283cd233d",
+  "dataset_index": 481,
+  "selected_indices": [
+    1,
+    7,
+    3,
+    5,
+    6
+  ],
+  "provider": "deepseek",
+  "api_style": "responses",
+  "model": "deepseek-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "472ae12334e780d326136c07469846723e6dcc02ec8434d9efde8bd7c8e33672",
+  "request_fingerprint": "7a6a69e9468d08e85f930b63d3a68f7d7da1ade88e1d9a4f7dd4c99f7b1f1aeb",
+  "status": "completed",
+  "answer": "Al Pacino and Michelle Pfeiffer",
+  "raw_output_text": "{\"answer\":\"Al Pacino and Michelle Pfeiffer\"}",
+  "response_id": "1d0c7876-2d8c-43f1-bb1a-45f10accbb7b",
+  "input_tokens": 503,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

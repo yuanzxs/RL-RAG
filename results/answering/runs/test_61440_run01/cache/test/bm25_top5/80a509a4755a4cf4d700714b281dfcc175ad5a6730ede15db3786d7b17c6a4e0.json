@@ -1,0 +1,25 @@
+{
+  "question_id": "5a85e5345542991dd0999ebb",
+  "dataset_index": 289,
+  "selected_indices": [
+    9,
+    1,
+    6,
+    3,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "e03533ac0e7f949d27002a174f5b91a96bf4de4c18915bfb7517aa8a87aac6fb",
+  "request_fingerprint": "80a509a4755a4cf4d700714b281dfcc175ad5a6730ede15db3786d7b17c6a4e0",
+  "status": "completed",
+  "answer": "Hydraulic brake",
+  "raw_output_text": "{\"answer\": \"Hydraulic brake\"}",
+  "response_id": "resp_a8bb5b3b5276a6e5",
+  "input_tokens": 600,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

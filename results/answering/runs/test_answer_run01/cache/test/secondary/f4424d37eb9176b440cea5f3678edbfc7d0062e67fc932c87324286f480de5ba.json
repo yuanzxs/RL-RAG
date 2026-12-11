@@ -1,0 +1,24 @@
+{
+  "question_id": "5a8aff3d55429971feec45df",
+  "dataset_index": 232,
+  "selected_indices": [
+    3,
+    9,
+    0,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "a71e0c798aca47ccfbef7247c1684b11b1294e4183eb35dc8aaa6402cf615f7e",
+  "request_fingerprint": "f4424d37eb9176b440cea5f3678edbfc7d0062e67fc932c87324286f480de5ba",
+  "status": "completed",
+  "answer": "Eric Allan Kramer",
+  "raw_output_text": "{\"answer\": \"Eric Allan Kramer\"}",
+  "response_id": "resp_8651ff75eca56d82",
+  "input_tokens": 604,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

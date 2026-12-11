@@ -1,0 +1,25 @@
+{
+  "question_id": "5a89dca8554299669944a5dd",
+  "dataset_index": 367,
+  "selected_indices": [
+    0,
+    9,
+    6,
+    7,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "864c4faa20f0464eca038b6b4c182328201b1ed26c31392f709f30149869cd3c",
+  "request_fingerprint": "d7d092fb05c7722d5462f0eaac2c74d65e7f244e57c5840a55ad8caed88a1ad6",
+  "status": "completed",
+  "answer": "Latka Gravas",
+  "raw_output_text": "{\"answer\": \"Latka Gravas\"}",
+  "response_id": "resp_9a1297983d937165",
+  "input_tokens": 654,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

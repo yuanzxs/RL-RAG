@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae30aa05542992decbdcdd7",
+  "dataset_index": 479,
+  "selected_indices": [
+    7,
+    9,
+    0,
+    2,
+    5
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "538bea60a2aaca91ce53a97e4788bdccedd3689387617309010278b10bd53dad",
+  "request_fingerprint": "8c201cf0f5a83a4a10c6c4a609eed843499d7ec3881d1b2a7d41dbc513cc425a",
+  "status": "completed",
+  "answer": "Savage Worlds Rifts",
+  "raw_output_text": "{\"answer\": \"Savage Worlds Rifts\"}",
+  "response_id": "resp_bf73d01e35002e47",
+  "input_tokens": 707,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

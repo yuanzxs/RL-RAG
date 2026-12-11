@@ -1,0 +1,25 @@
+{
+  "question_id": "5add64065542995b365fab25",
+  "dataset_index": 31,
+  "selected_indices": [
+    5,
+    2,
+    0,
+    3,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "f7b810152be0f242dbd2c3199139cf45f0c14bd57b2d71aab276010471854136",
+  "request_fingerprint": "f7d29433c270566de3f8408e0ff44a61da7953bb400e03da2195b98b81201855",
+  "status": "completed",
+  "answer": "They are both poets.",
+  "raw_output_text": "{\"answer\": \"They are both poets.\"}",
+  "response_id": "resp_be1bd5c1753f1029",
+  "input_tokens": 630,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

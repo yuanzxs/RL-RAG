@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae0613d5542993d6555eb22",
+  "dataset_index": 436,
+  "selected_indices": [
+    1,
+    8,
+    2,
+    6,
+    5
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "80df7094e0340bd115a129334adbcabc1797bef4a1ef45e2eb545e3a57b2694f",
+  "request_fingerprint": "29d7cd0ad6c2724f03508219b662e5e1fb3415d1b9f6f67e917cef13699299f6",
+  "status": "completed",
+  "answer": "Monticello",
+  "raw_output_text": "{\"answer\": \"Monticello\"}",
+  "response_id": "resp_81df3a61c99321ac",
+  "input_tokens": 1019,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

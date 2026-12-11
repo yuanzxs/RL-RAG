@@ -1,0 +1,25 @@
+{
+  "question_id": "5a739323554299623ed4abff",
+  "dataset_index": 305,
+  "selected_indices": [
+    0,
+    2,
+    6,
+    9,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "61f5ba775d94ed34b946536ee78dee89f443b76846d21e8f995020a60b92de26",
+  "request_fingerprint": "e4cbd2e5eabe3260d08915ee4df52fec2aae6aa534a2abb5b8c4da4aa81e0762",
+  "status": "completed",
+  "answer": "Kanichee Mine",
+  "raw_output_text": "{\"answer\": \"Kanichee Mine\"}",
+  "response_id": "resp_973081a1b6159a9b",
+  "input_tokens": 984,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac25fa955429951e9e6858c",
+  "dataset_index": 298,
+  "selected_indices": [
+    8,
+    0,
+    4,
+    9,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "719b8651d8df025453ad05e93de1000515f809da84b2d0e039d673b3307c52f6",
+  "request_fingerprint": "8c3017e1495825657d51ce6028e97570e2ea2d952796e544ba3dc0df23a4fbcc",
+  "status": "completed",
+  "answer": "the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques",
+  "raw_output_text": "{\"answer\": \"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques\"}",
+  "response_id": "resp_bf029665ac5692aa",
+  "input_tokens": 969,
+  "cached_input_tokens": 0,
+  "output_tokens": 30
+}

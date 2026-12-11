@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7f0be055429930675135fe",
+  "dataset_index": 494,
+  "selected_indices": [
+    6,
+    2,
+    7,
+    3,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "5249024768bb2ed81420f19e8c4f230b3d9122f7a4f6be53442068c819d27fce",
+  "request_fingerprint": "6e87c5fa3403c653db4969bb5ac74c0fdf3dc29e6326f13d30e470043215ba24",
+  "status": "completed",
+  "answer": "Minette Walters",
+  "raw_output_text": "{\"answer\": \"Minette Walters\"}",
+  "response_id": "resp_aa2dbc6dd1c7345a",
+  "input_tokens": 476,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

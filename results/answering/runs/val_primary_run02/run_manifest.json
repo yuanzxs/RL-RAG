@@ -1,0 +1,27 @@
+{
+  "run_id": "val_primary_run02",
+  "split": "val",
+  "provider": "deepseek",
+  "api_style": "responses",
+  "api_host": "api.deepseek.com",
+  "model": "deepseek-flash",
+  "response_format": "json_schema",
+  "max_output_tokens": 128,
+  "reasoning_effort": "none",
+  "temperature": null,
+  "store": false,
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "frozen_question_indices_zero_based": [
+    42,
+    63,
+    98,
+    255,
+    316,
+    355,
+    373,
+    376,
+    419,
+    480
+  ]
+}

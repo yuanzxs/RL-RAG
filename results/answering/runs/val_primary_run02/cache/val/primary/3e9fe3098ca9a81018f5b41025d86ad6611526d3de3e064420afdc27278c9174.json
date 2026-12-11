@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae202655542997f29b3c1fb",
+  "dataset_index": 43,
+  "selected_indices": [
+    5,
+    0,
+    7,
+    9,
+    1
+  ],
+  "provider": "deepseek",
+  "api_style": "responses",
+  "model": "deepseek-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3caded6af74ced39bd9d21383c4d81ff619b4732cf692ce0050aeb9f5e02c4f0",
+  "request_fingerprint": "3e9fe3098ca9a81018f5b41025d86ad6611526d3de3e064420afdc27278c9174",
+  "status": "completed",
+  "answer": "Aldous Huxley",
+  "raw_output_text": "{\"answer\": \"Aldous Huxley\"}",
+  "response_id": "5303957b-a089-464e-be7d-189867976763",
+  "input_tokens": 654,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

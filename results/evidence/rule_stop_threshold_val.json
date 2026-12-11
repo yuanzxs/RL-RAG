@@ -1,0 +1,9 @@
+{
+  "threshold": 0.5,
+  "target_mean_docs": 2.998,
+  "selected_mean_docs": 2.992,
+  "calibration_split": "val",
+  "max_docs": 5,
+  "target_docs": 3,
+  "grid_step": 0.01
+}

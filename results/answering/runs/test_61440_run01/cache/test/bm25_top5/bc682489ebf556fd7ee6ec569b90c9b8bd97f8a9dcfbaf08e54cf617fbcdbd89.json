@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab8634e5542990e739ec8de",
+  "dataset_index": 366,
+  "selected_indices": [
+    8,
+    7,
+    3,
+    0,
+    6
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "4b4d65d9d4a3884660488ff1d8e4ed6faca4fa6f157795c6892e23ab77ec4545",
+  "request_fingerprint": "bc682489ebf556fd7ee6ec569b90c9b8bd97f8a9dcfbaf08e54cf617fbcdbd89",
+  "status": "completed",
+  "answer": "Fama and French's research is period dependent.",
+  "raw_output_text": "{\"answer\": \"Fama and French's research is period dependent.\"}",
+  "response_id": "resp_871d04658fee2376",
+  "input_tokens": 1077,
+  "cached_input_tokens": 0,
+  "output_tokens": 16
+}

@@ -1,0 +1,25 @@
+{
+  "question_id": "5a81456855429938b614231e",
+  "dataset_index": 312,
+  "selected_indices": [
+    6,
+    0,
+    8,
+    1,
+    7
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "a9e53be1c1765889ebe0c3f819e0bc43ae8b52e094edcd54c60c758f67256263",
+  "request_fingerprint": "3cadb46e3fd67b7cdb57235c027017cebaaab4823686d635d600df4cd8cf2d16",
+  "status": "completed",
+  "answer": "Valparaiso University",
+  "raw_output_text": "{\"answer\": \"Valparaiso University\"}",
+  "response_id": "resp_91dfad0cf18677e9",
+  "input_tokens": 647,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

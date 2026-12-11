@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae1b1aa5542997283cd223f",
+  "dataset_index": 363,
+  "selected_indices": [
+    8,
+    4,
+    3,
+    5,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "4420e496e0341eb764539cfe6b61c2edfd58b06d46a14876b49d664c87fd907b",
+  "request_fingerprint": "67f91a5d75c77eea8c8b29546cb797b0fa8f4721b805c2a569922b8750aa8f17",
+  "status": "completed",
+  "answer": "Lakers",
+  "raw_output_text": "{\"answer\": \"Lakers\"}",
+  "response_id": "resp_bcbe7429718cf591",
+  "input_tokens": 1333,
+  "cached_input_tokens": 0,
+  "output_tokens": 8
+}

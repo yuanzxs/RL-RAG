@@ -1,0 +1,2 @@
+﻿timesteps,elapsed_seconds,steps_per_second,exploration_rate,train_episodes,train_mean_return_100,train_mean_docs_100,train_stop_frequency_100,train_immediate_stop_frequency_100,val_questions,val_mean_return,val_complete_hit_rate,val_mean_support_recall,val_mean_selected_docs,val_mean_word_tokens,val_stop_frequency,val_immediate_stop_frequency,val_action_bm25,val_action_dense,val_action_expand,val_action_stop
+1024,1.953,524.322,0.05,425,0.7783671847311779,2.88,0.72,0.3,20,1.13275390625,0.8,0.9,4.9,428.15,0.0,0.0,0.0,1.0,0.0,0.0

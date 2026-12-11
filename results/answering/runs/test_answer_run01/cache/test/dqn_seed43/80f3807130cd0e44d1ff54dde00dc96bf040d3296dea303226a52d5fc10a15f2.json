@@ -1,0 +1,25 @@
+{
+  "question_id": "5a749af055429979e28829b7",
+  "dataset_index": 65,
+  "selected_indices": [
+    4,
+    2,
+    9,
+    3,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "efda3209e2c7b0e26da0741abf9b7f2676ce735dbcbf106310b392b967e0f308",
+  "request_fingerprint": "80f3807130cd0e44d1ff54dde00dc96bf040d3296dea303226a52d5fc10a15f2",
+  "status": "completed",
+  "answer": "The Apple Dumpling Gang",
+  "raw_output_text": "{\"answer\": \"The Apple Dumpling Gang\"}",
+  "response_id": "resp_b0717560d4babff0",
+  "input_tokens": 703,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

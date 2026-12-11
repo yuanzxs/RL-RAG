@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab5b0f75542992aa134a38c",
+  "dataset_index": 87,
+  "selected_indices": [
+    0,
+    8,
+    2,
+    1,
+    7
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "81b51a8adccaf4a79f727cf7fddaf55ed1ee3753e84ff918574c90f90a13eef7",
+  "request_fingerprint": "4d58c57ca9193cbb5f80741212ceea1c8798bcb842798985d1f1984bba747888",
+  "status": "completed",
+  "answer": "Mona Leaves-a",
+  "raw_output_text": "{\"answer\": \"Mona Leaves-a\"}",
+  "response_id": "resp_8e0766e9c8d4b999",
+  "input_tokens": 958,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

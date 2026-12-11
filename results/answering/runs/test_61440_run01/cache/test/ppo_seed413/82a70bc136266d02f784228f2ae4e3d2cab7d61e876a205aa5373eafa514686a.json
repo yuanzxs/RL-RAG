@@ -1,0 +1,22 @@
+{
+  "question_id": "5a736f7c5542991f29ee2e18",
+  "dataset_index": 493,
+  "selected_indices": [
+    2,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "667bc108b93c593a9d20b2e8c44981ff6c414b1f5f3f6661baa1adb2eb850cb7",
+  "request_fingerprint": "82a70bc136266d02f784228f2ae4e3d2cab7d61e876a205aa5373eafa514686a",
+  "status": "completed",
+  "answer": "Cherokee Nation",
+  "raw_output_text": "{\"answer\": \"Cherokee Nation\"}",
+  "response_id": "resp_ae04e2bf07303451",
+  "input_tokens": 259,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

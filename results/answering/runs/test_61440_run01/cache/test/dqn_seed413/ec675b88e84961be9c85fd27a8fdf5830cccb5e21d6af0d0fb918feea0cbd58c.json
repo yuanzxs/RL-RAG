@@ -1,0 +1,23 @@
+{
+  "question_id": "5a8a70ea55429970aeb702e4",
+  "dataset_index": 170,
+  "selected_indices": [
+    7,
+    1,
+    9
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "435415392bc6ebfae5e13ee2e591e581d801e61ed14e9297bca209394f8b25c1",
+  "request_fingerprint": "ec675b88e84961be9c85fd27a8fdf5830cccb5e21d6af0d0fb918feea0cbd58c",
+  "status": "completed",
+  "answer": "National Subscription Television",
+  "raw_output_text": "{\"answer\": \"National Subscription Television\"}",
+  "response_id": "resp_86888b1cb14e0f77",
+  "input_tokens": 509,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

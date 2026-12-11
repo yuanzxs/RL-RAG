@@ -1,0 +1,1201 @@
+﻿dataset_index,question_id,policy,question_type,level,status,answer,gold_answer,em,f1,input_tokens,cached_input_tokens,output_tokens
+4,5a83d7d05542992ef85e237a,primary,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,711,0,10
+16,5a8b99c355429950cd6afd28,primary,bridge,hard,completed,Columbus,Columbus,1.0,1.0,411,0,8
+18,5ae532e955429908b632656f,primary,comparison,hard,completed,yes,Chilopsis,0.0,0.0,685,0,7
+25,5a8b515e55429971feec46bb,primary,bridge,hard,completed,Red Dead Redemption,Red Dead Redemption,1.0,1.0,874,0,10
+27,5ae0039555429942ec259be1,primary,comparison,hard,completed,MetroSource,Chicago,0.0,0.0,744,0,9
+30,5a828c8355429966c78a6a50,primary,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,789,0,7
+31,5add64065542995b365fab25,primary,comparison,hard,completed,They are both poets.,poet and novelist,0.0,0.0,567,0,11
+32,5a8eabf755429917b4a5bdaa,primary,bridge,hard,completed,producer,Bollywood playback singer,0.0,0.0,533,0,8
+34,5a78f59755429970f5fffdf8,primary,comparison,hard,completed,,Michael Monroe,0.0,0.0,700,0,6
+36,5ae2d8fb55429928c42394fa,primary,bridge,hard,completed,Brig Gen Augustine Warner Robins,Brig Gen Augustine Warner Robins,1.0,1.0,506,0,13
+38,5a78e3b955429974737f78f1,primary,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,324,0,9
+43,5ae7bdc05542993210983f29,primary,bridge,hard,completed,,skiing and mountaineering,0.0,0.0,432,0,6
+44,5ab283d9554299449642c8d8,primary,bridge,hard,completed,"Owensboro, Kentucky is approximately 108 miles from Louisville.",107 mi southwest of Louisville,0.0,0.15384615384615385,643,0,19
+48,5ab5a7f45542997d4ad1f1a5,primary,bridge,hard,completed,,University,0.0,0.0,1020,0,6
+54,5a8f44135542992414482a24,primary,bridge,hard,completed,Sedgwick,"Sedgwick County, Kansas",0.0,0.5,582,0,9
+56,5a888d535542997e5c09a617,primary,bridge,hard,completed,Cheshire County,"Cheshire County, New Hampshire",0.0,0.6666666666666666,860,0,10
+63,5a7c80ab55429907fabeefa3,primary,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,718,0,9
+65,5a749af055429979e28829b7,primary,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,703,0,11
+66,5a8b78775542997f31a41d3d,primary,bridge,hard,completed,Peshwa,"""Peshwa"" (Prime Minister)",0.0,0.5,875,0,9
+69,5abbee315542993f40c73c1d,primary,comparison,hard,completed,,yes,0.0,0.0,758,0,6
+70,5ae2cda55542992decbdcdb7,primary,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,710,0,9
+73,5abb11c15542992ccd8e7ef8,primary,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,1018,0,13
+79,5ae70369554299572ea54683,primary,bridge,hard,completed,1918,1918,1.0,1.0,823,0,8
+80,5ae0de1455429924de1b71b4,primary,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",orange juice,0.0,0.2666666666666667,528,0,26
+87,5ab5b0f75542992aa134a38c,primary,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,1050,0,10
+91,5a89d26b5542992e4fca83d1,primary,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,828,0,8
+98,5a8c03415542995e66a4752a,primary,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,606,0,15
+106,5ac37dd6554299218029dbdb,primary,comparison,hard,completed,no,no,1.0,1.0,640,0,7
+108,5ac46bb05542991943173983,primary,comparison,hard,completed,no,no,1.0,1.0,690,0,7
+116,5a7cc0d4554299452d57ba07,primary,bridge,hard,completed,215th,215th,1.0,1.0,819,0,8
+117,5ac00584554299012d1db575,primary,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,593,0,11
+128,5ab2a32f554299706120967b,primary,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,966,0,9
+129,5a7e37095542995ed0d166d5,primary,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,403,0,9
+136,5a7744555542994aec3b725b,primary,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,713,0,9
+137,5ae207a65542994d89d5b317,primary,comparison,hard,completed,Lavatera,Oplismenus,0.0,0.0,881,0,9
+138,5a7f18a35542994959419aa6,primary,comparison,hard,completed,west,west,1.0,1.0,702,0,7
+140,5ae3f82a5542996836b02c01,primary,bridge,hard,completed,,1965,0.0,0.0,592,0,6
+141,5a78d06355429974737f78b4,primary,bridge,hard,completed,YouTube,YouTube,1.0,1.0,694,0,7
+147,5adcfe7f5542992c1e3a24f1,primary,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,758,0,10
+148,5a7b8f5e554299294a54a9f6,primary,bridge,hard,completed,,"1,864",0.0,0.0,546,0,6
+152,5a82d71555429966c78a6a94,primary,comparison,hard,completed,yes,yes,1.0,1.0,589,0,7
+154,5a758ce05542992db947367c,primary,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,716,0,9
+155,5a8dad37554299068b959d94,primary,comparison,hard,completed,genus,genus,1.0,1.0,883,0,8
+156,5a7dedb55542995f4f402317,primary,bridge,hard,completed,1837,1837,1.0,1.0,1151,0,9
+167,5a78ce79554299029c4b5ea1,primary,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,832,0,8
+169,5ae4d1a355429913cc204513,primary,bridge,hard,completed,T. J. Lavin,T. J. Lavin,1.0,1.0,744,0,12
+170,5a8a70ea55429970aeb702e4,primary,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,576,0,9
+171,5a871a5e5542996432c5721e,primary,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,987,0,10
+172,5ab96bf15542996be20204d8,primary,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,901,0,8
+173,5a7349125542994cef4bc505,primary,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,633,0,10
+177,5abbfa8f55429965836003cc,primary,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,688,0,9
+186,5addf05a5542997dc79070cd,primary,comparison,hard,completed,no,French film director,0.0,0.0,516,0,7
+189,5ae2090a5542997f29b3c214,primary,bridge,hard,completed,Barbados,Barbados,1.0,1.0,691,0,8
+191,5abffa095542990832d3a1de,primary,bridge,hard,completed,Albert,Albert,1.0,1.0,785,0,7
+192,5a89e57f5542992e4fca845d,primary,bridge,hard,completed,Niger–Congo,Niger–Congo,1.0,1.0,884,0,11
+196,5ae6152d5542996de7b71b38,primary,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,649,0,8
+198,5a8494b15542991dd0999d35,primary,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,778,0,8
+202,5a8db348554299068b959dc2,primary,bridge,hard,completed,Mad Love,Vivendi S.A.,0.0,0.0,527,0,8
+203,5a7568805542992db9473658,primary,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,521,0,10
+207,5a88f180554299206df2b3cc,primary,bridge,hard,completed,the Unification Church,the Unification Church,1.0,1.0,1335,0,10
+208,5ae6371155429929b0807af1,primary,bridge,hard,completed,Amsterdam Polka,Polka,0.0,0.6666666666666666,919,0,10
+213,5a80f4c2554299260e20a1da,primary,bridge,hard,completed,Big Mamie,Big Mamie,1.0,1.0,691,0,9
+214,5a7747e15542994aec3b7266,primary,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,877,0,9
+217,5a84a65d5542992a431d1a83,primary,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,905,0,11
+223,5ab5fddb554299110f2199af,primary,bridge,hard,completed,"Auditorium Theatre in Chicago, Illinois","Chicago, Illinois",0.0,0.5714285714285715,853,0,14
+224,5ae346365542991a06ce9985,primary,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,721,0,14
+232,5a8aff3d55429971feec45df,primary,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,888,0,9
+236,5a7571095542992d0ec05f97,primary,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,697,0,9
+243,5a7a10755542996a35c170b1,primary,bridge,hard,completed,acidify its surroundings,Peat moss can also acidify its surroundings by taking up cations,0.0,0.42857142857142855,714,0,10
+247,5ac3d4b6554299204fd21e93,primary,comparison,hard,completed,Paper,Paper,1.0,1.0,799,0,7
+250,5abdd08d5542991f6610604c,primary,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,585,0,15
+258,5aba725455429901930fa7cc,primary,bridge,hard,completed,400,"22,500 acres",0.0,0.0,647,0,7
+262,5a73f2035542993a88ae2ea8,primary,bridge,hard,completed,Blue (Da Ba Dee),Blue,0.0,0.4,732,0,12
+266,5ac0aa955542997d64295a49,primary,bridge,hard,completed,Innviertel,Innviertel,1.0,1.0,690,0,11
+267,5a8aecff55429950cd6afbef,primary,bridge,hard,completed,over 170,over 170,1.0,1.0,1226,0,9
+268,5a7cc9db55429907fabef036,primary,bridge,hard,completed,,2008,0.0,0.0,943,0,6
+270,5ab29486554299545a2cf9a4,primary,comparison,hard,completed,no,Alt-J,0.0,0.0,733,0,7
+271,5a7ab1b055429927d897bef4,primary,comparison,hard,completed,Sonya Scarlet,Sonya Scarlet,1.0,1.0,558,0,10
+272,5a8d9de2554299068b959d62,primary,comparison,hard,completed,mathematician,mathematician,1.0,1.0,635,0,9
+273,5a83c2e25542996488c2e4bc,primary,bridge,hard,completed,December,December 2013,0.0,0.6666666666666666,678,0,7
+274,5add61d65542995b365fab21,primary,bridge,hard,completed,World Summit of Nobel Peace Laureates,Organizations could come together to address global issues,0.0,0.0,867,0,13
+276,5a7a93115542995eb53be86f,primary,bridge,hard,completed,Sinngedichte,Sinngedichte,1.0,1.0,613,0,10
+278,5ae320a95542991a06ce992e,primary,bridge,hard,completed,"26,000","about 26,000.",0.0,0.6666666666666666,928,0,9
+281,5ae74eeb5542991bbc9761e1,primary,bridge,hard,completed,PET,PET,1.0,1.0,585,0,7
+286,5a7cf4e355429907fabef062,primary,bridge,hard,completed,president,president,1.0,1.0,871,0,8
+288,5a812cd555429926c1cdacfc,primary,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,567,0,10
+289,5a85e5345542991dd0999ebb,primary,bridge,hard,completed,clutch,hydraulic clutch,0.0,0.6666666666666666,741,0,8
+292,5ab2958a554299449642c911,primary,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,1031,0,9
+294,5ac373195542995ef918c199,primary,bridge,hard,completed,New York,"Hoffman Estates, Illinois",0.0,0.0,1198,0,8
+298,5ac25fa955429951e9e6858c,primary,bridge,hard,completed,"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques","design, development, manufacture",0.0,0.3157894736842105,646,0,30
+305,5a739323554299623ed4abff,primary,comparison,hard,completed,Kanichee Mine,Kanichee Mine,1.0,1.0,984,0,10
+306,5a8dae82554299068b959d99,primary,bridge,hard,completed,,1997,0.0,0.0,686,0,6
+307,5a7d1bf65542995ed0d165f0,primary,bridge,hard,completed,1988,1988,1.0,1.0,732,0,8
+310,5ac325495542995ef918c12e,primary,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,632,0,9
+312,5a81456855429938b614231e,primary,comparison,hard,completed,Old Dominion University,Old Dominion University,1.0,1.0,637,0,9
+316,5ae588cb55429960a22e0300,primary,comparison,hard,completed,Chaerophyllum,Chaerophyllum,1.0,1.0,620,0,10
+322,5ac3e80b554299076e296ccd,primary,bridge,hard,completed,swimming,swimming,1.0,1.0,818,0,8
+325,5a8d5ec2554299585d9e37c4,primary,comparison,hard,completed,no,yes,0.0,0.0,637,0,7
+333,5a85ee635542994775f606b4,primary,comparison,hard,completed,Dal Lake,Dal Lake,1.0,1.0,628,0,8
+335,5abffc0d5542990832d3a1e2,primary,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,864,0,9
+338,5ab87fa255429934fafe6e00,primary,bridge,hard,completed,"1,693","1,693",1.0,1.0,606,0,9
+342,5a84ed765542994c784dda8b,primary,bridge,hard,completed,,rhyme,0.0,0.0,645,0,6
+347,5ab32256554299233954ff22,primary,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,591,0,9
+354,5a81a84e5542990a1d231e4e,primary,bridge,hard,completed,1942,1942,1.0,1.0,762,0,8
+356,5a7c54eb554299683c1c62e8,primary,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,667,0,11
+357,5ae6537c5542991bbc9760c1,primary,bridge,hard,completed,DreamWorks Animation,Andrew Adamson,0.0,0.0,976,0,9
+359,5a77321355429972597f1493,primary,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,509,0,11
+361,5ae629215542995703ce8b34,primary,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,529,0,8
+362,5ae4e29855429908b63264a9,primary,bridge,hard,completed,"Culiacán, Sinaloa",city of Culiacán,0.0,0.4,544,0,14
+363,5ae1b1aa5542997283cd223f,primary,bridge,hard,completed,Los Angeles Lakers,Los Angeles Lakers,1.0,1.0,1364,0,9
+365,5abe67ae5542991f6610616b,primary,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,1025,0,10
+366,5ab8634e5542990e739ec8de,primary,bridge,hard,completed,Fama and French's research is period dependent.,The Vanguard Group,0.0,0.0,697,0,16
+367,5a89dca8554299669944a5dd,primary,bridge,hard,completed,Latka,Latka Gravas,0.0,0.6666666666666666,654,0,8
+373,5abb66c05542992ccd8e7f3e,primary,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,599,0,9
+376,5a75f32055429976ec32bcb7,primary,bridge,hard,completed,yes,Jim Davis,0.0,0.0,665,0,7
+378,5ae5ef105542996de7b71a72,primary,bridge,hard,completed,Book of Judges,Book of Judges,1.0,1.0,888,0,9
+380,5ab8372255429919ba4e226b,primary,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,757,0,10
+385,5ab67aba55429954757d32e7,primary,bridge,hard,completed,Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,1030,0,9
+386,5ae03cd855429924de1b7072,primary,comparison,hard,completed,yes,yes,1.0,1.0,567,0,7
+400,5adf3c155542993a75d2643a,primary,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,792,0,8
+401,5a8cf064554299585d9e3775,primary,comparison,hard,completed,board game,board,0.0,0.6666666666666666,422,0,8
+404,5a84f5195542994c784dda9d,primary,bridge,hard,completed,Israeli Ambassador to the United States,Israeli Ambassador,0.0,0.5714285714285715,657,0,12
+406,5ae3d67f5542992f92d8238f,primary,bridge,hard,completed,,Louisiana Tech,0.0,0.0,654,0,6
+407,5a84b5ac5542991dd0999da4,primary,comparison,hard,completed,American Bulldog,American Bulldog,1.0,1.0,673,0,9
+409,5a7633ad5542992db9473741,primary,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,709,0,10
+411,5ab84f2c55429934fafe6d54,primary,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,672,0,12
+413,5addd82c5542990dbb2f7eb9,primary,comparison,hard,completed,no,no,1.0,1.0,526,0,7
+419,5a85c3a15542992a431d1b97,primary,bridge,hard,completed,Massive Entertainment,Massive Entertainment,1.0,1.0,769,0,9
+424,5ade24e35542992fa25da6e6,primary,bridge,hard,completed,CBS,CBS,1.0,1.0,1036,0,8
+429,5ae4bbf05542995ad6573e32,primary,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,693,0,10
+432,5ac00278554299012d1db56b,primary,comparison,hard,completed,film director,director,0.0,0.6666666666666666,714,0,8
+436,5ae0613d5542993d6555eb22,primary,bridge,hard,completed,Monticello,Monticello,1.0,1.0,1019,0,9
+442,5a79258a55429974737f79a8,primary,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,562,0,13
+445,5ab7f0995542995dae37e9fb,primary,comparison,hard,completed,no,no,1.0,1.0,776,0,7
+447,5ae26fad554299495565da6f,primary,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,668,0,8
+448,5ae0968955429924de1b7105,primary,bridge,hard,completed,late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,958,0,17
+450,5a7624b85542992db947372c,primary,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,512,0,13
+458,5ae40d405542996836b02c28,primary,bridge,hard,completed,North Avenue and First Avenue,North Avenue and First Avenue,1.0,1.0,667,0,11
+464,5a7568175542992d0ec05f88,primary,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,390,0,12
+467,5a7265825542997f827839a3,primary,bridge,hard,completed,silver,a silver medal,0.0,0.6666666666666666,1260,0,8
+473,5ae2eb7f55429928c423955b,primary,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,1190,0,9
+479,5ae30aa05542992decbdcdd7,primary,bridge,hard,completed,Savage Worlds Rifts,Dark Heresy,0.0,0.0,707,0,11
+480,5adf0ae45542992d7e9f9286,primary,bridge,hard,completed,rural Orissa,Orissa,0.0,0.6666666666666666,782,0,10
+483,5ab48f245542990594ba9c66,primary,comparison,hard,completed,yes,yes,1.0,1.0,943,0,7
+484,5ae3a1aa5542994393b9e72d,primary,bridge,hard,completed,"""Lucky""","""Lucky""",1.0,1.0,815,0,11
+487,5a827e8455429940e5e1a8dd,primary,bridge,hard,completed,My Gorgeous Life,My Gorgeous Life,1.0,1.0,676,0,11
+492,5ae0847455429945ae959394,primary,comparison,hard,completed,no,no,1.0,1.0,548,0,7
+493,5a736f7c5542991f29ee2e18,primary,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,1482,0,9
+494,5a7f0be055429930675135fe,primary,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,463,0,9
+497,5ab70c41554299110f219a9d,primary,bridge,hard,completed,John Snow,John Snow,1.0,1.0,876,0,8
+4,5a83d7d05542992ef85e237a,ppo_seed42,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,711,0,10
+16,5a8b99c355429950cd6afd28,ppo_seed42,bridge,hard,completed,Columbus,Columbus,1.0,1.0,493,0,8
+18,5ae532e955429908b632656f,ppo_seed42,comparison,hard,completed,yes,Chilopsis,0.0,0.0,685,0,7
+25,5a8b515e55429971feec46bb,ppo_seed42,bridge,hard,completed,Red Dead Redemption,Red Dead Redemption,1.0,1.0,1026,0,10
+27,5ae0039555429942ec259be1,ppo_seed42,comparison,hard,completed,Chicago,Chicago,1.0,1.0,744,0,7
+30,5a828c8355429966c78a6a50,ppo_seed42,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,789,0,7
+31,5add64065542995b365fab25,ppo_seed42,comparison,hard,completed,,poet and novelist,0.0,0.0,567,0,6
+32,5a8eabf755429917b4a5bdaa,ppo_seed42,bridge,hard,completed,playback singer,Bollywood playback singer,0.0,0.8,533,0,9
+34,5a78f59755429970f5fffdf8,ppo_seed42,comparison,hard,completed,Michael Monroe,Michael Monroe,1.0,1.0,700,0,8
+36,5ae2d8fb55429928c42394fa,ppo_seed42,bridge,hard,completed,,Brig Gen Augustine Warner Robins,0.0,0.0,412,0,6
+38,5a78e3b955429974737f78f1,ppo_seed42,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,476,0,9
+43,5ae7bdc05542993210983f29,ppo_seed42,bridge,hard,completed,,skiing and mountaineering,0.0,0.0,432,0,6
+44,5ab283d9554299449642c8d8,ppo_seed42,bridge,hard,completed,"Owensboro, Kentucky is about 110 miles from Louisville.",107 mi southwest of Louisville,0.0,0.15384615384615385,948,0,19
+48,5ab5a7f45542997d4ad1f1a5,ppo_seed42,bridge,hard,completed,NASA Astrobiology Institute,University,0.0,0.0,950,0,11
+54,5a8f44135542992414482a24,ppo_seed42,bridge,hard,completed,Sedgwick County,"Sedgwick County, Kansas",0.0,0.8,539,0,10
+56,5a888d535542997e5c09a617,ppo_seed42,bridge,hard,completed,Cheshire County,"Cheshire County, New Hampshire",0.0,0.6666666666666666,981,0,10
+63,5a7c80ab55429907fabeefa3,ppo_seed42,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,718,0,9
+65,5a749af055429979e28829b7,ppo_seed42,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,703,0,11
+66,5a8b78775542997f31a41d3d,ppo_seed42,bridge,hard,completed,Peshwa (Prime Minister),"""Peshwa"" (Prime Minister)",1.0,1.0,1022,0,13
+69,5abbee315542993f40c73c1d,ppo_seed42,comparison,hard,completed,,yes,0.0,0.0,825,0,6
+70,5ae2cda55542992decbdcdb7,ppo_seed42,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,687,0,9
+73,5abb11c15542992ccd8e7ef8,ppo_seed42,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,1018,0,13
+79,5ae70369554299572ea54683,ppo_seed42,bridge,hard,completed,1918,1918,1.0,1.0,770,0,8
+80,5ae0de1455429924de1b71b4,ppo_seed42,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring, similar to a morir soñando or orange Creamsicle",orange juice,0.0,0.18181818181818182,528,0,40
+87,5ab5b0f75542992aa134a38c,ppo_seed42,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,982,0,10
+91,5a89d26b5542992e4fca83d1,ppo_seed42,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,863,0,8
+98,5a8c03415542995e66a4752a,ppo_seed42,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,704,0,15
+106,5ac37dd6554299218029dbdb,ppo_seed42,comparison,hard,completed,no,no,1.0,1.0,573,0,7
+108,5ac46bb05542991943173983,ppo_seed42,comparison,hard,completed,no,no,1.0,1.0,690,0,7
+116,5a7cc0d4554299452d57ba07,ppo_seed42,bridge,hard,completed,215th,215th,1.0,1.0,881,0,8
+117,5ac00584554299012d1db575,ppo_seed42,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,633,0,11
+128,5ab2a32f554299706120967b,ppo_seed42,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,864,0,9
+129,5a7e37095542995ed0d166d5,ppo_seed42,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,435,0,9
+136,5a7744555542994aec3b725b,ppo_seed42,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,742,0,9
+137,5ae207a65542994d89d5b317,ppo_seed42,comparison,hard,completed,Lavatera,Oplismenus,0.0,0.0,881,0,9
+138,5a7f18a35542994959419aa6,ppo_seed42,comparison,hard,completed,west,west,1.0,1.0,647,0,7
+140,5ae3f82a5542996836b02c01,ppo_seed42,bridge,hard,completed,1965,1965,1.0,1.0,592,0,8
+141,5a78d06355429974737f78b4,ppo_seed42,bridge,hard,completed,YouTube,YouTube,1.0,1.0,694,0,7
+147,5adcfe7f5542992c1e3a24f1,ppo_seed42,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,758,0,10
+148,5a7b8f5e554299294a54a9f6,ppo_seed42,bridge,hard,completed,"3,411","1,864",0.0,0.0,546,0,9
+152,5a82d71555429966c78a6a94,ppo_seed42,comparison,hard,completed,yes,yes,1.0,1.0,694,0,7
+154,5a758ce05542992db947367c,ppo_seed42,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,737,0,9
+155,5a8dad37554299068b959d94,ppo_seed42,comparison,hard,completed,genus,genus,1.0,1.0,883,0,8
+156,5a7dedb55542995f4f402317,ppo_seed42,bridge,hard,completed,1837,1837,1.0,1.0,1151,0,8
+167,5a78ce79554299029c4b5ea1,ppo_seed42,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,832,0,8
+169,5ae4d1a355429913cc204513,ppo_seed42,bridge,hard,completed,,T. J. Lavin,0.0,0.0,750,0,6
+170,5a8a70ea55429970aeb702e4,ppo_seed42,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,711,0,9
+171,5a871a5e5542996432c5721e,ppo_seed42,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,1024,0,10
+172,5ab96bf15542996be20204d8,ppo_seed42,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,901,0,8
+173,5a7349125542994cef4bc505,ppo_seed42,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,595,0,10
+177,5abbfa8f55429965836003cc,ppo_seed42,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,930,0,9
+186,5addf05a5542997dc79070cd,ppo_seed42,comparison,hard,completed,no,French film director,0.0,0.0,516,0,7
+189,5ae2090a5542997f29b3c214,ppo_seed42,bridge,hard,completed,Barbados,Barbados,1.0,1.0,691,0,8
+191,5abffa095542990832d3a1de,ppo_seed42,bridge,hard,completed,Albert,Albert,1.0,1.0,785,0,7
+192,5a89e57f5542992e4fca845d,ppo_seed42,bridge,hard,completed,Niger–Congo,Niger–Congo,1.0,1.0,655,0,11
+196,5ae6152d5542996de7b71b38,ppo_seed42,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,573,0,8
+198,5a8494b15542991dd0999d35,ppo_seed42,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,778,0,8
+202,5a8db348554299068b959dc2,ppo_seed42,bridge,hard,completed,Interscope Geffen A&M Records,Vivendi S.A.,0.0,0.0,633,0,14
+203,5a7568805542992db9473658,ppo_seed42,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,717,0,10
+207,5a88f180554299206df2b3cc,ppo_seed42,bridge,hard,completed,the Unification Church,the Unification Church,1.0,1.0,765,0,10
+208,5ae6371155429929b0807af1,ppo_seed42,bridge,hard,completed,Amsterdam Polka,Polka,0.0,0.6666666666666666,789,0,10
+213,5a80f4c2554299260e20a1da,ppo_seed42,bridge,hard,completed,Big Mamie,Big Mamie,1.0,1.0,762,0,9
+214,5a7747e15542994aec3b7266,ppo_seed42,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,877,0,11
+217,5a84a65d5542992a431d1a83,ppo_seed42,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,782,0,11
+223,5ab5fddb554299110f2199af,ppo_seed42,bridge,hard,completed,"Chicago, Illinois","Chicago, Illinois",1.0,1.0,842,0,9
+224,5ae346365542991a06ce9985,ppo_seed42,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,667,0,14
+232,5a8aff3d55429971feec45df,ppo_seed42,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,830,0,9
+236,5a7571095542992d0ec05f97,ppo_seed42,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,697,0,9
+243,5a7a10755542996a35c170b1,ppo_seed42,bridge,hard,completed,acidify its surroundings,Peat moss can also acidify its surroundings by taking up cations,0.0,0.42857142857142855,1298,0,10
+247,5ac3d4b6554299204fd21e93,ppo_seed42,comparison,hard,completed,Paper,Paper,1.0,1.0,799,0,7
+250,5abdd08d5542991f6610604c,ppo_seed42,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,678,0,15
+258,5aba725455429901930fa7cc,ppo_seed42,bridge,hard,completed,400,"22,500 acres",0.0,0.0,565,0,8
+262,5a73f2035542993a88ae2ea8,ppo_seed42,bridge,hard,completed,Blue (Da Ba Dee),Blue,0.0,0.4,761,0,12
+266,5ac0aa955542997d64295a49,ppo_seed42,bridge,hard,completed,Innviertel region of western Upper Austria,Innviertel,0.0,0.2857142857142857,596,0,16
+267,5a8aecff55429950cd6afbef,ppo_seed42,bridge,hard,completed,over 170,over 170,1.0,1.0,886,0,9
+268,5a7cc9db55429907fabef036,ppo_seed42,bridge,hard,completed,"January 3, 2009",2008,0.0,0.0,943,0,13
+270,5ab29486554299545a2cf9a4,ppo_seed42,comparison,hard,completed,no,Alt-J,0.0,0.0,733,0,7
+271,5a7ab1b055429927d897bef4,ppo_seed42,comparison,hard,completed,Sonya Scarlet,Sonya Scarlet,1.0,1.0,558,0,10
+272,5a8d9de2554299068b959d62,ppo_seed42,comparison,hard,completed,mathematician,mathematician,1.0,1.0,635,0,9
+273,5a83c2e25542996488c2e4bc,ppo_seed42,bridge,hard,completed,December,December 2013,0.0,0.6666666666666666,678,0,7
+274,5add61d65542995b365fab21,ppo_seed42,bridge,hard,completed,World Summit of Nobel Peace Laureates,Organizations could come together to address global issues,0.0,0.0,1058,0,13
+276,5a7a93115542995eb53be86f,ppo_seed42,bridge,hard,completed,Sinngedichte,Sinngedichte,1.0,1.0,528,0,10
+278,5ae320a95542991a06ce992e,ppo_seed42,bridge,hard,completed,"about 26,000","about 26,000.",1.0,1.0,819,0,11
+281,5ae74eeb5542991bbc9761e1,ppo_seed42,bridge,hard,completed,PET,PET,1.0,1.0,680,0,7
+286,5a7cf4e355429907fabef062,ppo_seed42,bridge,hard,completed,president,president,1.0,1.0,508,0,8
+288,5a812cd555429926c1cdacfc,ppo_seed42,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,567,0,10
+289,5a85e5345542991dd0999ebb,ppo_seed42,bridge,hard,completed,clutch,hydraulic clutch,0.0,0.6666666666666666,527,0,8
+292,5ab2958a554299449642c911,ppo_seed42,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,972,0,9
+294,5ac373195542995ef918c199,ppo_seed42,bridge,hard,completed,,"Hoffman Estates, Illinois",0.0,0.0,1296,0,6
+298,5ac25fa955429951e9e6858c,ppo_seed42,bridge,hard,completed,"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques","design, development, manufacture",0.0,0.3157894736842105,821,0,30
+305,5a739323554299623ed4abff,ppo_seed42,comparison,hard,completed,Kanichee Mine,Kanichee Mine,1.0,1.0,984,0,10
+306,5a8dae82554299068b959d99,ppo_seed42,bridge,hard,completed,1997,1997,1.0,1.0,783,0,8
+307,5a7d1bf65542995ed0d165f0,ppo_seed42,bridge,hard,completed,1988,1988,1.0,1.0,687,0,8
+310,5ac325495542995ef918c12e,ppo_seed42,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,632,0,9
+312,5a81456855429938b614231e,ppo_seed42,comparison,hard,completed,Old Dominion University,Old Dominion University,1.0,1.0,538,0,9
+316,5ae588cb55429960a22e0300,ppo_seed42,comparison,hard,completed,Chaerophyllum,Chaerophyllum,1.0,1.0,620,0,10
+322,5ac3e80b554299076e296ccd,ppo_seed42,bridge,hard,completed,swimming,swimming,1.0,1.0,761,0,8
+325,5a8d5ec2554299585d9e37c4,ppo_seed42,comparison,hard,completed,no,yes,0.0,0.0,655,0,7
+333,5a85ee635542994775f606b4,ppo_seed42,comparison,hard,completed,Waterton Lake,Dal Lake,0.0,0.5,656,0,9
+335,5abffc0d5542990832d3a1e2,ppo_seed42,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,823,0,9
+338,5ab87fa255429934fafe6e00,ppo_seed42,bridge,hard,completed,"1,693","1,693",1.0,1.0,432,0,9
+342,5a84ed765542994c784dda8b,ppo_seed42,bridge,hard,completed,,rhyme,0.0,0.0,601,0,6
+347,5ab32256554299233954ff22,ppo_seed42,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,666,0,9
+354,5a81a84e5542990a1d231e4e,ppo_seed42,bridge,hard,completed,1942,1942,1.0,1.0,762,0,8
+356,5a7c54eb554299683c1c62e8,ppo_seed42,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,653,0,11
+357,5ae6537c5542991bbc9760c1,ppo_seed42,bridge,hard,completed,,Andrew Adamson,0.0,0.0,957,0,6
+359,5a77321355429972597f1493,ppo_seed42,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,520,0,11
+361,5ae629215542995703ce8b34,ppo_seed42,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,511,0,8
+362,5ae4e29855429908b63264a9,ppo_seed42,bridge,hard,completed,"Culiacán, Sinaloa",city of Culiacán,0.0,0.4,592,0,14
+363,5ae1b1aa5542997283cd223f,ppo_seed42,bridge,hard,completed,Los Angeles Lakers,Los Angeles Lakers,1.0,1.0,1268,0,9
+365,5abe67ae5542991f6610616b,ppo_seed42,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,938,0,10
+366,5ab8634e5542990e739ec8de,ppo_seed42,bridge,hard,completed,no value premium exists because Fama and French's research is period dependent,The Vanguard Group,0.0,0.0,906,0,20
+367,5a89dca8554299669944a5dd,ppo_seed42,bridge,hard,completed,Latka Gravas,Latka Gravas,1.0,1.0,695,0,10
+373,5abb66c05542992ccd8e7f3e,ppo_seed42,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,722,0,9
+376,5a75f32055429976ec32bcb7,ppo_seed42,bridge,hard,completed,yes,Jim Davis,0.0,0.0,665,0,7
+378,5ae5ef105542996de7b71a72,ppo_seed42,bridge,hard,completed,Book of Judges,Book of Judges,1.0,1.0,790,0,9
+380,5ab8372255429919ba4e226b,ppo_seed42,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,757,0,10
+385,5ab67aba55429954757d32e7,ppo_seed42,bridge,hard,completed,Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,1106,0,9
+386,5ae03cd855429924de1b7072,ppo_seed42,comparison,hard,completed,yes,yes,1.0,1.0,597,0,7
+400,5adf3c155542993a75d2643a,ppo_seed42,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,792,0,8
+401,5a8cf064554299585d9e3775,ppo_seed42,comparison,hard,completed,board games,board,0.0,0.6666666666666666,422,0,8
+404,5a84f5195542994c784dda9d,ppo_seed42,bridge,hard,completed,Israeli Ambassador to the United States,Israeli Ambassador,0.0,0.5714285714285715,619,0,12
+406,5ae3d67f5542992f92d8238f,ppo_seed42,bridge,hard,completed,,Louisiana Tech,0.0,0.0,564,0,6
+407,5a84b5ac5542991dd0999da4,ppo_seed42,comparison,hard,completed,American Bulldog,American Bulldog,1.0,1.0,673,0,9
+409,5a7633ad5542992db9473741,ppo_seed42,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,841,0,10
+411,5ab84f2c55429934fafe6d54,ppo_seed42,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,570,0,12
+413,5addd82c5542990dbb2f7eb9,ppo_seed42,comparison,hard,completed,no,no,1.0,1.0,526,0,7
+419,5a85c3a15542992a431d1b97,ppo_seed42,bridge,hard,completed,Massive Entertainment,Massive Entertainment,1.0,1.0,828,0,9
+424,5ade24e35542992fa25da6e6,ppo_seed42,bridge,hard,completed,CBS,CBS,1.0,1.0,1036,0,8
+429,5ae4bbf05542995ad6573e32,ppo_seed42,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,693,0,10
+432,5ac00278554299012d1db56b,ppo_seed42,comparison,hard,completed,film director,director,0.0,0.6666666666666666,714,0,8
+436,5ae0613d5542993d6555eb22,ppo_seed42,bridge,hard,completed,Monticello,Monticello,1.0,1.0,1019,0,9
+442,5a79258a55429974737f79a8,ppo_seed42,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,536,0,13
+445,5ab7f0995542995dae37e9fb,ppo_seed42,comparison,hard,completed,no,no,1.0,1.0,776,0,7
+447,5ae26fad554299495565da6f,ppo_seed42,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,668,0,8
+448,5ae0968955429924de1b7105,ppo_seed42,bridge,hard,completed,late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,941,0,17
+450,5a7624b85542992db947372c,ppo_seed42,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,512,0,13
+458,5ae40d405542996836b02c28,ppo_seed42,bridge,hard,completed,North Avenue and First Avenue,North Avenue and First Avenue,1.0,1.0,667,0,11
+464,5a7568175542992d0ec05f88,ppo_seed42,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,390,0,12
+467,5a7265825542997f827839a3,ppo_seed42,bridge,hard,completed,silver medal,a silver medal,1.0,1.0,1282,0,9
+473,5ae2eb7f55429928c423955b,ppo_seed42,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,1303,0,9
+479,5ae30aa05542992decbdcdd7,ppo_seed42,bridge,hard,completed,Savage Worlds Rifts,Dark Heresy,0.0,0.0,707,0,11
+480,5adf0ae45542992d7e9f9286,ppo_seed42,bridge,hard,completed,rural Orissa,Orissa,0.0,0.6666666666666666,864,0,10
+483,5ab48f245542990594ba9c66,ppo_seed42,comparison,hard,completed,yes,yes,1.0,1.0,943,0,7
+484,5ae3a1aa5542994393b9e72d,ppo_seed42,bridge,hard,completed,Lucky,"""Lucky""",1.0,1.0,815,0,8
+487,5a827e8455429940e5e1a8dd,ppo_seed42,bridge,hard,completed,My Gorgeous Life,My Gorgeous Life,1.0,1.0,676,0,11
+492,5ae0847455429945ae959394,ppo_seed42,comparison,hard,completed,no,no,1.0,1.0,613,0,7
+493,5a736f7c5542991f29ee2e18,ppo_seed42,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,1482,0,9
+494,5a7f0be055429930675135fe,ppo_seed42,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,311,0,9
+497,5ab70c41554299110f219a9d,ppo_seed42,bridge,hard,completed,John Snow,John Snow,1.0,1.0,958,0,8
+4,5a83d7d05542992ef85e237a,ppo_seed44,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,711,0,10
+16,5a8b99c355429950cd6afd28,ppo_seed44,bridge,hard,completed,Columbus,Columbus,1.0,1.0,381,0,8
+18,5ae532e955429908b632656f,ppo_seed44,comparison,hard,completed,yes,Chilopsis,0.0,0.0,685,0,7
+25,5a8b515e55429971feec46bb,ppo_seed44,bridge,hard,completed,Red Dead Redemption,Red Dead Redemption,1.0,1.0,874,0,10
+27,5ae0039555429942ec259be1,ppo_seed44,comparison,hard,completed,Chicago,Chicago,1.0,1.0,720,0,7
+30,5a828c8355429966c78a6a50,ppo_seed44,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,789,0,7
+31,5add64065542995b365fab25,ppo_seed44,comparison,hard,completed,They are both poets.,poet and novelist,0.0,0.0,504,0,11
+32,5a8eabf755429917b4a5bdaa,ppo_seed44,bridge,hard,completed,playback singer,Bollywood playback singer,0.0,0.8,533,0,9
+34,5a78f59755429970f5fffdf8,ppo_seed44,comparison,hard,completed,Michael Monroe,Michael Monroe,1.0,1.0,572,0,8
+36,5ae2d8fb55429928c42394fa,ppo_seed44,bridge,hard,completed,Robins Air Force Base,Brig Gen Augustine Warner Robins,0.0,0.22222222222222224,452,0,11
+38,5a78e3b955429974737f78f1,ppo_seed44,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,324,0,9
+43,5ae7bdc05542993210983f29,ppo_seed44,bridge,hard,completed,,skiing and mountaineering,0.0,0.0,434,0,6
+44,5ab283d9554299449642c8d8,ppo_seed44,bridge,hard,completed,"Owensboro, Kentucky is about 108 miles from Louisville.",107 mi southwest of Louisville,0.0,0.15384615384615385,948,0,19
+48,5ab5a7f45542997d4ad1f1a5,ppo_seed44,bridge,hard,completed,,University,0.0,0.0,888,0,6
+54,5a8f44135542992414482a24,ppo_seed44,bridge,hard,completed,Sedgwick,"Sedgwick County, Kansas",0.0,0.5,539,0,9
+56,5a888d535542997e5c09a617,ppo_seed44,bridge,hard,completed,Cheshire County,"Cheshire County, New Hampshire",0.0,0.6666666666666666,981,0,10
+63,5a7c80ab55429907fabeefa3,ppo_seed44,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,718,0,9
+65,5a749af055429979e28829b7,ppo_seed44,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,703,0,11
+66,5a8b78775542997f31a41d3d,ppo_seed44,bridge,hard,completed,Peshwa,"""Peshwa"" (Prime Minister)",0.0,0.5,1022,0,9
+69,5abbee315542993f40c73c1d,ppo_seed44,comparison,hard,completed,,yes,0.0,0.0,744,0,6
+70,5ae2cda55542992decbdcdb7,ppo_seed44,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,710,0,9
+73,5abb11c15542992ccd8e7ef8,ppo_seed44,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,863,0,13
+79,5ae70369554299572ea54683,ppo_seed44,bridge,hard,completed,1918,1918,1.0,1.0,897,0,9
+80,5ae0de1455429924de1b71b4,ppo_seed44,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",orange juice,0.0,0.2666666666666667,528,0,26
+87,5ab5b0f75542992aa134a38c,ppo_seed44,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,899,0,10
+91,5a89d26b5542992e4fca83d1,ppo_seed44,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,863,0,8
+98,5a8c03415542995e66a4752a,ppo_seed44,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,606,0,15
+106,5ac37dd6554299218029dbdb,ppo_seed44,comparison,hard,completed,no,no,1.0,1.0,640,0,7
+108,5ac46bb05542991943173983,ppo_seed44,comparison,hard,completed,no,no,1.0,1.0,690,0,7
+116,5a7cc0d4554299452d57ba07,ppo_seed44,bridge,hard,completed,215th,215th,1.0,1.0,829,0,8
+117,5ac00584554299012d1db575,ppo_seed44,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,633,0,11
+128,5ab2a32f554299706120967b,ppo_seed44,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,966,0,9
+129,5a7e37095542995ed0d166d5,ppo_seed44,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,426,0,9
+136,5a7744555542994aec3b725b,ppo_seed44,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,713,0,9
+137,5ae207a65542994d89d5b317,ppo_seed44,comparison,hard,completed,Lavatera,Oplismenus,0.0,0.0,881,0,9
+138,5a7f18a35542994959419aa6,ppo_seed44,comparison,hard,completed,west,west,1.0,1.0,702,0,7
+140,5ae3f82a5542996836b02c01,ppo_seed44,bridge,hard,completed,1965,1965,1.0,1.0,592,0,8
+141,5a78d06355429974737f78b4,ppo_seed44,bridge,hard,completed,YouTube,YouTube,1.0,1.0,694,0,7
+147,5adcfe7f5542992c1e3a24f1,ppo_seed44,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,758,0,10
+148,5a7b8f5e554299294a54a9f6,ppo_seed44,bridge,hard,completed,,"1,864",0.0,0.0,546,0,6
+152,5a82d71555429966c78a6a94,ppo_seed44,comparison,hard,completed,yes,yes,1.0,1.0,589,0,7
+154,5a758ce05542992db947367c,ppo_seed44,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,737,0,9
+155,5a8dad37554299068b959d94,ppo_seed44,comparison,hard,completed,genus,genus,1.0,1.0,883,0,8
+156,5a7dedb55542995f4f402317,ppo_seed44,bridge,hard,completed,1837,1837,1.0,1.0,1151,0,8
+167,5a78ce79554299029c4b5ea1,ppo_seed44,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,832,0,8
+169,5ae4d1a355429913cc204513,ppo_seed44,bridge,hard,completed,,T. J. Lavin,0.0,0.0,908,0,6
+170,5a8a70ea55429970aeb702e4,ppo_seed44,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,576,0,9
+171,5a871a5e5542996432c5721e,ppo_seed44,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,987,0,10
+172,5ab96bf15542996be20204d8,ppo_seed44,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,901,0,8
+173,5a7349125542994cef4bc505,ppo_seed44,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,595,0,10
+177,5abbfa8f55429965836003cc,ppo_seed44,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,930,0,9
+186,5addf05a5542997dc79070cd,ppo_seed44,comparison,hard,completed,no,French film director,0.0,0.0,574,0,7
+189,5ae2090a5542997f29b3c214,ppo_seed44,bridge,hard,completed,Barbados,Barbados,1.0,1.0,691,0,8
+191,5abffa095542990832d3a1de,ppo_seed44,bridge,hard,completed,Albert,Albert,1.0,1.0,737,0,7
+192,5a89e57f5542992e4fca845d,ppo_seed44,bridge,hard,completed,Niger–Congo,Niger–Congo,1.0,1.0,641,0,11
+196,5ae6152d5542996de7b71b38,ppo_seed44,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,573,0,8
+198,5a8494b15542991dd0999d35,ppo_seed44,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,778,0,8
+202,5a8db348554299068b959dc2,ppo_seed44,bridge,hard,completed,,Vivendi S.A.,0.0,0.0,707,0,6
+203,5a7568805542992db9473658,ppo_seed44,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,717,0,10
+207,5a88f180554299206df2b3cc,ppo_seed44,bridge,hard,completed,the Unification Church,the Unification Church,1.0,1.0,1300,0,10
+208,5ae6371155429929b0807af1,ppo_seed44,bridge,hard,completed,Polka,Polka,1.0,1.0,778,0,8
+213,5a80f4c2554299260e20a1da,ppo_seed44,bridge,hard,completed,Big Mamie,Big Mamie,1.0,1.0,762,0,9
+214,5a7747e15542994aec3b7266,ppo_seed44,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,905,0,9
+217,5a84a65d5542992a431d1a83,ppo_seed44,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,905,0,11
+223,5ab5fddb554299110f2199af,ppo_seed44,bridge,hard,completed,"Auditorium Theatre in Chicago, Illinois","Chicago, Illinois",0.0,0.5714285714285715,937,0,14
+224,5ae346365542991a06ce9985,ppo_seed44,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,667,0,14
+232,5a8aff3d55429971feec45df,ppo_seed44,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,830,0,9
+236,5a7571095542992d0ec05f97,ppo_seed44,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,697,0,9
+243,5a7a10755542996a35c170b1,ppo_seed44,bridge,hard,completed,acidify its surroundings,Peat moss can also acidify its surroundings by taking up cations,0.0,0.42857142857142855,1298,0,10
+247,5ac3d4b6554299204fd21e93,ppo_seed44,comparison,hard,completed,Paper,Paper,1.0,1.0,717,0,7
+250,5abdd08d5542991f6610604c,ppo_seed44,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,678,0,15
+258,5aba725455429901930fa7cc,ppo_seed44,bridge,hard,completed,400,"22,500 acres",0.0,0.0,565,0,7
+262,5a73f2035542993a88ae2ea8,ppo_seed44,bridge,hard,completed,Blue (Da Ba Dee),Blue,0.0,0.4,732,0,12
+266,5ac0aa955542997d64295a49,ppo_seed44,bridge,hard,completed,western Upper Austria,Innviertel,0.0,0.0,690,0,9
+267,5a8aecff55429950cd6afbef,ppo_seed44,bridge,hard,completed,over 170,over 170,1.0,1.0,886,0,9
+268,5a7cc9db55429907fabef036,ppo_seed44,bridge,hard,completed,2008,2008,1.0,1.0,943,0,8
+270,5ab29486554299545a2cf9a4,ppo_seed44,comparison,hard,completed,Dada,Alt-J,0.0,0.0,733,0,8
+271,5a7ab1b055429927d897bef4,ppo_seed44,comparison,hard,completed,Sonya Scarlet,Sonya Scarlet,1.0,1.0,558,0,10
+272,5a8d9de2554299068b959d62,ppo_seed44,comparison,hard,completed,mathematician,mathematician,1.0,1.0,821,0,9
+273,5a83c2e25542996488c2e4bc,ppo_seed44,bridge,hard,completed,December,December 2013,0.0,0.6666666666666666,678,0,7
+274,5add61d65542995b365fab21,ppo_seed44,bridge,hard,completed,World Summit of Nobel Peace Laureates,Organizations could come together to address global issues,0.0,0.0,867,0,13
+276,5a7a93115542995eb53be86f,ppo_seed44,bridge,hard,completed,Sinngedichte,Sinngedichte,1.0,1.0,613,0,10
+278,5ae320a95542991a06ce992e,ppo_seed44,bridge,hard,completed,"about 26,000","about 26,000.",1.0,1.0,870,0,11
+281,5ae74eeb5542991bbc9761e1,ppo_seed44,bridge,hard,completed,PET,PET,1.0,1.0,680,0,7
+286,5a7cf4e355429907fabef062,ppo_seed44,bridge,hard,completed,president,president,1.0,1.0,599,0,8
+288,5a812cd555429926c1cdacfc,ppo_seed44,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,567,0,10
+289,5a85e5345542991dd0999ebb,ppo_seed44,bridge,hard,completed,clutch,hydraulic clutch,0.0,0.6666666666666666,655,0,8
+292,5ab2958a554299449642c911,ppo_seed44,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,972,0,9
+294,5ac373195542995ef918c199,ppo_seed44,bridge,hard,completed,,"Hoffman Estates, Illinois",0.0,0.0,1343,0,6
+298,5ac25fa955429951e9e6858c,ppo_seed44,bridge,hard,completed,"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques","design, development, manufacture",0.0,0.3157894736842105,821,0,30
+305,5a739323554299623ed4abff,ppo_seed44,comparison,hard,completed,Kanichee Mine,Kanichee Mine,1.0,1.0,984,0,10
+306,5a8dae82554299068b959d99,ppo_seed44,bridge,hard,completed,1997,1997,1.0,1.0,739,0,8
+307,5a7d1bf65542995ed0d165f0,ppo_seed44,bridge,hard,completed,1988,1988,1.0,1.0,727,0,8
+310,5ac325495542995ef918c12e,ppo_seed44,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,749,0,9
+312,5a81456855429938b614231e,ppo_seed44,comparison,hard,completed,Old Dominion University,Old Dominion University,1.0,1.0,637,0,9
+316,5ae588cb55429960a22e0300,ppo_seed44,comparison,hard,completed,Chaerophyllum,Chaerophyllum,1.0,1.0,842,0,10
+322,5ac3e80b554299076e296ccd,ppo_seed44,bridge,hard,completed,swimming,swimming,1.0,1.0,706,0,8
+325,5a8d5ec2554299585d9e37c4,ppo_seed44,comparison,hard,completed,,yes,0.0,0.0,637,0,6
+333,5a85ee635542994775f606b4,ppo_seed44,comparison,hard,completed,Waterton Lake,Dal Lake,0.0,0.5,628,0,9
+335,5abffc0d5542990832d3a1e2,ppo_seed44,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,864,0,9
+338,5ab87fa255429934fafe6e00,ppo_seed44,bridge,hard,completed,"1,693","1,693",1.0,1.0,606,0,9
+342,5a84ed765542994c784dda8b,ppo_seed44,bridge,hard,completed,puns,rhyme,0.0,0.0,601,0,8
+347,5ab32256554299233954ff22,ppo_seed44,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,591,0,9
+354,5a81a84e5542990a1d231e4e,ppo_seed44,bridge,hard,completed,1942,1942,1.0,1.0,832,0,8
+356,5a7c54eb554299683c1c62e8,ppo_seed44,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,667,0,11
+357,5ae6537c5542991bbc9760c1,ppo_seed44,bridge,hard,completed,DreamWorks Animation,Andrew Adamson,0.0,0.0,1010,0,9
+359,5a77321355429972597f1493,ppo_seed44,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,520,0,11
+361,5ae629215542995703ce8b34,ppo_seed44,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,529,0,8
+362,5ae4e29855429908b63264a9,ppo_seed44,bridge,hard,completed,"Culiacán, Sinaloa",city of Culiacán,0.0,0.4,544,0,14
+363,5ae1b1aa5542997283cd223f,ppo_seed44,bridge,hard,completed,Los Angeles Lakers,Los Angeles Lakers,1.0,1.0,1268,0,9
+365,5abe67ae5542991f6610616b,ppo_seed44,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,992,0,10
+366,5ab8634e5542990e739ec8de,ppo_seed44,bridge,hard,completed,Fama and French's research is period dependent.,The Vanguard Group,0.0,0.0,906,0,16
+367,5a89dca8554299669944a5dd,ppo_seed44,bridge,hard,completed,Latka Gravas,Latka Gravas,1.0,1.0,654,0,10
+373,5abb66c05542992ccd8e7f3e,ppo_seed44,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,680,0,9
+376,5a75f32055429976ec32bcb7,ppo_seed44,bridge,hard,completed,Jim Davis,Jim Davis,1.0,1.0,668,0,8
+378,5ae5ef105542996de7b71a72,ppo_seed44,bridge,hard,completed,Book of Judges,Book of Judges,1.0,1.0,888,0,9
+380,5ab8372255429919ba4e226b,ppo_seed44,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,1493,0,10
+385,5ab67aba55429954757d32e7,ppo_seed44,bridge,hard,completed,Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,1106,0,9
+386,5ae03cd855429924de1b7072,ppo_seed44,comparison,hard,completed,yes,yes,1.0,1.0,597,0,7
+400,5adf3c155542993a75d2643a,ppo_seed44,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,792,0,8
+401,5a8cf064554299585d9e3775,ppo_seed44,comparison,hard,completed,board games,board,0.0,0.6666666666666666,422,0,8
+404,5a84f5195542994c784dda9d,ppo_seed44,bridge,hard,completed,Israeli Ambassador to the United States,Israeli Ambassador,0.0,0.5714285714285715,657,0,12
+406,5ae3d67f5542992f92d8238f,ppo_seed44,bridge,hard,completed,,Louisiana Tech,0.0,0.0,604,0,6
+407,5a84b5ac5542991dd0999da4,ppo_seed44,comparison,hard,completed,American Bulldog,American Bulldog,1.0,1.0,556,0,9
+409,5a7633ad5542992db9473741,ppo_seed44,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,841,0,10
+411,5ab84f2c55429934fafe6d54,ppo_seed44,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,536,0,12
+413,5addd82c5542990dbb2f7eb9,ppo_seed44,comparison,hard,completed,no,no,1.0,1.0,469,0,7
+419,5a85c3a15542992a431d1b97,ppo_seed44,bridge,hard,completed,Massive Entertainment,Massive Entertainment,1.0,1.0,802,0,9
+424,5ade24e35542992fa25da6e6,ppo_seed44,bridge,hard,completed,CBS,CBS,1.0,1.0,941,0,8
+429,5ae4bbf05542995ad6573e32,ppo_seed44,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,693,0,10
+432,5ac00278554299012d1db56b,ppo_seed44,comparison,hard,completed,director,director,1.0,1.0,801,0,8
+436,5ae0613d5542993d6555eb22,ppo_seed44,bridge,hard,completed,Monticello,Monticello,1.0,1.0,1019,0,9
+442,5a79258a55429974737f79a8,ppo_seed44,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,536,0,13
+445,5ab7f0995542995dae37e9fb,ppo_seed44,comparison,hard,completed,no,no,1.0,1.0,776,0,7
+447,5ae26fad554299495565da6f,ppo_seed44,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,668,0,8
+448,5ae0968955429924de1b7105,ppo_seed44,bridge,hard,completed,late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,941,0,17
+450,5a7624b85542992db947372c,ppo_seed44,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,512,0,13
+458,5ae40d405542996836b02c28,ppo_seed44,bridge,hard,completed,North Avenue and First Avenue,North Avenue and First Avenue,1.0,1.0,667,0,11
+464,5a7568175542992d0ec05f88,ppo_seed44,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,390,0,12
+467,5a7265825542997f827839a3,ppo_seed44,bridge,hard,completed,silver,a silver medal,0.0,0.6666666666666666,1260,0,8
+473,5ae2eb7f55429928c423955b,ppo_seed44,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,241,0,9
+479,5ae30aa05542992decbdcdd7,ppo_seed44,bridge,hard,completed,Dark Heresy,Dark Heresy,1.0,1.0,707,0,9
+480,5adf0ae45542992d7e9f9286,ppo_seed44,bridge,hard,completed,rural Orissa,Orissa,0.0,0.6666666666666666,631,0,10
+483,5ab48f245542990594ba9c66,ppo_seed44,comparison,hard,completed,yes,yes,1.0,1.0,834,0,7
+484,5ae3a1aa5542994393b9e72d,ppo_seed44,bridge,hard,completed,Lucky,"""Lucky""",1.0,1.0,743,0,8
+487,5a827e8455429940e5e1a8dd,ppo_seed44,bridge,hard,completed,My Gorgeous Life,My Gorgeous Life,1.0,1.0,676,0,11
+492,5ae0847455429945ae959394,ppo_seed44,comparison,hard,completed,no,no,1.0,1.0,554,0,7
+493,5a736f7c5542991f29ee2e18,ppo_seed44,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,1482,0,9
+494,5a7f0be055429930675135fe,ppo_seed44,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,402,0,9
+497,5ab70c41554299110f219a9d,ppo_seed44,bridge,hard,completed,John Snow,John Snow,1.0,1.0,958,0,8
+4,5a83d7d05542992ef85e237a,secondary,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,571,0,10
+16,5a8b99c355429950cd6afd28,secondary,bridge,hard,completed,Columbus,Columbus,1.0,1.0,476,0,8
+18,5ae532e955429908b632656f,secondary,comparison,hard,completed,yes,Chilopsis,0.0,0.0,685,0,7
+25,5a8b515e55429971feec46bb,secondary,bridge,hard,completed,Red Dead Revolver,Red Dead Redemption,0.0,0.6666666666666666,720,0,10
+27,5ae0039555429942ec259be1,secondary,comparison,hard,completed,MetroSource,Chicago,0.0,0.0,720,0,9
+30,5a828c8355429966c78a6a50,secondary,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,789,0,7
+31,5add64065542995b365fab25,secondary,comparison,hard,completed,They are both poets.,poet and novelist,0.0,0.0,630,0,11
+32,5a8eabf755429917b4a5bdaa,secondary,bridge,hard,completed,playback singer,Bollywood playback singer,0.0,0.8,454,0,9
+34,5a78f59755429970f5fffdf8,secondary,comparison,hard,completed,Michael Monroe,Michael Monroe,1.0,1.0,526,0,8
+36,5ae2d8fb55429928c42394fa,secondary,bridge,hard,completed,Brig Gen Augustine Warner Robins,Brig Gen Augustine Warner Robins,1.0,1.0,466,0,13
+38,5a78e3b955429974737f78f1,secondary,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,243,0,9
+43,5ae7bdc05542993210983f29,secondary,bridge,hard,completed,Alpine climate and landscapes,skiing and mountaineering,0.0,0.28571428571428575,432,0,11
+44,5ab283d9554299449642c8d8,secondary,bridge,hard,completed,,107 mi southwest of Louisville,0.0,0.0,817,0,6
+48,5ab5a7f45542997d4ad1f1a5,secondary,bridge,hard,completed,NASA Astrobiology Institute,University,0.0,0.0,801,0,11
+54,5a8f44135542992414482a24,secondary,bridge,hard,completed,Sedgwick,"Sedgwick County, Kansas",0.0,0.5,373,0,9
+56,5a888d535542997e5c09a617,secondary,bridge,hard,completed,Cheshire County,"Cheshire County, New Hampshire",0.0,0.6666666666666666,881,0,10
+63,5a7c80ab55429907fabeefa3,secondary,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,718,0,9
+65,5a749af055429979e28829b7,secondary,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,703,0,11
+66,5a8b78775542997f31a41d3d,secondary,bridge,hard,completed,Peshwa,"""Peshwa"" (Prime Minister)",0.0,0.5,942,0,9
+69,5abbee315542993f40c73c1d,secondary,comparison,hard,completed,yes,yes,1.0,1.0,393,0,7
+70,5ae2cda55542992decbdcdb7,secondary,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,552,0,9
+73,5abb11c15542992ccd8e7ef8,secondary,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,1049,0,13
+79,5ae70369554299572ea54683,secondary,bridge,hard,completed,1918,1918,1.0,1.0,770,0,8
+80,5ae0de1455429924de1b71b4,secondary,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",orange juice,0.0,0.2666666666666667,452,0,26
+87,5ab5b0f75542992aa134a38c,secondary,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,773,0,10
+91,5a89d26b5542992e4fca83d1,secondary,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,890,0,8
+98,5a8c03415542995e66a4752a,secondary,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,677,0,15
+106,5ac37dd6554299218029dbdb,secondary,comparison,hard,completed,no,no,1.0,1.0,640,0,7
+108,5ac46bb05542991943173983,secondary,comparison,hard,completed,no,no,1.0,1.0,690,0,7
+116,5a7cc0d4554299452d57ba07,secondary,bridge,hard,completed,215th,215th,1.0,1.0,881,0,8
+117,5ac00584554299012d1db575,secondary,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,440,0,11
+128,5ab2a32f554299706120967b,secondary,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,956,0,9
+129,5a7e37095542995ed0d166d5,secondary,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,403,0,9
+136,5a7744555542994aec3b725b,secondary,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,676,0,9
+137,5ae207a65542994d89d5b317,secondary,comparison,hard,completed,Lavatera,Oplismenus,0.0,0.0,759,0,9
+138,5a7f18a35542994959419aa6,secondary,comparison,hard,completed,west,west,1.0,1.0,688,0,7
+140,5ae3f82a5542996836b02c01,secondary,bridge,hard,completed,1965,1965,1.0,1.0,592,0,8
+141,5a78d06355429974737f78b4,secondary,bridge,hard,completed,YouTube,YouTube,1.0,1.0,570,0,7
+147,5adcfe7f5542992c1e3a24f1,secondary,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,789,0,10
+148,5a7b8f5e554299294a54a9f6,secondary,bridge,hard,completed,,"1,864",0.0,0.0,546,0,6
+152,5a82d71555429966c78a6a94,secondary,comparison,hard,completed,yes,yes,1.0,1.0,600,0,7
+154,5a758ce05542992db947367c,secondary,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,400,0,9
+155,5a8dad37554299068b959d94,secondary,comparison,hard,completed,genus,genus,1.0,1.0,921,0,8
+156,5a7dedb55542995f4f402317,secondary,bridge,hard,completed,1837,1837,1.0,1.0,1151,0,8
+167,5a78ce79554299029c4b5ea1,secondary,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,732,0,8
+169,5ae4d1a355429913cc204513,secondary,bridge,hard,completed,T. J. Lavin,T. J. Lavin,1.0,1.0,535,0,12
+170,5a8a70ea55429970aeb702e4,secondary,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,509,0,9
+171,5a871a5e5542996432c5721e,secondary,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,700,0,10
+172,5ab96bf15542996be20204d8,secondary,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,694,0,8
+173,5a7349125542994cef4bc505,secondary,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,595,0,10
+177,5abbfa8f55429965836003cc,secondary,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,926,0,9
+186,5addf05a5542997dc79070cd,secondary,comparison,hard,completed,,French film director,0.0,0.0,527,0,6
+189,5ae2090a5542997f29b3c214,secondary,bridge,hard,completed,Barbados,Barbados,1.0,1.0,730,0,8
+191,5abffa095542990832d3a1de,secondary,bridge,hard,completed,Albert,Albert,1.0,1.0,630,0,7
+192,5a89e57f5542992e4fca845d,secondary,bridge,hard,completed,Niger–Congo language family,Niger–Congo,0.0,0.5,706,0,13
+196,5ae6152d5542996de7b71b38,secondary,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,354,0,8
+198,5a8494b15542991dd0999d35,secondary,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,297,0,8
+202,5a8db348554299068b959dc2,secondary,bridge,hard,completed,Mad Love,Vivendi S.A.,0.0,0.0,584,0,8
+203,5a7568805542992db9473658,secondary,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,717,0,10
+207,5a88f180554299206df2b3cc,secondary,bridge,hard,completed,the Unification Church,the Unification Church,1.0,1.0,510,0,10
+208,5ae6371155429929b0807af1,secondary,bridge,hard,completed,Amsterdam Polka,Polka,0.0,0.6666666666666666,729,0,10
+213,5a80f4c2554299260e20a1da,secondary,bridge,hard,completed,,Big Mamie,0.0,0.0,562,0,6
+214,5a7747e15542994aec3b7266,secondary,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,877,0,9
+217,5a84a65d5542992a431d1a83,secondary,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,658,0,11
+223,5ab5fddb554299110f2199af,secondary,bridge,hard,completed,"Chicago, Illinois","Chicago, Illinois",1.0,1.0,1043,0,9
+224,5ae346365542991a06ce9985,secondary,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,734,0,14
+232,5a8aff3d55429971feec45df,secondary,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,604,0,9
+236,5a7571095542992d0ec05f97,secondary,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,697,0,9
+243,5a7a10755542996a35c170b1,secondary,bridge,hard,completed,acidify its surroundings,Peat moss can also acidify its surroundings by taking up cations,0.0,0.42857142857142855,1256,0,10
+247,5ac3d4b6554299204fd21e93,secondary,comparison,hard,completed,Paper,Paper,1.0,1.0,799,0,7
+250,5abdd08d5542991f6610604c,secondary,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,678,0,15
+258,5aba725455429901930fa7cc,secondary,bridge,hard,completed,400,"22,500 acres",0.0,0.0,481,0,7
+262,5a73f2035542993a88ae2ea8,secondary,bridge,hard,completed,,Blue,0.0,0.0,454,0,6
+266,5ac0aa955542997d64295a49,secondary,bridge,hard,completed,Upper Austria,Innviertel,0.0,0.0,461,0,8
+267,5a8aecff55429950cd6afbef,secondary,bridge,hard,completed,over 170,over 170,1.0,1.0,799,0,9
+268,5a7cc9db55429907fabef036,secondary,bridge,hard,completed,2010,2008,0.0,0.0,784,0,8
+270,5ab29486554299545a2cf9a4,secondary,comparison,hard,completed,Dada,Alt-J,0.0,0.0,819,0,8
+271,5a7ab1b055429927d897bef4,secondary,comparison,hard,completed,Terri Nunn,Sonya Scarlet,0.0,0.0,386,0,10
+272,5a8d9de2554299068b959d62,secondary,comparison,hard,completed,mathematician,mathematician,1.0,1.0,442,0,9
+273,5a83c2e25542996488c2e4bc,secondary,bridge,hard,completed,December,December 2013,0.0,0.6666666666666666,673,0,7
+274,5add61d65542995b365fab21,secondary,bridge,hard,completed,World Summit of Nobel Peace Laureates,Organizations could come together to address global issues,0.0,0.0,1115,0,13
+276,5a7a93115542995eb53be86f,secondary,bridge,hard,completed,Sinngedichte,Sinngedichte,1.0,1.0,613,0,10
+278,5ae320a95542991a06ce992e,secondary,bridge,hard,completed,"about 26,000","about 26,000.",1.0,1.0,670,0,11
+281,5ae74eeb5542991bbc9761e1,secondary,bridge,hard,completed,PET,PET,1.0,1.0,603,0,7
+286,5a7cf4e355429907fabef062,secondary,bridge,hard,completed,president,president,1.0,1.0,871,0,8
+288,5a812cd555429926c1cdacfc,secondary,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,567,0,10
+289,5a85e5345542991dd0999ebb,secondary,bridge,hard,completed,clutch,hydraulic clutch,0.0,0.6666666666666666,338,0,8
+292,5ab2958a554299449642c911,secondary,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,1031,0,9
+294,5ac373195542995ef918c199,secondary,bridge,hard,completed,New York City,"Hoffman Estates, Illinois",0.0,0.0,1198,0,9
+298,5ac25fa955429951e9e6858c,secondary,bridge,hard,completed,"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques","design, development, manufacture",0.0,0.3157894736842105,646,0,30
+305,5a739323554299623ed4abff,secondary,comparison,hard,completed,Salmita Mine,Kanichee Mine,0.0,0.5,970,0,10
+306,5a8dae82554299068b959d99,secondary,bridge,hard,completed,,1997,0.0,0.0,824,0,6
+307,5a7d1bf65542995ed0d165f0,secondary,bridge,hard,completed,1988,1988,1.0,1.0,772,0,9
+310,5ac325495542995ef918c12e,secondary,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,702,0,9
+312,5a81456855429938b614231e,secondary,comparison,hard,completed,Old Dominion University,Old Dominion University,1.0,1.0,662,0,9
+316,5ae588cb55429960a22e0300,secondary,comparison,hard,completed,Chaerophyllum,Chaerophyllum,1.0,1.0,741,0,10
+322,5ac3e80b554299076e296ccd,secondary,bridge,hard,completed,competitive swimming,swimming,0.0,0.6666666666666666,625,0,8
+325,5a8d5ec2554299585d9e37c4,secondary,comparison,hard,completed,yes,yes,1.0,1.0,637,0,7
+333,5a85ee635542994775f606b4,secondary,comparison,hard,completed,Waterton Lake,Dal Lake,0.0,0.5,628,0,9
+335,5abffc0d5542990832d3a1e2,secondary,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,856,0,9
+338,5ab87fa255429934fafe6e00,secondary,bridge,hard,completed,"1,693","1,693",1.0,1.0,606,0,10
+342,5a84ed765542994c784dda8b,secondary,bridge,hard,completed,,rhyme,0.0,0.0,549,0,6
+347,5ab32256554299233954ff22,secondary,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,591,0,9
+354,5a81a84e5542990a1d231e4e,secondary,bridge,hard,completed,1942,1942,1.0,1.0,510,0,8
+356,5a7c54eb554299683c1c62e8,secondary,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,563,0,11
+357,5ae6537c5542991bbc9760c1,secondary,bridge,hard,completed,DreamWorks Animation,Andrew Adamson,0.0,0.0,985,0,9
+359,5a77321355429972597f1493,secondary,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,340,0,11
+361,5ae629215542995703ce8b34,secondary,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,501,0,8
+362,5ae4e29855429908b63264a9,secondary,bridge,hard,completed,"Culiacán, Sinaloa",city of Culiacán,0.0,0.4,533,0,14
+363,5ae1b1aa5542997283cd223f,secondary,bridge,hard,completed,Lakers,Los Angeles Lakers,0.0,0.5,1333,0,8
+365,5abe67ae5542991f6610616b,secondary,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,1025,0,10
+366,5ab8634e5542990e739ec8de,secondary,bridge,hard,completed,Fama and French's research is period dependent.,The Vanguard Group,0.0,0.0,249,0,16
+367,5a89dca8554299669944a5dd,secondary,bridge,hard,completed,Latka Gravas,Latka Gravas,1.0,1.0,317,0,10
+373,5abb66c05542992ccd8e7f3e,secondary,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,686,0,9
+376,5a75f32055429976ec32bcb7,secondary,bridge,hard,completed,yes,Jim Davis,0.0,0.0,665,0,7
+378,5ae5ef105542996de7b71a72,secondary,bridge,hard,completed,Book of Judges,Book of Judges,1.0,1.0,494,0,9
+380,5ab8372255429919ba4e226b,secondary,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,848,0,10
+385,5ab67aba55429954757d32e7,secondary,bridge,hard,completed,Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,705,0,9
+386,5ae03cd855429924de1b7072,secondary,comparison,hard,completed,yes,yes,1.0,1.0,337,0,7
+400,5adf3c155542993a75d2643a,secondary,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,792,0,8
+401,5a8cf064554299585d9e3775,secondary,comparison,hard,completed,board game,board,0.0,0.6666666666666666,396,0,8
+404,5a84f5195542994c784dda9d,secondary,bridge,hard,completed,Israeli Ambassador to the United States,Israeli Ambassador,0.0,0.5714285714285715,657,0,12
+406,5ae3d67f5542992f92d8238f,secondary,bridge,hard,completed,,Louisiana Tech,0.0,0.0,604,0,6
+407,5a84b5ac5542991dd0999da4,secondary,comparison,hard,completed,American Bulldog,American Bulldog,1.0,1.0,375,0,9
+409,5a7633ad5542992db9473741,secondary,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,790,0,10
+411,5ab84f2c55429934fafe6d54,secondary,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,543,0,12
+413,5addd82c5542990dbb2f7eb9,secondary,comparison,hard,completed,no,no,1.0,1.0,589,0,7
+419,5a85c3a15542992a431d1b97,secondary,bridge,hard,completed,Massive Entertainment,Massive Entertainment,1.0,1.0,753,0,9
+424,5ade24e35542992fa25da6e6,secondary,bridge,hard,completed,CBS,CBS,1.0,1.0,941,0,8
+429,5ae4bbf05542995ad6573e32,secondary,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,710,0,10
+432,5ac00278554299012d1db56b,secondary,comparison,hard,completed,director,director,1.0,1.0,532,0,8
+436,5ae0613d5542993d6555eb22,secondary,bridge,hard,completed,Monticello,Monticello,1.0,1.0,1002,0,9
+442,5a79258a55429974737f79a8,secondary,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,562,0,13
+445,5ab7f0995542995dae37e9fb,secondary,comparison,hard,completed,no,no,1.0,1.0,851,0,7
+447,5ae26fad554299495565da6f,secondary,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,346,0,8
+448,5ae0968955429924de1b7105,secondary,bridge,hard,completed,late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,958,0,17
+450,5a7624b85542992db947372c,secondary,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,442,0,13
+458,5ae40d405542996836b02c28,secondary,bridge,hard,completed,North Avenue and First Avenue,North Avenue and First Avenue,1.0,1.0,435,0,11
+464,5a7568175542992d0ec05f88,secondary,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,390,0,12
+467,5a7265825542997f827839a3,secondary,bridge,hard,completed,Silver,a silver medal,0.0,0.6666666666666666,1054,0,7
+473,5ae2eb7f55429928c423955b,secondary,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,1190,0,9
+479,5ae30aa05542992decbdcdd7,secondary,bridge,hard,completed,Savage Worlds Rifts,Dark Heresy,0.0,0.0,418,0,11
+480,5adf0ae45542992d7e9f9286,secondary,bridge,hard,completed,rural Orissa,Orissa,0.0,0.6666666666666666,631,0,10
+483,5ab48f245542990594ba9c66,secondary,comparison,hard,completed,yes,yes,1.0,1.0,834,0,7
+484,5ae3a1aa5542994393b9e72d,secondary,bridge,hard,completed,,"""Lucky""",0.0,0.0,725,0,6
+487,5a827e8455429940e5e1a8dd,secondary,bridge,hard,completed,Barry Humphries,My Gorgeous Life,0.0,0.0,636,0,10
+492,5ae0847455429945ae959394,secondary,comparison,hard,completed,no,no,1.0,1.0,570,0,7
+493,5a736f7c5542991f29ee2e18,secondary,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,1438,0,9
+494,5a7f0be055429930675135fe,secondary,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,271,0,9
+497,5ab70c41554299110f219a9d,secondary,bridge,hard,completed,John Snow,John Snow,1.0,1.0,876,0,8
+4,5a83d7d05542992ef85e237a,dqn_seed43,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,376,0,10
+16,5a8b99c355429950cd6afd28,dqn_seed43,bridge,hard,completed,Columbus,Columbus,1.0,1.0,401,0,8
+18,5ae532e955429908b632656f,dqn_seed43,comparison,hard,completed,yes,Chilopsis,0.0,0.0,776,0,7
+25,5a8b515e55429971feec46bb,dqn_seed43,bridge,hard,completed,Red Dead Redemption,Red Dead Redemption,1.0,1.0,720,0,10
+27,5ae0039555429942ec259be1,dqn_seed43,comparison,hard,completed,Chicago,Chicago,1.0,1.0,744,0,7
+30,5a828c8355429966c78a6a50,dqn_seed43,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,622,0,7
+31,5add64065542995b365fab25,dqn_seed43,comparison,hard,completed,,poet and novelist,0.0,0.0,504,0,6
+32,5a8eabf755429917b4a5bdaa,dqn_seed43,bridge,hard,completed,playback singer,Bollywood playback singer,0.0,0.8,454,0,9
+34,5a78f59755429970f5fffdf8,dqn_seed43,comparison,hard,completed,Michael Monroe,Michael Monroe,1.0,1.0,337,0,8
+36,5ae2d8fb55429928c42394fa,dqn_seed43,bridge,hard,completed,Brig Gen Augustine Warner Robins,Brig Gen Augustine Warner Robins,1.0,1.0,506,0,13
+38,5a78e3b955429974737f78f1,dqn_seed43,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,280,0,9
+43,5ae7bdc05542993210983f29,dqn_seed43,bridge,hard,completed,,skiing and mountaineering,0.0,0.0,335,0,6
+44,5ab283d9554299449642c8d8,dqn_seed43,bridge,hard,completed,,107 mi southwest of Louisville,0.0,0.0,896,0,6
+48,5ab5a7f45542997d4ad1f1a5,dqn_seed43,bridge,hard,completed,,University,0.0,0.0,722,0,6
+54,5a8f44135542992414482a24,dqn_seed43,bridge,hard,completed,Sedgwick County,"Sedgwick County, Kansas",0.0,0.8,373,0,10
+56,5a888d535542997e5c09a617,dqn_seed43,bridge,hard,completed,Cheshire,"Cheshire County, New Hampshire",0.0,0.4,802,0,9
+63,5a7c80ab55429907fabeefa3,dqn_seed43,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,372,0,9
+65,5a749af055429979e28829b7,dqn_seed43,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,703,0,11
+66,5a8b78775542997f31a41d3d,dqn_seed43,bridge,hard,completed,Peshwa,"""Peshwa"" (Prime Minister)",0.0,0.5,430,0,9
+69,5abbee315542993f40c73c1d,dqn_seed43,comparison,hard,completed,no,yes,0.0,0.0,744,0,7
+70,5ae2cda55542992decbdcdb7,dqn_seed43,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,687,0,9
+73,5abb11c15542992ccd8e7ef8,dqn_seed43,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,1049,0,13
+79,5ae70369554299572ea54683,dqn_seed43,bridge,hard,completed,1918,1918,1.0,1.0,770,0,8
+80,5ae0de1455429924de1b71b4,dqn_seed43,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",orange juice,0.0,0.2666666666666667,309,0,26
+87,5ab5b0f75542992aa134a38c,dqn_seed43,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,634,0,10
+91,5a89d26b5542992e4fca83d1,dqn_seed43,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,528,0,8
+98,5a8c03415542995e66a4752a,dqn_seed43,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,600,0,15
+106,5ac37dd6554299218029dbdb,dqn_seed43,comparison,hard,completed,no,no,1.0,1.0,640,0,7
+108,5ac46bb05542991943173983,dqn_seed43,comparison,hard,completed,no,no,1.0,1.0,690,0,7
+116,5a7cc0d4554299452d57ba07,dqn_seed43,bridge,hard,completed,215th,215th,1.0,1.0,570,0,8
+117,5ac00584554299012d1db575,dqn_seed43,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,440,0,11
+128,5ab2a32f554299706120967b,dqn_seed43,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,654,0,9
+129,5a7e37095542995ed0d166d5,dqn_seed43,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,276,0,9
+136,5a7744555542994aec3b725b,dqn_seed43,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,713,0,9
+137,5ae207a65542994d89d5b317,dqn_seed43,comparison,hard,completed,Oplismenus,Oplismenus,1.0,1.0,759,0,11
+138,5a7f18a35542994959419aa6,dqn_seed43,comparison,hard,completed,west,west,1.0,1.0,396,0,7
+140,5ae3f82a5542996836b02c01,dqn_seed43,bridge,hard,completed,,1965,0.0,0.0,419,0,6
+141,5a78d06355429974737f78b4,dqn_seed43,bridge,hard,completed,YouTube,YouTube,1.0,1.0,570,0,7
+147,5adcfe7f5542992c1e3a24f1,dqn_seed43,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,789,0,10
+148,5a7b8f5e554299294a54a9f6,dqn_seed43,bridge,hard,completed,"3,411","1,864",0.0,0.0,554,0,9
+152,5a82d71555429966c78a6a94,dqn_seed43,comparison,hard,completed,yes,yes,1.0,1.0,600,0,7
+154,5a758ce05542992db947367c,dqn_seed43,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,311,0,9
+155,5a8dad37554299068b959d94,dqn_seed43,comparison,hard,completed,genus,genus,1.0,1.0,921,0,8
+156,5a7dedb55542995f4f402317,dqn_seed43,bridge,hard,completed,1837,1837,1.0,1.0,934,0,8
+167,5a78ce79554299029c4b5ea1,dqn_seed43,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,417,0,8
+169,5ae4d1a355429913cc204513,dqn_seed43,bridge,hard,completed,,T. J. Lavin,0.0,0.0,908,0,6
+170,5a8a70ea55429970aeb702e4,dqn_seed43,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,509,0,9
+171,5a871a5e5542996432c5721e,dqn_seed43,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,987,0,10
+172,5ab96bf15542996be20204d8,dqn_seed43,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,947,0,8
+173,5a7349125542994cef4bc505,dqn_seed43,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,595,0,10
+177,5abbfa8f55429965836003cc,dqn_seed43,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,541,0,9
+186,5addf05a5542997dc79070cd,dqn_seed43,comparison,hard,completed,no,French film director,0.0,0.0,412,0,7
+189,5ae2090a5542997f29b3c214,dqn_seed43,bridge,hard,completed,Barbados,Barbados,1.0,1.0,730,0,8
+191,5abffa095542990832d3a1de,dqn_seed43,bridge,hard,completed,Albert,Albert,1.0,1.0,303,0,7
+192,5a89e57f5542992e4fca845d,dqn_seed43,bridge,hard,completed,Niger–Congo,Niger–Congo,1.0,1.0,706,0,11
+196,5ae6152d5542996de7b71b38,dqn_seed43,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,347,0,8
+198,5a8494b15542991dd0999d35,dqn_seed43,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,297,0,8
+202,5a8db348554299068b959dc2,dqn_seed43,bridge,hard,completed,Interscope and Mad Love,Vivendi S.A.,0.0,0.0,584,0,12
+203,5a7568805542992db9473658,dqn_seed43,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,390,0,10
+207,5a88f180554299206df2b3cc,dqn_seed43,bridge,hard,completed,the Unification Church,the Unification Church,1.0,1.0,765,0,10
+208,5ae6371155429929b0807af1,dqn_seed43,bridge,hard,completed,Amsterdam Polka,Polka,0.0,0.6666666666666666,778,0,10
+213,5a80f4c2554299260e20a1da,dqn_seed43,bridge,hard,completed,,Big Mamie,0.0,0.0,653,0,6
+214,5a7747e15542994aec3b7266,dqn_seed43,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,927,0,9
+217,5a84a65d5542992a431d1a83,dqn_seed43,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,539,0,11
+223,5ab5fddb554299110f2199af,dqn_seed43,bridge,hard,completed,"Chicago, Illinois","Chicago, Illinois",1.0,1.0,853,0,9
+224,5ae346365542991a06ce9985,dqn_seed43,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,667,0,14
+232,5a8aff3d55429971feec45df,dqn_seed43,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,798,0,9
+236,5a7571095542992d0ec05f97,dqn_seed43,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,402,0,9
+243,5a7a10755542996a35c170b1,dqn_seed43,bridge,hard,completed,acidify its surroundings,Peat moss can also acidify its surroundings by taking up cations,0.0,0.42857142857142855,1423,0,10
+247,5ac3d4b6554299204fd21e93,dqn_seed43,comparison,hard,completed,Paper,Paper,1.0,1.0,789,0,7
+250,5abdd08d5542991f6610604c,dqn_seed43,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,585,0,15
+258,5aba725455429901930fa7cc,dqn_seed43,bridge,hard,completed,400,"22,500 acres",0.0,0.0,647,0,7
+262,5a73f2035542993a88ae2ea8,dqn_seed43,bridge,hard,completed,no,Blue,0.0,0.0,454,0,7
+266,5ac0aa955542997d64295a49,dqn_seed43,bridge,hard,completed,Innviertel region of western Upper Austria,Innviertel,0.0,0.2857142857142857,675,0,16
+267,5a8aecff55429950cd6afbef,dqn_seed43,bridge,hard,completed,over 170,over 170,1.0,1.0,759,0,9
+268,5a7cc9db55429907fabef036,dqn_seed43,bridge,hard,completed,,2008,0.0,0.0,784,0,6
+270,5ab29486554299545a2cf9a4,dqn_seed43,comparison,hard,completed,Dada,Alt-J,0.0,0.0,879,0,8
+271,5a7ab1b055429927d897bef4,dqn_seed43,comparison,hard,completed,Sonya Scarlet,Sonya Scarlet,1.0,1.0,558,0,10
+272,5a8d9de2554299068b959d62,dqn_seed43,comparison,hard,completed,mathematician,mathematician,1.0,1.0,821,0,9
+273,5a83c2e25542996488c2e4bc,dqn_seed43,bridge,hard,completed,December,December 2013,0.0,0.6666666666666666,555,0,7
+274,5add61d65542995b365fab21,dqn_seed43,bridge,hard,completed,World Summit of Nobel Peace Laureates,Organizations could come together to address global issues,0.0,0.0,680,0,13
+276,5a7a93115542995eb53be86f,dqn_seed43,bridge,hard,completed,Sinngedichte,Sinngedichte,1.0,1.0,613,0,10
+278,5ae320a95542991a06ce992e,dqn_seed43,bridge,hard,completed,"26,000","about 26,000.",0.0,0.6666666666666666,670,0,9
+281,5ae74eeb5542991bbc9761e1,dqn_seed43,bridge,hard,completed,PET,PET,1.0,1.0,620,0,7
+286,5a7cf4e355429907fabef062,dqn_seed43,bridge,hard,completed,president,president,1.0,1.0,508,0,8
+288,5a812cd555429926c1cdacfc,dqn_seed43,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,567,0,10
+289,5a85e5345542991dd0999ebb,dqn_seed43,bridge,hard,completed,clutch,hydraulic clutch,0.0,0.6666666666666666,655,0,8
+292,5ab2958a554299449642c911,dqn_seed43,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,972,0,9
+294,5ac373195542995ef918c199,dqn_seed43,bridge,hard,completed,"Hoffman Estates, Illinois","Hoffman Estates, Illinois",1.0,1.0,1296,0,13
+298,5ac25fa955429951e9e6858c,dqn_seed43,bridge,hard,completed,"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques","design, development, manufacture",0.0,0.3157894736842105,646,0,30
+305,5a739323554299623ed4abff,dqn_seed43,comparison,hard,completed,Kanichee Mine,Kanichee Mine,1.0,1.0,914,0,10
+306,5a8dae82554299068b959d99,dqn_seed43,bridge,hard,completed,1997,1997,1.0,1.0,739,0,8
+307,5a7d1bf65542995ed0d165f0,dqn_seed43,bridge,hard,completed,1988,1988,1.0,1.0,687,0,8
+310,5ac325495542995ef918c12e,dqn_seed43,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,919,0,9
+312,5a81456855429938b614231e,dqn_seed43,comparison,hard,completed,Old Dominion University,Old Dominion University,1.0,1.0,637,0,9
+316,5ae588cb55429960a22e0300,dqn_seed43,comparison,hard,completed,Chaerophyllum,Chaerophyllum,1.0,1.0,842,0,10
+322,5ac3e80b554299076e296ccd,dqn_seed43,bridge,hard,completed,swimming,swimming,1.0,1.0,722,0,8
+325,5a8d5ec2554299585d9e37c4,dqn_seed43,comparison,hard,completed,no,yes,0.0,0.0,580,0,7
+333,5a85ee635542994775f606b4,dqn_seed43,comparison,hard,completed,Waterton Lake,Dal Lake,0.0,0.5,646,0,9
+335,5abffc0d5542990832d3a1e2,dqn_seed43,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,662,0,9
+338,5ab87fa255429934fafe6e00,dqn_seed43,bridge,hard,completed,}1693{“}{,"1,693",0.0,0.0,346,0,14
+342,5a84ed765542994c784dda8b,dqn_seed43,bridge,hard,completed,,rhyme,0.0,0.0,654,0,6
+347,5ab32256554299233954ff22,dqn_seed43,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,666,0,9
+354,5a81a84e5542990a1d231e4e,dqn_seed43,bridge,hard,completed,1942,1942,1.0,1.0,832,0,8
+356,5a7c54eb554299683c1c62e8,dqn_seed43,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,454,0,11
+357,5ae6537c5542991bbc9760c1,dqn_seed43,bridge,hard,completed,DreamWorks Animation,Andrew Adamson,0.0,0.0,1159,0,9
+359,5a77321355429972597f1493,dqn_seed43,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,192,0,11
+361,5ae629215542995703ce8b34,dqn_seed43,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,560,0,8
+362,5ae4e29855429908b63264a9,dqn_seed43,bridge,hard,completed,"Culiacán, Sinaloa",city of Culiacán,0.0,0.4,320,0,14
+363,5ae1b1aa5542997283cd223f,dqn_seed43,bridge,hard,completed,Los Angeles Lakers,Los Angeles Lakers,1.0,1.0,1573,0,9
+365,5abe67ae5542991f6610616b,dqn_seed43,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,986,0,10
+366,5ab8634e5542990e739ec8de,dqn_seed43,bridge,hard,completed,Fama and French's research is period dependent.,The Vanguard Group,0.0,0.0,906,0,16
+367,5a89dca8554299669944a5dd,dqn_seed43,bridge,hard,completed,Latka Gravas,Latka Gravas,1.0,1.0,654,0,10
+373,5abb66c05542992ccd8e7f3e,dqn_seed43,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,599,0,9
+376,5a75f32055429976ec32bcb7,dqn_seed43,bridge,hard,completed,yes,Jim Davis,0.0,0.0,668,0,7
+378,5ae5ef105542996de7b71a72,dqn_seed43,bridge,hard,completed,,Book of Judges,0.0,0.0,935,0,6
+380,5ab8372255429919ba4e226b,dqn_seed43,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,675,0,10
+385,5ab67aba55429954757d32e7,dqn_seed43,bridge,hard,completed,the Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,705,0,10
+386,5ae03cd855429924de1b7072,dqn_seed43,comparison,hard,completed,yes,yes,1.0,1.0,337,0,7
+400,5adf3c155542993a75d2643a,dqn_seed43,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,792,0,8
+401,5a8cf064554299585d9e3775,dqn_seed43,comparison,hard,completed,board games,board,0.0,0.6666666666666666,422,0,8
+404,5a84f5195542994c784dda9d,dqn_seed43,bridge,hard,completed,Israeli Ambassador to the United States,Israeli Ambassador,0.0,0.5714285714285715,457,0,12
+406,5ae3d67f5542992f92d8238f,dqn_seed43,bridge,hard,completed,University of Tennessee,Louisiana Tech,0.0,0.0,380,0,9
+407,5a84b5ac5542991dd0999da4,dqn_seed43,comparison,hard,completed,American Bulldog,American Bulldog,1.0,1.0,509,0,9
+409,5a7633ad5542992db9473741,dqn_seed43,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,709,0,10
+411,5ab84f2c55429934fafe6d54,dqn_seed43,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,672,0,12
+413,5addd82c5542990dbb2f7eb9,dqn_seed43,comparison,hard,completed,no,no,1.0,1.0,526,0,7
+419,5a85c3a15542992a431d1b97,dqn_seed43,bridge,hard,completed,Massive Entertainment,Massive Entertainment,1.0,1.0,802,0,9
+424,5ade24e35542992fa25da6e6,dqn_seed43,bridge,hard,completed,CBS,CBS,1.0,1.0,998,0,11
+429,5ae4bbf05542995ad6573e32,dqn_seed43,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,710,0,10
+432,5ac00278554299012d1db56b,dqn_seed43,comparison,hard,completed,film director,director,0.0,0.6666666666666666,532,0,8
+436,5ae0613d5542993d6555eb22,dqn_seed43,bridge,hard,completed,Monticello,Monticello,1.0,1.0,1019,0,9
+442,5a79258a55429974737f79a8,dqn_seed43,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,452,0,13
+445,5ab7f0995542995dae37e9fb,dqn_seed43,comparison,hard,completed,no,no,1.0,1.0,851,0,7
+447,5ae26fad554299495565da6f,dqn_seed43,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,519,0,8
+448,5ae0968955429924de1b7105,dqn_seed43,bridge,hard,completed,late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,958,0,17
+450,5a7624b85542992db947372c,dqn_seed43,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,308,0,13
+458,5ae40d405542996836b02c28,dqn_seed43,bridge,hard,completed,North Avenue and First Avenue,North Avenue and First Avenue,1.0,1.0,667,0,11
+464,5a7568175542992d0ec05f88,dqn_seed43,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,390,0,12
+467,5a7265825542997f827839a3,dqn_seed43,bridge,hard,completed,silver,a silver medal,0.0,0.6666666666666666,484,0,8
+473,5ae2eb7f55429928c423955b,dqn_seed43,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,1190,0,9
+479,5ae30aa05542992decbdcdd7,dqn_seed43,bridge,hard,completed,Dark Heresy,Dark Heresy,1.0,1.0,418,0,9
+480,5adf0ae45542992d7e9f9286,dqn_seed43,bridge,hard,completed,rural Orissa,Orissa,0.0,0.6666666666666666,302,0,10
+483,5ab48f245542990594ba9c66,dqn_seed43,comparison,hard,completed,yes,yes,1.0,1.0,775,0,7
+484,5ae3a1aa5542994393b9e72d,dqn_seed43,bridge,hard,completed,Lucky,"""Lucky""",1.0,1.0,725,0,8
+487,5a827e8455429940e5e1a8dd,dqn_seed43,bridge,hard,completed,Barry Humphries,My Gorgeous Life,0.0,0.0,548,0,10
+492,5ae0847455429945ae959394,dqn_seed43,comparison,hard,completed,no,no,1.0,1.0,554,0,7
+493,5a736f7c5542991f29ee2e18,dqn_seed43,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,487,0,9
+494,5a7f0be055429930675135fe,dqn_seed43,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,311,0,9
+497,5ab70c41554299110f219a9d,dqn_seed43,bridge,hard,completed,John Snow,John Snow,1.0,1.0,876,0,8
+4,5a83d7d05542992ef85e237a,dqn_seed44,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,239,0,10
+16,5a8b99c355429950cd6afd28,dqn_seed44,bridge,hard,completed,Columbus,Columbus,1.0,1.0,182,0,8
+18,5ae532e955429908b632656f,dqn_seed44,comparison,hard,completed,yes,Chilopsis,0.0,0.0,353,0,7
+25,5a8b515e55429971feec46bb,dqn_seed44,bridge,hard,completed,Red Dead Revolver,Red Dead Redemption,0.0,0.6666666666666666,338,0,10
+27,5ae0039555429942ec259be1,dqn_seed44,comparison,hard,completed,Chicago,Chicago,1.0,1.0,720,0,7
+30,5a828c8355429966c78a6a50,dqn_seed44,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,649,0,7
+31,5add64065542995b365fab25,dqn_seed44,comparison,hard,completed,They are both poets.,poet and novelist,0.0,0.0,504,0,11
+32,5a8eabf755429917b4a5bdaa,dqn_seed44,bridge,hard,completed,,Bollywood playback singer,0.0,0.0,454,0,6
+34,5a78f59755429970f5fffdf8,dqn_seed44,comparison,hard,completed,Michael Monroe,Michael Monroe,1.0,1.0,223,0,8
+36,5ae2d8fb55429928c42394fa,dqn_seed44,bridge,hard,completed,Brig Gen Augustine Warner Robins,Brig Gen Augustine Warner Robins,1.0,1.0,506,0,13
+38,5a78e3b955429974737f78f1,dqn_seed44,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,280,0,9
+43,5ae7bdc05542993210983f29,dqn_seed44,bridge,hard,completed,,skiing and mountaineering,0.0,0.0,434,0,6
+44,5ab283d9554299449642c8d8,dqn_seed44,bridge,hard,completed,"Owensboro, Kentucky, is about 112 miles from Louisville.",107 mi southwest of Louisville,0.0,0.15384615384615385,433,0,20
+48,5ab5a7f45542997d4ad1f1a5,dqn_seed44,bridge,hard,completed,,University,0.0,0.0,722,0,6
+54,5a8f44135542992414482a24,dqn_seed44,bridge,hard,completed,Sedgwick County,"Sedgwick County, Kansas",0.0,0.8,539,0,10
+56,5a888d535542997e5c09a617,dqn_seed44,bridge,hard,completed,Cheshire County,"Cheshire County, New Hampshire",0.0,0.6666666666666666,557,0,10
+63,5a7c80ab55429907fabeefa3,dqn_seed44,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,718,0,9
+65,5a749af055429979e28829b7,dqn_seed44,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,412,0,11
+66,5a8b78775542997f31a41d3d,dqn_seed44,bridge,hard,completed,Peshwa,"""Peshwa"" (Prime Minister)",0.0,0.5,651,0,9
+69,5abbee315542993f40c73c1d,dqn_seed44,comparison,hard,completed,,yes,0.0,0.0,619,0,6
+70,5ae2cda55542992decbdcdb7,dqn_seed44,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,710,0,9
+73,5abb11c15542992ccd8e7ef8,dqn_seed44,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,866,0,13
+79,5ae70369554299572ea54683,dqn_seed44,bridge,hard,completed,1918,1918,1.0,1.0,511,0,8
+80,5ae0de1455429924de1b71b4,dqn_seed44,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",orange juice,0.0,0.2666666666666667,236,0,26
+87,5ab5b0f75542992aa134a38c,dqn_seed44,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,836,0,10
+91,5a89d26b5542992e4fca83d1,dqn_seed44,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,890,0,8
+98,5a8c03415542995e66a4752a,dqn_seed44,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,685,0,15
+106,5ac37dd6554299218029dbdb,dqn_seed44,comparison,hard,completed,no,no,1.0,1.0,562,0,7
+108,5ac46bb05542991943173983,dqn_seed44,comparison,hard,completed,no,no,1.0,1.0,816,0,7
+116,5a7cc0d4554299452d57ba07,dqn_seed44,bridge,hard,completed,215th,215th,1.0,1.0,881,0,8
+117,5ac00584554299012d1db575,dqn_seed44,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,638,0,11
+128,5ab2a32f554299706120967b,dqn_seed44,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,654,0,9
+129,5a7e37095542995ed0d166d5,dqn_seed44,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,335,0,9
+136,5a7744555542994aec3b725b,dqn_seed44,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,713,0,9
+137,5ae207a65542994d89d5b317,dqn_seed44,comparison,hard,completed,Lavatera,Oplismenus,0.0,0.0,662,0,9
+138,5a7f18a35542994959419aa6,dqn_seed44,comparison,hard,completed,West,west,1.0,1.0,676,0,7
+140,5ae3f82a5542996836b02c01,dqn_seed44,bridge,hard,completed,1965,1965,1.0,1.0,592,0,8
+141,5a78d06355429974737f78b4,dqn_seed44,bridge,hard,completed,YouTube,YouTube,1.0,1.0,615,0,7
+147,5adcfe7f5542992c1e3a24f1,dqn_seed44,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,662,0,10
+148,5a7b8f5e554299294a54a9f6,dqn_seed44,bridge,hard,completed,,"1,864",0.0,0.0,554,0,6
+152,5a82d71555429966c78a6a94,dqn_seed44,comparison,hard,completed,yes,yes,1.0,1.0,465,0,7
+154,5a758ce05542992db947367c,dqn_seed44,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,737,0,9
+155,5a8dad37554299068b959d94,dqn_seed44,comparison,hard,completed,genus,genus,1.0,1.0,921,0,8
+156,5a7dedb55542995f4f402317,dqn_seed44,bridge,hard,completed,1837,1837,1.0,1.0,1249,0,9
+167,5a78ce79554299029c4b5ea1,dqn_seed44,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,417,0,8
+169,5ae4d1a355429913cc204513,dqn_seed44,bridge,hard,completed,T. J. Lavin,T. J. Lavin,1.0,1.0,535,0,12
+170,5a8a70ea55429970aeb702e4,dqn_seed44,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,509,0,9
+171,5a871a5e5542996432c5721e,dqn_seed44,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,700,0,10
+172,5ab96bf15542996be20204d8,dqn_seed44,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,694,0,8
+173,5a7349125542994cef4bc505,dqn_seed44,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,595,0,10
+177,5abbfa8f55429965836003cc,dqn_seed44,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,688,0,9
+186,5addf05a5542997dc79070cd,dqn_seed44,comparison,hard,completed,no,French film director,0.0,0.0,341,0,7
+189,5ae2090a5542997f29b3c214,dqn_seed44,bridge,hard,completed,Barbados,Barbados,1.0,1.0,683,0,8
+191,5abffa095542990832d3a1de,dqn_seed44,bridge,hard,completed,Albert,Albert,1.0,1.0,303,0,7
+192,5a89e57f5542992e4fca845d,dqn_seed44,bridge,hard,completed,Niger–Congo,Niger–Congo,1.0,1.0,641,0,11
+196,5ae6152d5542996de7b71b38,dqn_seed44,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,321,0,8
+198,5a8494b15542991dd0999d35,dqn_seed44,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,297,0,8
+202,5a8db348554299068b959dc2,dqn_seed44,bridge,hard,completed,Mad Love,Vivendi S.A.,0.0,0.0,633,0,8
+203,5a7568805542992db9473658,dqn_seed44,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,649,0,10
+207,5a88f180554299206df2b3cc,dqn_seed44,bridge,hard,completed,the Unification Church,the Unification Church,1.0,1.0,510,0,10
+208,5ae6371155429929b0807af1,dqn_seed44,bridge,hard,completed,Amsterdam Polka,Polka,0.0,0.6666666666666666,544,0,10
+213,5a80f4c2554299260e20a1da,dqn_seed44,bridge,hard,completed,Big Mamie,Big Mamie,1.0,1.0,691,0,9
+214,5a7747e15542994aec3b7266,dqn_seed44,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,786,0,9
+217,5a84a65d5542992a431d1a83,dqn_seed44,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,539,0,11
+223,5ab5fddb554299110f2199af,dqn_seed44,bridge,hard,completed,"Auditorium Theatre in Chicago, Illinois","Chicago, Illinois",0.0,0.5714285714285715,842,0,14
+224,5ae346365542991a06ce9985,dqn_seed44,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,600,0,14
+232,5a8aff3d55429971feec45df,dqn_seed44,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,798,0,9
+236,5a7571095542992d0ec05f97,dqn_seed44,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,402,0,9
+243,5a7a10755542996a35c170b1,dqn_seed44,bridge,hard,completed,acidify its surroundings,Peat moss can also acidify its surroundings by taking up cations,0.0,0.42857142857142855,1407,0,10
+247,5ac3d4b6554299204fd21e93,dqn_seed44,comparison,hard,completed,Paper,Paper,1.0,1.0,615,0,7
+250,5abdd08d5542991f6610604c,dqn_seed44,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,727,0,15
+258,5aba725455429901930fa7cc,dqn_seed44,bridge,hard,completed,400,"22,500 acres",0.0,0.0,647,0,7
+262,5a73f2035542993a88ae2ea8,dqn_seed44,bridge,hard,completed,Blue (Da Ba Dee),Blue,0.0,0.4,619,0,12
+266,5ac0aa955542997d64295a49,dqn_seed44,bridge,hard,completed,Innviertel,Innviertel,1.0,1.0,671,0,11
+267,5a8aecff55429950cd6afbef,dqn_seed44,bridge,hard,completed,,over 170,0.0,0.0,727,0,6
+268,5a7cc9db55429907fabef036,dqn_seed44,bridge,hard,completed,2008,2008,1.0,1.0,933,0,8
+270,5ab29486554299545a2cf9a4,dqn_seed44,comparison,hard,completed,no,Alt-J,0.0,0.0,319,0,7
+271,5a7ab1b055429927d897bef4,dqn_seed44,comparison,hard,completed,Sonya Scarlet,Sonya Scarlet,1.0,1.0,225,0,10
+272,5a8d9de2554299068b959d62,dqn_seed44,comparison,hard,completed,mathematician,mathematician,1.0,1.0,687,0,9
+273,5a83c2e25542996488c2e4bc,dqn_seed44,bridge,hard,completed,December,December 2013,0.0,0.6666666666666666,678,0,7
+274,5add61d65542995b365fab21,dqn_seed44,bridge,hard,completed,,Organizations could come together to address global issues,0.0,0.0,941,0,6
+276,5a7a93115542995eb53be86f,dqn_seed44,bridge,hard,completed,Sinngedichte,Sinngedichte,1.0,1.0,613,0,10
+278,5ae320a95542991a06ce992e,dqn_seed44,bridge,hard,completed,"about 26,000","about 26,000.",1.0,1.0,928,0,11
+281,5ae74eeb5542991bbc9761e1,dqn_seed44,bridge,hard,completed,PET,PET,1.0,1.0,568,0,7
+286,5a7cf4e355429907fabef062,dqn_seed44,bridge,hard,completed,president,president,1.0,1.0,490,0,8
+288,5a812cd555429926c1cdacfc,dqn_seed44,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,752,0,10
+289,5a85e5345542991dd0999ebb,dqn_seed44,bridge,hard,completed,clutch,hydraulic clutch,0.0,0.6666666666666666,294,0,8
+292,5ab2958a554299449642c911,dqn_seed44,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,1031,0,9
+294,5ac373195542995ef918c199,dqn_seed44,bridge,hard,completed,,"Hoffman Estates, Illinois",0.0,0.0,1167,0,6
+298,5ac25fa955429951e9e6858c,dqn_seed44,bridge,hard,completed,"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques","design, development, manufacture",0.0,0.3157894736842105,821,0,30
+305,5a739323554299623ed4abff,dqn_seed44,comparison,hard,completed,Kanichee Mine,Kanichee Mine,1.0,1.0,984,0,10
+306,5a8dae82554299068b959d99,dqn_seed44,bridge,hard,completed,1997,1997,1.0,1.0,638,0,8
+307,5a7d1bf65542995ed0d165f0,dqn_seed44,bridge,hard,completed,1988,1988,1.0,1.0,687,0,8
+310,5ac325495542995ef918c12e,dqn_seed44,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,676,0,9
+312,5a81456855429938b614231e,dqn_seed44,comparison,hard,completed,Old Dominion University,Old Dominion University,1.0,1.0,637,0,9
+316,5ae588cb55429960a22e0300,dqn_seed44,comparison,hard,completed,Chaerophyllum,Chaerophyllum,1.0,1.0,842,0,10
+322,5ac3e80b554299076e296ccd,dqn_seed44,bridge,hard,completed,swimming,swimming,1.0,1.0,801,0,8
+325,5a8d5ec2554299585d9e37c4,dqn_seed44,comparison,hard,completed,no,yes,0.0,0.0,728,0,7
+333,5a85ee635542994775f606b4,dqn_seed44,comparison,hard,completed,Dal Lake,Dal Lake,1.0,1.0,628,0,8
+335,5abffc0d5542990832d3a1e2,dqn_seed44,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,864,0,9
+338,5ab87fa255429934fafe6e00,dqn_seed44,bridge,hard,completed,"1,693","1,693",1.0,1.0,346,0,10
+342,5a84ed765542994c784dda8b,dqn_seed44,bridge,hard,completed,,rhyme,0.0,0.0,654,0,6
+347,5ab32256554299233954ff22,dqn_seed44,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,666,0,9
+354,5a81a84e5542990a1d231e4e,dqn_seed44,bridge,hard,completed,1942,1942,1.0,1.0,762,0,8
+356,5a7c54eb554299683c1c62e8,dqn_seed44,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,704,0,11
+357,5ae6537c5542991bbc9760c1,dqn_seed44,bridge,hard,completed,DreamWorks Animation,Andrew Adamson,0.0,0.0,976,0,9
+359,5a77321355429972597f1493,dqn_seed44,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,192,0,11
+361,5ae629215542995703ce8b34,dqn_seed44,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,411,0,8
+362,5ae4e29855429908b63264a9,dqn_seed44,bridge,hard,completed,Culiacán,city of Culiacán,0.0,0.5,320,0,10
+363,5ae1b1aa5542997283cd223f,dqn_seed44,bridge,hard,completed,Los Angeles Lakers,Los Angeles Lakers,1.0,1.0,1364,0,9
+365,5abe67ae5542991f6610616b,dqn_seed44,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,670,0,10
+366,5ab8634e5542990e739ec8de,dqn_seed44,bridge,hard,completed,claimed that Fama and French's research is period dependent,The Vanguard Group,0.0,0.0,249,0,17
+367,5a89dca8554299669944a5dd,dqn_seed44,bridge,hard,completed,Latka,Latka Gravas,0.0,0.6666666666666666,702,0,8
+373,5abb66c05542992ccd8e7f3e,dqn_seed44,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,599,0,9
+376,5a75f32055429976ec32bcb7,dqn_seed44,bridge,hard,completed,Jim Davis,Jim Davis,1.0,1.0,389,0,8
+378,5ae5ef105542996de7b71a72,dqn_seed44,bridge,hard,completed,Book of Judges,Book of Judges,1.0,1.0,931,0,9
+380,5ab8372255429919ba4e226b,dqn_seed44,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,675,0,10
+385,5ab67aba55429954757d32e7,dqn_seed44,bridge,hard,completed,Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,520,0,9
+386,5ae03cd855429924de1b7072,dqn_seed44,comparison,hard,completed,yes,yes,1.0,1.0,493,0,7
+400,5adf3c155542993a75d2643a,dqn_seed44,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,712,0,8
+401,5a8cf064554299585d9e3775,dqn_seed44,comparison,hard,completed,board games,board,0.0,0.6666666666666666,422,0,8
+404,5a84f5195542994c784dda9d,dqn_seed44,bridge,hard,completed,,Israeli Ambassador,0.0,0.0,426,0,6
+406,5ae3d67f5542992f92d8238f,dqn_seed44,bridge,hard,completed,,Louisiana Tech,0.0,0.0,380,0,6
+407,5a84b5ac5542991dd0999da4,dqn_seed44,comparison,hard,completed,American Bulldog,American Bulldog,1.0,1.0,548,0,9
+409,5a7633ad5542992db9473741,dqn_seed44,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,820,0,10
+411,5ab84f2c55429934fafe6d54,dqn_seed44,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,322,0,12
+413,5addd82c5542990dbb2f7eb9,dqn_seed44,comparison,hard,completed,no,no,1.0,1.0,526,0,7
+419,5a85c3a15542992a431d1b97,dqn_seed44,bridge,hard,completed,Massive Entertainment,Massive Entertainment,1.0,1.0,581,0,9
+424,5ade24e35542992fa25da6e6,dqn_seed44,bridge,hard,completed,CBS,CBS,1.0,1.0,703,0,8
+429,5ae4bbf05542995ad6573e32,dqn_seed44,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,510,0,10
+432,5ac00278554299012d1db56b,dqn_seed44,comparison,hard,completed,film director,director,0.0,0.6666666666666666,532,0,8
+436,5ae0613d5542993d6555eb22,dqn_seed44,bridge,hard,completed,Monticello,Monticello,1.0,1.0,1019,0,9
+442,5a79258a55429974737f79a8,dqn_seed44,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,536,0,13
+445,5ab7f0995542995dae37e9fb,dqn_seed44,comparison,hard,completed,no,no,1.0,1.0,776,0,7
+447,5ae26fad554299495565da6f,dqn_seed44,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,519,0,8
+448,5ae0968955429924de1b7105,dqn_seed44,bridge,hard,completed,the late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,1073,0,18
+450,5a7624b85542992db947372c,dqn_seed44,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,356,0,13
+458,5ae40d405542996836b02c28,dqn_seed44,bridge,hard,completed,North Avenue and First Avenue,North Avenue and First Avenue,1.0,1.0,555,0,11
+464,5a7568175542992d0ec05f88,dqn_seed44,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,236,0,12
+467,5a7265825542997f827839a3,dqn_seed44,bridge,hard,completed,silver,a silver medal,0.0,0.6666666666666666,1275,0,8
+473,5ae2eb7f55429928c423955b,dqn_seed44,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,1098,0,9
+479,5ae30aa05542992decbdcdd7,dqn_seed44,bridge,hard,completed,Savage Worlds Rifts,Dark Heresy,0.0,0.0,584,0,14
+480,5adf0ae45542992d7e9f9286,dqn_seed44,bridge,hard,completed,rural Orissa,Orissa,0.0,0.6666666666666666,842,0,10
+483,5ab48f245542990594ba9c66,dqn_seed44,comparison,hard,completed,yes,yes,1.0,1.0,740,0,7
+484,5ae3a1aa5542994393b9e72d,dqn_seed44,bridge,hard,completed,Lucky,"""Lucky""",1.0,1.0,743,0,8
+487,5a827e8455429940e5e1a8dd,dqn_seed44,bridge,hard,completed,Barry Humphries,My Gorgeous Life,0.0,0.0,636,0,10
+492,5ae0847455429945ae959394,dqn_seed44,comparison,hard,completed,no,no,1.0,1.0,554,0,7
+493,5a736f7c5542991f29ee2e18,dqn_seed44,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,1438,0,9
+494,5a7f0be055429930675135fe,dqn_seed44,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,271,0,9
+497,5ab70c41554299110f219a9d,dqn_seed44,bridge,hard,completed,John Snow,John Snow,1.0,1.0,958,0,8
+4,5a83d7d05542992ef85e237a,bm25_top5,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,637,0,10
+16,5a8b99c355429950cd6afd28,bm25_top5,bridge,hard,completed,Columbus,Columbus,1.0,1.0,579,0,8
+18,5ae532e955429908b632656f,bm25_top5,comparison,hard,completed,yes,Chilopsis,0.0,0.0,776,0,7
+25,5a8b515e55429971feec46bb,bm25_top5,bridge,hard,completed,Red Dead Revolver,Red Dead Redemption,0.0,0.6666666666666666,720,0,10
+27,5ae0039555429942ec259be1,bm25_top5,comparison,hard,completed,bi-monthly,Chicago,0.0,0.0,1080,0,9
+30,5a828c8355429966c78a6a50,bm25_top5,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,753,0,7
+31,5add64065542995b365fab25,bm25_top5,comparison,hard,completed,They are both poets.,poet and novelist,0.0,0.0,504,0,11
+32,5a8eabf755429917b4a5bdaa,bm25_top5,bridge,hard,completed,playback singer,Bollywood playback singer,0.0,0.8,533,0,9
+34,5a78f59755429970f5fffdf8,bm25_top5,comparison,hard,completed,Michael Monroe,Michael Monroe,1.0,1.0,526,0,8
+36,5ae2d8fb55429928c42394fa,bm25_top5,bridge,hard,completed,"Robins Air Force Base, Georgia",Brig Gen Augustine Warner Robins,0.0,0.20000000000000004,412,0,14
+38,5a78e3b955429974737f78f1,bm25_top5,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,405,0,9
+43,5ae7bdc05542993210983f29,bm25_top5,bridge,hard,completed,,skiing and mountaineering,0.0,0.0,502,0,6
+44,5ab283d9554299449642c8d8,bm25_top5,bridge,hard,completed,"Owensboro, Kentucky is about 110 miles from Louisville.",107 mi southwest of Louisville,0.0,0.15384615384615385,817,0,19
+48,5ab5a7f45542997d4ad1f1a5,bm25_top5,bridge,hard,completed,,University,0.0,0.0,914,0,6
+54,5a8f44135542992414482a24,bm25_top5,bridge,hard,completed,Sedgwick County,"Sedgwick County, Kansas",0.0,0.8,539,0,10
+56,5a888d535542997e5c09a617,bm25_top5,bridge,hard,completed,Cheshire County,"Cheshire County, New Hampshire",0.0,0.6666666666666666,741,0,10
+63,5a7c80ab55429907fabeefa3,bm25_top5,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,765,0,9
+65,5a749af055429979e28829b7,bm25_top5,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,790,0,11
+66,5a8b78775542997f31a41d3d,bm25_top5,bridge,hard,completed,Peshwa (Prime Minister),"""Peshwa"" (Prime Minister)",1.0,1.0,909,0,13
+69,5abbee315542993f40c73c1d,bm25_top5,comparison,hard,completed,no,yes,0.0,0.0,619,0,7
+70,5ae2cda55542992decbdcdb7,bm25_top5,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,710,0,9
+73,5abb11c15542992ccd8e7ef8,bm25_top5,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,1049,0,13
+79,5ae70369554299572ea54683,bm25_top5,bridge,hard,completed,1918,1918,1.0,1.0,770,0,8
+80,5ae0de1455429924de1b71b4,bm25_top5,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",orange juice,0.0,0.2666666666666667,607,0,26
+87,5ab5b0f75542992aa134a38c,bm25_top5,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,958,0,10
+91,5a89d26b5542992e4fca83d1,bm25_top5,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,890,0,8
+98,5a8c03415542995e66a4752a,bm25_top5,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,704,0,15
+106,5ac37dd6554299218029dbdb,bm25_top5,comparison,hard,completed,no,no,1.0,1.0,610,0,7
+108,5ac46bb05542991943173983,bm25_top5,comparison,hard,completed,no,no,1.0,1.0,816,0,7
+116,5a7cc0d4554299452d57ba07,bm25_top5,bridge,hard,completed,215th,215th,1.0,1.0,881,0,8
+117,5ac00584554299012d1db575,bm25_top5,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,530,0,11
+128,5ab2a32f554299706120967b,bm25_top5,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,956,0,9
+129,5a7e37095542995ed0d166d5,bm25_top5,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,493,0,9
+136,5a7744555542994aec3b725b,bm25_top5,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,666,0,9
+137,5ae207a65542994d89d5b317,bm25_top5,comparison,hard,completed,Lavatera,Oplismenus,0.0,0.0,989,0,9
+138,5a7f18a35542994959419aa6,bm25_top5,comparison,hard,completed,West,west,1.0,1.0,731,0,7
+140,5ae3f82a5542996836b02c01,bm25_top5,bridge,hard,completed,1957,1965,0.0,0.0,646,0,8
+141,5a78d06355429974737f78b4,bm25_top5,bridge,hard,completed,YouTube,YouTube,1.0,1.0,742,0,7
+147,5adcfe7f5542992c1e3a24f1,bm25_top5,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,789,0,10
+148,5a7b8f5e554299294a54a9f6,bm25_top5,bridge,hard,completed,"3,411","1,864",0.0,0.0,554,0,9
+152,5a82d71555429966c78a6a94,bm25_top5,comparison,hard,completed,yes,yes,1.0,1.0,694,0,7
+154,5a758ce05542992db947367c,bm25_top5,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,672,0,9
+155,5a8dad37554299068b959d94,bm25_top5,comparison,hard,completed,genus,genus,1.0,1.0,921,0,8
+156,5a7dedb55542995f4f402317,bm25_top5,bridge,hard,completed,1837,1837,1.0,1.0,1151,0,8
+167,5a78ce79554299029c4b5ea1,bm25_top5,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,732,0,8
+169,5ae4d1a355429913cc204513,bm25_top5,bridge,hard,completed,,T. J. Lavin,0.0,0.0,919,0,6
+170,5a8a70ea55429970aeb702e4,bm25_top5,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,691,0,9
+171,5a871a5e5542996432c5721e,bm25_top5,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,987,0,10
+172,5ab96bf15542996be20204d8,bm25_top5,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,947,0,8
+173,5a7349125542994cef4bc505,bm25_top5,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,595,0,10
+177,5abbfa8f55429965836003cc,bm25_top5,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,926,0,9
+186,5addf05a5542997dc79070cd,bm25_top5,comparison,hard,completed,no,French film director,0.0,0.0,602,0,7
+189,5ae2090a5542997f29b3c214,bm25_top5,bridge,hard,completed,Barbados,Barbados,1.0,1.0,732,0,8
+191,5abffa095542990832d3a1de,bm25_top5,bridge,hard,completed,Albert,Albert,1.0,1.0,794,0,7
+192,5a89e57f5542992e4fca845d,bm25_top5,bridge,hard,completed,Niger–Congo,Niger–Congo,1.0,1.0,655,0,11
+196,5ae6152d5542996de7b71b38,bm25_top5,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,757,0,8
+198,5a8494b15542991dd0999d35,bm25_top5,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,778,0,8
+202,5a8db348554299068b959dc2,bm25_top5,bridge,hard,completed,Mad Love,Vivendi S.A.,0.0,0.0,642,0,8
+203,5a7568805542992db9473658,bm25_top5,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,717,0,10
+207,5a88f180554299206df2b3cc,bm25_top5,bridge,hard,completed,the Unification Church,the Unification Church,1.0,1.0,1300,0,10
+208,5ae6371155429929b0807af1,bm25_top5,bridge,hard,completed,Amsterdam Polka,Polka,0.0,0.6666666666666666,963,0,10
+213,5a80f4c2554299260e20a1da,bm25_top5,bridge,hard,completed,Big Mamie,Big Mamie,1.0,1.0,653,0,9
+214,5a7747e15542994aec3b7266,bm25_top5,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,927,0,9
+217,5a84a65d5542992a431d1a83,bm25_top5,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,782,0,11
+223,5ab5fddb554299110f2199af,bm25_top5,bridge,hard,completed,"Auditorium Theatre in Chicago, Illinois","Chicago, Illinois",0.0,0.5714285714285715,842,0,14
+224,5ae346365542991a06ce9985,bm25_top5,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,706,0,14
+232,5a8aff3d55429971feec45df,bm25_top5,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,776,0,12
+236,5a7571095542992d0ec05f97,bm25_top5,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,670,0,9
+243,5a7a10755542996a35c170b1,bm25_top5,bridge,hard,completed,acidify its surroundings,Peat moss can also acidify its surroundings by taking up cations,0.0,0.42857142857142855,1457,0,10
+247,5ac3d4b6554299204fd21e93,bm25_top5,comparison,hard,completed,Paper,Paper,1.0,1.0,789,0,7
+250,5abdd08d5542991f6610604c,bm25_top5,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,585,0,15
+258,5aba725455429901930fa7cc,bm25_top5,bridge,hard,completed,400,"22,500 acres",0.0,0.0,647,0,7
+262,5a73f2035542993a88ae2ea8,bm25_top5,bridge,hard,completed,Blue (Da Ba Dee),Blue,0.0,0.4,761,0,12
+266,5ac0aa955542997d64295a49,bm25_top5,bridge,hard,completed,Innviertel,Innviertel,1.0,1.0,675,0,11
+267,5a8aecff55429950cd6afbef,bm25_top5,bridge,hard,completed,170,over 170,0.0,0.6666666666666666,1226,0,7
+268,5a7cc9db55429907fabef036,bm25_top5,bridge,hard,completed,2008,2008,1.0,1.0,933,0,8
+270,5ab29486554299545a2cf9a4,bm25_top5,comparison,hard,completed,,Alt-J,0.0,0.0,981,0,6
+271,5a7ab1b055429927d897bef4,bm25_top5,comparison,hard,completed,Sonya Scarlet,Sonya Scarlet,1.0,1.0,551,0,10
+272,5a8d9de2554299068b959d62,bm25_top5,comparison,hard,completed,mathematician,mathematician,1.0,1.0,821,0,9
+273,5a83c2e25542996488c2e4bc,bm25_top5,bridge,hard,completed,,December 2013,0.0,0.0,673,0,6
+274,5add61d65542995b365fab21,bm25_top5,bridge,hard,completed,the World Summit of Nobel Peace Laureates,Organizations could come together to address global issues,0.0,0.0,1153,0,14
+276,5a7a93115542995eb53be86f,bm25_top5,bridge,hard,completed,Sinngedichte,Sinngedichte,1.0,1.0,718,0,10
+278,5ae320a95542991a06ce992e,bm25_top5,bridge,hard,completed,"about 26,000","about 26,000.",1.0,1.0,652,0,11
+281,5ae74eeb5542991bbc9761e1,bm25_top5,bridge,hard,completed,PET,PET,1.0,1.0,620,0,7
+286,5a7cf4e355429907fabef062,bm25_top5,bridge,hard,completed,president,president,1.0,1.0,840,0,8
+288,5a812cd555429926c1cdacfc,bm25_top5,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,752,0,10
+289,5a85e5345542991dd0999ebb,bm25_top5,bridge,hard,completed,hydraulic brake,hydraulic clutch,0.0,0.5,600,0,9
+292,5ab2958a554299449642c911,bm25_top5,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,1031,0,9
+294,5ac373195542995ef918c199,bm25_top5,bridge,hard,completed,"Hoffman Estates, Illinois","Hoffman Estates, Illinois",1.0,1.0,1121,0,13
+298,5ac25fa955429951e9e6858c,bm25_top5,bridge,hard,completed,"the design, development, manufacture and sale of vehicles bearing the Jaguar and Land Rover (including Range Rover) marques","design, development, manufacture",0.0,0.3157894736842105,969,0,30
+305,5a739323554299623ed4abff,bm25_top5,comparison,hard,completed,Kanichee Mine,Kanichee Mine,1.0,1.0,914,0,10
+306,5a8dae82554299068b959d99,bm25_top5,bridge,hard,completed,,1997,0.0,0.0,781,0,6
+307,5a7d1bf65542995ed0d165f0,bm25_top5,bridge,hard,completed,1988,1988,1.0,1.0,757,0,8
+310,5ac325495542995ef918c12e,bm25_top5,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,919,0,9
+312,5a81456855429938b614231e,bm25_top5,comparison,hard,completed,Valparaiso University,Old Dominion University,0.0,0.4,647,0,11
+316,5ae588cb55429960a22e0300,bm25_top5,comparison,hard,completed,yes,Chaerophyllum,0.0,0.0,842,0,7
+322,5ac3e80b554299076e296ccd,bm25_top5,bridge,hard,completed,swimming,swimming,1.0,1.0,818,0,8
+325,5a8d5ec2554299585d9e37c4,bm25_top5,comparison,hard,completed,no,yes,0.0,0.0,637,0,7
+333,5a85ee635542994775f606b4,bm25_top5,comparison,hard,completed,Waterton Lake,Dal Lake,0.0,0.5,842,0,9
+335,5abffc0d5542990832d3a1e2,bm25_top5,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,856,0,9
+338,5ab87fa255429934fafe6e00,bm25_top5,bridge,hard,completed,2660,"1,693",0.0,0.0,811,0,8
+342,5a84ed765542994c784dda8b,bm25_top5,bridge,hard,completed,nursery rhyme,rhyme,0.0,0.6666666666666666,654,0,10
+347,5ab32256554299233954ff22,bm25_top5,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,716,0,9
+354,5a81a84e5542990a1d231e4e,bm25_top5,bridge,hard,completed,1942,1942,1.0,1.0,832,0,8
+356,5a7c54eb554299683c1c62e8,bm25_top5,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,692,0,11
+357,5ae6537c5542991bbc9760c1,bm25_top5,bridge,hard,completed,DreamWorks Animation,Andrew Adamson,0.0,0.0,1168,0,9
+359,5a77321355429972597f1493,bm25_top5,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,468,0,11
+361,5ae629215542995703ce8b34,bm25_top5,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,536,0,8
+362,5ae4e29855429908b63264a9,bm25_top5,bridge,hard,completed,"Culiacán, Sinaloa, in the northwest of Mexico",city of Culiacán,0.0,0.4444444444444444,592,0,20
+363,5ae1b1aa5542997283cd223f,bm25_top5,bridge,hard,completed,Lakers,Los Angeles Lakers,0.0,0.5,1573,0,8
+365,5abe67ae5542991f6610616b,bm25_top5,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,1027,0,10
+366,5ab8634e5542990e739ec8de,bm25_top5,bridge,hard,completed,Fama and French's research is period dependent.,The Vanguard Group,0.0,0.0,1077,0,16
+367,5a89dca8554299669944a5dd,bm25_top5,bridge,hard,completed,Latka Gravas,Latka Gravas,1.0,1.0,637,0,10
+373,5abb66c05542992ccd8e7f3e,bm25_top5,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,722,0,9
+376,5a75f32055429976ec32bcb7,bm25_top5,bridge,hard,completed,Jim Davis,Jim Davis,1.0,1.0,668,0,8
+378,5ae5ef105542996de7b71a72,bm25_top5,bridge,hard,completed,Book of Judges,Book of Judges,1.0,1.0,935,0,9
+380,5ab8372255429919ba4e226b,bm25_top5,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,1001,0,10
+385,5ab67aba55429954757d32e7,bm25_top5,bridge,hard,completed,Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,1106,0,9
+386,5ae03cd855429924de1b7072,bm25_top5,comparison,hard,completed,yes,yes,1.0,1.0,694,0,7
+400,5adf3c155542993a75d2643a,bm25_top5,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,792,0,8
+401,5a8cf064554299585d9e3775,bm25_top5,comparison,hard,completed,board games,board,0.0,0.6666666666666666,503,0,8
+404,5a84f5195542994c784dda9d,bm25_top5,bridge,hard,completed,Ron Dermer,Israeli Ambassador,0.0,0.0,523,0,10
+406,5ae3d67f5542992f92d8238f,bm25_top5,bridge,hard,completed,,Louisiana Tech,0.0,0.0,676,0,6
+407,5a84b5ac5542991dd0999da4,bm25_top5,comparison,hard,completed,the American Bulldog,American Bulldog,1.0,1.0,931,0,10
+409,5a7633ad5542992db9473741,bm25_top5,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,1133,0,10
+411,5ab84f2c55429934fafe6d54,bm25_top5,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,609,0,12
+413,5addd82c5542990dbb2f7eb9,bm25_top5,comparison,hard,completed,no,no,1.0,1.0,590,0,7
+419,5a85c3a15542992a431d1b97,bm25_top5,bridge,hard,completed,Massive Entertainment,Massive Entertainment,1.0,1.0,753,0,9
+424,5ade24e35542992fa25da6e6,bm25_top5,bridge,hard,completed,CBS,CBS,1.0,1.0,929,0,8
+429,5ae4bbf05542995ad6573e32,bm25_top5,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,710,0,10
+432,5ac00278554299012d1db56b,bm25_top5,comparison,hard,completed,film director,director,0.0,0.6666666666666666,679,0,8
+436,5ae0613d5542993d6555eb22,bm25_top5,bridge,hard,completed,Monticello,Monticello,1.0,1.0,737,0,9
+442,5a79258a55429974737f79a8,bm25_top5,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,606,0,13
+445,5ab7f0995542995dae37e9fb,bm25_top5,comparison,hard,completed,no,no,1.0,1.0,805,0,7
+447,5ae26fad554299495565da6f,bm25_top5,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,691,0,8
+448,5ae0968955429924de1b7105,bm25_top5,bridge,hard,completed,late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,1153,0,17
+450,5a7624b85542992db947372c,bm25_top5,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,512,0,13
+458,5ae40d405542996836b02c28,bm25_top5,bridge,hard,completed,North Avenue and First Avenue,North Avenue and First Avenue,1.0,1.0,667,0,11
+464,5a7568175542992d0ec05f88,bm25_top5,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,397,0,12
+467,5a7265825542997f827839a3,bm25_top5,bridge,hard,completed,silver medal,a silver medal,1.0,1.0,1232,0,9
+473,5ae2eb7f55429928c423955b,bm25_top5,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,1190,0,9
+479,5ae30aa05542992decbdcdd7,bm25_top5,bridge,hard,completed,Dark Heresy,Dark Heresy,1.0,1.0,707,0,9
+480,5adf0ae45542992d7e9f9286,bm25_top5,bridge,hard,completed,rural Orissa,Orissa,0.0,0.6666666666666666,651,0,10
+483,5ab48f245542990594ba9c66,bm25_top5,comparison,hard,completed,yes,yes,1.0,1.0,744,0,7
+484,5ae3a1aa5542994393b9e72d,bm25_top5,bridge,hard,completed,Lucky,"""Lucky""",1.0,1.0,708,0,8
+487,5a827e8455429940e5e1a8dd,bm25_top5,bridge,hard,completed,Barry Humphries,My Gorgeous Life,0.0,0.0,598,0,10
+492,5ae0847455429945ae959394,bm25_top5,comparison,hard,completed,no,no,1.0,1.0,558,0,7
+493,5a736f7c5542991f29ee2e18,bm25_top5,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,1457,0,9
+494,5a7f0be055429930675135fe,bm25_top5,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,371,0,9
+497,5ab70c41554299110f219a9d,bm25_top5,bridge,hard,completed,John Snow,John Snow,1.0,1.0,958,0,8
+4,5a83d7d05542992ef85e237a,dense_top5,bridge,hard,completed,Statue of Liberty,Liberty Enlightening the World,0.0,0.3333333333333333,711,0,10
+16,5a8b99c355429950cd6afd28,dense_top5,bridge,hard,completed,Columbus,Columbus,1.0,1.0,411,0,8
+18,5ae532e955429908b632656f,dense_top5,comparison,hard,completed,yes,Chilopsis,0.0,0.0,685,0,7
+25,5a8b515e55429971feec46bb,dense_top5,bridge,hard,completed,Red Dead Redemption,Red Dead Redemption,1.0,1.0,1017,0,10
+27,5ae0039555429942ec259be1,dense_top5,comparison,hard,completed,MetroSource,Chicago,0.0,0.0,1071,0,9
+30,5a828c8355429966c78a6a50,dense_top5,bridge,hard,completed,yes,Henry J. Kaiser,0.0,0.0,789,0,7
+31,5add64065542995b365fab25,dense_top5,comparison,hard,completed,,poet and novelist,0.0,0.0,567,0,6
+32,5a8eabf755429917b4a5bdaa,dense_top5,bridge,hard,completed,playback singer,Bollywood playback singer,0.0,0.8,533,0,9
+34,5a78f59755429970f5fffdf8,dense_top5,comparison,hard,completed,Michael Monroe,Michael Monroe,1.0,1.0,700,0,8
+36,5ae2d8fb55429928c42394fa,dense_top5,bridge,hard,completed,Robins Air Force Base,Brig Gen Augustine Warner Robins,0.0,0.22222222222222224,428,0,11
+38,5a78e3b955429974737f78f1,dense_top5,comparison,hard,completed,Sherwood Stewart,Sherwood Stewart,1.0,1.0,324,0,9
+43,5ae7bdc05542993210983f29,dense_top5,bridge,hard,completed,,skiing and mountaineering,0.0,0.0,457,0,6
+44,5ab283d9554299449642c8d8,dense_top5,bridge,hard,completed,,107 mi southwest of Louisville,0.0,0.0,709,0,6
+48,5ab5a7f45542997d4ad1f1a5,dense_top5,bridge,hard,completed,,University,0.0,0.0,1020,0,6
+54,5a8f44135542992414482a24,dense_top5,bridge,hard,completed,Sedgwick,"Sedgwick County, Kansas",0.0,0.5,582,0,9
+56,5a888d535542997e5c09a617,dense_top5,bridge,hard,completed,Cheshire County,"Cheshire County, New Hampshire",0.0,0.6666666666666666,860,0,10
+63,5a7c80ab55429907fabeefa3,dense_top5,bridge,hard,completed,Norbertine,Norbertine,1.0,1.0,592,0,9
+65,5a749af055429979e28829b7,dense_top5,comparison,hard,completed,The Apple Dumpling Gang,The Apple Dumpling Gang,1.0,1.0,703,0,11
+66,5a8b78775542997f31a41d3d,dense_top5,bridge,hard,completed,Peshwa,"""Peshwa"" (Prime Minister)",0.0,0.5,942,0,9
+69,5abbee315542993f40c73c1d,dense_top5,comparison,hard,completed,,yes,0.0,0.0,758,0,6
+70,5ae2cda55542992decbdcdb7,dense_top5,bridge,hard,completed,Bryan White,Bryan Shelton White,0.0,0.8,639,0,9
+73,5abb11c15542992ccd8e7ef8,dense_top5,bridge,hard,completed,"March 30, 2025","March 30, 2025",1.0,1.0,863,0,13
+79,5ae70369554299572ea54683,dense_top5,bridge,hard,completed,1918,1918,1.0,1.0,947,0,8
+80,5ae0de1455429924de1b71b4,dense_top5,bridge,hard,completed,"a mixture of ice, orange juice, sweetener, milk, powdered egg whites and vanilla flavoring",orange juice,0.0,0.2666666666666667,528,0,26
+87,5ab5b0f75542992aa134a38c,dense_top5,bridge,hard,completed,Mona Leaves-a,"""Mona Leaves-a""",1.0,1.0,899,0,10
+91,5a89d26b5542992e4fca83d1,dense_top5,bridge,hard,completed,Donald Duck,Donald Duck,1.0,1.0,835,0,8
+98,5a8c03415542995e66a4752a,dense_top5,bridge,hard,completed,Grand Duke Konstantin Konstantinovich of Russia,Grand Duke Konstantin Konstantinovich of Russia,1.0,1.0,606,0,15
+106,5ac37dd6554299218029dbdb,dense_top5,comparison,hard,completed,no,no,1.0,1.0,508,0,7
+108,5ac46bb05542991943173983,dense_top5,comparison,hard,completed,no,no,1.0,1.0,690,0,7
+116,5a7cc0d4554299452d57ba07,dense_top5,bridge,hard,completed,215th,215th,1.0,1.0,819,0,8
+117,5ac00584554299012d1db575,dense_top5,bridge,hard,completed,1 August 1971,1 August 1971,1.0,1.0,593,0,11
+128,5ab2a32f554299706120967b,dense_top5,bridge,hard,completed,Tel Aviv University,Tel Aviv University,1.0,1.0,966,0,9
+129,5a7e37095542995ed0d166d5,dense_top5,comparison,hard,completed,Sinclair Hill,Sinclair Hill,1.0,1.0,435,0,9
+136,5a7744555542994aec3b725b,dense_top5,bridge,hard,completed,Elkmont,"Elkmont, Tennessee",0.0,0.6666666666666666,676,0,9
+137,5ae207a65542994d89d5b317,dense_top5,comparison,hard,completed,Lavatera,Oplismenus,0.0,0.0,944,0,9
+138,5a7f18a35542994959419aa6,dense_top5,comparison,hard,completed,west,west,1.0,1.0,695,0,7
+140,5ae3f82a5542996836b02c01,dense_top5,bridge,hard,completed,1965,1965,1.0,1.0,592,0,8
+141,5a78d06355429974737f78b4,dense_top5,bridge,hard,completed,YouTube,YouTube,1.0,1.0,695,0,7
+147,5adcfe7f5542992c1e3a24f1,dense_top5,bridge,hard,completed,Felipe Calderón,Felipe de Jesús Calderón Hinojosa,0.0,0.5714285714285715,758,0,10
+148,5a7b8f5e554299294a54a9f6,dense_top5,bridge,hard,completed,"6,271","1,864",0.0,0.0,639,0,9
+152,5a82d71555429966c78a6a94,dense_top5,comparison,hard,completed,yes,yes,1.0,1.0,589,0,7
+154,5a758ce05542992db947367c,dense_top5,bridge,hard,completed,Jenny Bae,Jenny Bae,1.0,1.0,737,0,9
+155,5a8dad37554299068b959d94,dense_top5,comparison,hard,completed,genus,genus,1.0,1.0,883,0,8
+156,5a7dedb55542995f4f402317,dense_top5,bridge,hard,completed,1837,1837,1.0,1.0,1285,0,8
+167,5a78ce79554299029c4b5ea1,dense_top5,bridge,hard,completed,Mathilde,Queen Mathilde,0.0,0.6666666666666666,832,0,8
+169,5ae4d1a355429913cc204513,dense_top5,bridge,hard,completed,T. J. Lavin,T. J. Lavin,1.0,1.0,853,0,12
+170,5a8a70ea55429970aeb702e4,dense_top5,bridge,hard,completed,National Subscription Television,National Subscription Television,1.0,1.0,576,0,9
+171,5a871a5e5542996432c5721e,dense_top5,bridge,hard,completed,Jett Rink,ranch hand Jett Rink,0.0,0.6666666666666666,1024,0,10
+172,5ab96bf15542996be20204d8,dense_top5,bridge,hard,completed,Germanicus,Germanicus,1.0,1.0,901,0,8
+173,5a7349125542994cef4bc505,dense_top5,bridge,hard,completed,Mr. Nice Guy,Mr. Nice Guy,1.0,1.0,595,0,10
+177,5abbfa8f55429965836003cc,dense_top5,bridge,hard,completed,Regional League North,Regional League North,1.0,1.0,688,0,9
+186,5addf05a5542997dc79070cd,dense_top5,comparison,hard,completed,no,French film director,0.0,0.0,472,0,7
+189,5ae2090a5542997f29b3c214,dense_top5,bridge,hard,completed,Barbados,Barbados,1.0,1.0,682,0,8
+191,5abffa095542990832d3a1de,dense_top5,bridge,hard,completed,Albert,Albert,1.0,1.0,785,0,7
+192,5a89e57f5542992e4fca845d,dense_top5,bridge,hard,completed,Niger-Congo,Niger–Congo,0.0,0.0,896,0,10
+196,5ae6152d5542996de7b71b38,dense_top5,bridge,hard,completed,Bo Welch,"Robert W. ""Bo"" Welch III",0.0,0.5714285714285715,741,0,8
+198,5a8494b15542991dd0999d35,dense_top5,comparison,hard,completed,Allure,Allure is an American women’s beauty magazine,0.0,0.2857142857142857,778,0,8
+202,5a8db348554299068b959dc2,dense_top5,bridge,hard,completed,Mad Love,Vivendi S.A.,0.0,0.0,527,0,8
+203,5a7568805542992db9473658,dense_top5,bridge,hard,completed,Antonio Lippi,Antonio Lippi,1.0,1.0,521,0,10
+207,5a88f180554299206df2b3cc,dense_top5,bridge,hard,completed,,the Unification Church,0.0,0.0,1355,0,6
+208,5ae6371155429929b0807af1,dense_top5,bridge,hard,completed,Amsterdam Polka,Polka,0.0,0.6666666666666666,789,0,10
+213,5a80f4c2554299260e20a1da,dense_top5,bridge,hard,completed,Big Mamie,Big Mamie,1.0,1.0,742,0,9
+214,5a7747e15542994aec3b7266,dense_top5,bridge,hard,completed,Lonestar,Lonestar,1.0,1.0,877,0,9
+217,5a84a65d5542992a431d1a83,dense_top5,bridge,hard,completed,University of Texas at Austin,University of Texas at Austin,1.0,1.0,905,0,14
+223,5ab5fddb554299110f2199af,dense_top5,bridge,hard,completed,,"Chicago, Illinois",0.0,0.0,874,0,6
+224,5ae346365542991a06ce9985,dense_top5,bridge,hard,completed,Walt Disney and Ub Iwerks,Walt Disney and Ub Iwerks,1.0,1.0,667,0,14
+232,5a8aff3d55429971feec45df,dense_top5,bridge,hard,completed,Eric Allan Kramer,Eric Allan Kramer,1.0,1.0,830,0,12
+236,5a7571095542992d0ec05f97,dense_top5,bridge,hard,completed,Paula Patton,Paula Maxine Patton,0.0,0.8,697,0,9
+243,5a7a10755542996a35c170b1,dense_top5,bridge,hard,completed,acidify,Peat moss can also acidify its surroundings by taking up cations,0.0,0.16666666666666669,1298,0,8
+247,5ac3d4b6554299204fd21e93,dense_top5,comparison,hard,completed,Paper,Paper,1.0,1.0,799,0,7
+250,5abdd08d5542991f6610604c,dense_top5,bridge,hard,completed,Guardians of the Galaxy Vol. 2,Guardians of the Galaxy Vol. 2,1.0,1.0,695,0,15
+258,5aba725455429901930fa7cc,dense_top5,bridge,hard,completed,400,"22,500 acres",0.0,0.0,565,0,7
+262,5a73f2035542993a88ae2ea8,dense_top5,bridge,hard,completed,Blue (Da Ba Dee),Blue,0.0,0.4,714,0,12
+266,5ac0aa955542997d64295a49,dense_top5,bridge,hard,completed,Innviertel region of western Upper Austria,Innviertel,0.0,0.2857142857142857,627,0,16
+267,5a8aecff55429950cd6afbef,dense_top5,bridge,hard,completed,over 170,over 170,1.0,1.0,1186,0,9
+268,5a7cc9db55429907fabef036,dense_top5,bridge,hard,completed,2008,2008,1.0,1.0,867,0,8
+270,5ab29486554299545a2cf9a4,dense_top5,comparison,hard,completed,Dada,Alt-J,0.0,0.0,733,0,8
+271,5a7ab1b055429927d897bef4,dense_top5,comparison,hard,completed,Sonya Scarlet,Sonya Scarlet,1.0,1.0,558,0,10
+272,5a8d9de2554299068b959d62,dense_top5,comparison,hard,completed,mathematician,mathematician,1.0,1.0,635,0,9
+273,5a83c2e25542996488c2e4bc,dense_top5,bridge,hard,completed,,December 2013,0.0,0.0,827,0,6
+274,5add61d65542995b365fab21,dense_top5,bridge,hard,completed,,Organizations could come together to address global issues,0.0,0.0,941,0,6
+276,5a7a93115542995eb53be86f,dense_top5,bridge,hard,completed,,Sinngedichte,0.0,0.0,570,0,6
+278,5ae320a95542991a06ce992e,dense_top5,bridge,hard,completed,,"about 26,000.",0.0,0.0,822,0,6
+281,5ae74eeb5542991bbc9761e1,dense_top5,bridge,hard,completed,PET,PET,1.0,1.0,541,0,7
+286,5a7cf4e355429907fabef062,dense_top5,bridge,hard,completed,president,president,1.0,1.0,848,0,8
+288,5a812cd555429926c1cdacfc,dense_top5,comparison,hard,completed,Flaming volcano,The flaming volcano,1.0,1.0,567,0,10
+289,5a85e5345542991dd0999ebb,dense_top5,bridge,hard,completed,hydraulic brake,hydraulic clutch,0.0,0.5,826,0,9
+292,5ab2958a554299449642c911,dense_top5,bridge,hard,completed,Alan Tudyk,Alan Tudyk,1.0,1.0,1010,0,9
+294,5ac373195542995ef918c199,dense_top5,bridge,hard,completed,,"Hoffman Estates, Illinois",0.0,0.0,1178,0,6
+298,5ac25fa955429951e9e6858c,dense_top5,bridge,hard,completed,car design,"design, development, manufacture",0.0,0.4,798,0,8
+305,5a739323554299623ed4abff,dense_top5,comparison,hard,completed,Kanichee Mine,Kanichee Mine,1.0,1.0,970,0,10
+306,5a8dae82554299068b959d99,dense_top5,bridge,hard,completed,,1997,0.0,0.0,615,0,6
+307,5a7d1bf65542995ed0d165f0,dense_top5,bridge,hard,completed,1988,1988,1.0,1.0,713,0,8
+310,5ac325495542995ef918c12e,dense_top5,bridge,hard,completed,Ashanti Region,Ashanti Region of Ghana,0.0,0.6666666666666666,676,0,9
+312,5a81456855429938b614231e,dense_top5,comparison,hard,completed,Old Dominion University,Old Dominion University,1.0,1.0,538,0,9
+316,5ae588cb55429960a22e0300,dense_top5,comparison,hard,completed,Chaerophyllum,Chaerophyllum,1.0,1.0,620,0,10
+322,5ac3e80b554299076e296ccd,dense_top5,bridge,hard,completed,swimming,swimming,1.0,1.0,763,0,8
+325,5a8d5ec2554299585d9e37c4,dense_top5,comparison,hard,completed,no,yes,0.0,0.0,637,0,7
+333,5a85ee635542994775f606b4,dense_top5,comparison,hard,completed,Waterton Lake,Dal Lake,0.0,0.5,595,0,9
+335,5abffc0d5542990832d3a1e2,dense_top5,bridge,hard,completed,nuclear weapons,nuclear weapons,1.0,1.0,864,0,9
+338,5ab87fa255429934fafe6e00,dense_top5,bridge,hard,completed,"2,660","1,693",0.0,0.0,448,0,9
+342,5a84ed765542994c784dda8b,dense_top5,bridge,hard,completed,,rhyme,0.0,0.0,601,0,6
+347,5ab32256554299233954ff22,dense_top5,bridge,hard,completed,Chief Strategy Officer,Chief Strategy Officer,1.0,1.0,591,0,9
+354,5a81a84e5542990a1d231e4e,dense_top5,bridge,hard,completed,1941,1942,0.0,0.0,668,0,8
+356,5a7c54eb554299683c1c62e8,dense_top5,bridge,hard,completed,Heather Langenkamp,Heather Langenkamp,1.0,1.0,715,0,11
+357,5ae6537c5542991bbc9760c1,dense_top5,bridge,hard,completed,DreamWorks Animation,Andrew Adamson,0.0,0.0,985,0,9
+359,5a77321355429972597f1493,dense_top5,comparison,hard,completed,The Agronomist,The Agronomist,1.0,1.0,509,0,11
+361,5ae629215542995703ce8b34,dense_top5,bridge,hard,completed,Adelaide,Adelaide,1.0,1.0,481,0,8
+362,5ae4e29855429908b63264a9,dense_top5,bridge,hard,completed,"Culiacán, Sinaloa",city of Culiacán,0.0,0.4,545,0,14
+363,5ae1b1aa5542997283cd223f,dense_top5,bridge,hard,completed,Los Angeles Lakers,Los Angeles Lakers,1.0,1.0,1037,0,9
+365,5abe67ae5542991f6610616b,dense_top5,bridge,hard,completed,Seacoast Region,Seacoast Region,1.0,1.0,938,0,10
+366,5ab8634e5542990e739ec8de,dense_top5,bridge,hard,completed,Fama and French's research is period dependent.,The Vanguard Group,0.0,0.0,909,0,16
+367,5a89dca8554299669944a5dd,dense_top5,bridge,hard,completed,Latka,Latka Gravas,0.0,0.6666666666666666,654,0,8
+373,5abb66c05542992ccd8e7f3e,dense_top5,bridge,hard,completed,spot-fixing,spot-fixing,1.0,1.0,686,0,9
+376,5a75f32055429976ec32bcb7,dense_top5,bridge,hard,completed,Jim Davis,Jim Davis,1.0,1.0,668,0,8
+378,5ae5ef105542996de7b71a72,dense_top5,bridge,hard,completed,Book of Judges,Book of Judges,1.0,1.0,790,0,9
+380,5ab8372255429919ba4e226b,dense_top5,bridge,hard,completed,Fleetwood Mac,Fleetwood Mac,1.0,1.0,994,0,10
+385,5ab67aba55429954757d32e7,dense_top5,bridge,hard,completed,Imperial Japanese Army,Imperial Japanese Army,1.0,1.0,1030,0,9
+386,5ae03cd855429924de1b7072,dense_top5,comparison,hard,completed,yes,yes,1.0,1.0,511,0,7
+400,5adf3c155542993a75d2643a,dense_top5,bridge,hard,completed,Juliet,Anne Perry,0.0,0.0,752,0,8
+401,5a8cf064554299585d9e3775,dense_top5,comparison,hard,completed,board games,board,0.0,0.6666666666666666,422,0,8
+404,5a84f5195542994c784dda9d,dense_top5,bridge,hard,completed,,Israeli Ambassador,0.0,0.0,582,0,6
+406,5ae3d67f5542992f92d8238f,dense_top5,bridge,hard,completed,,Louisiana Tech,0.0,0.0,756,0,6
+407,5a84b5ac5542991dd0999da4,dense_top5,comparison,hard,completed,American Bulldog,American Bulldog,1.0,1.0,556,0,9
+409,5a7633ad5542992db9473741,dense_top5,comparison,hard,completed,Seven Days Battles,The Seven Days Battles,1.0,1.0,709,0,10
+411,5ab84f2c55429934fafe6d54,dense_top5,bridge,hard,completed,Alice's Adventures in Wonderland,Alice's Adventures in Wonderland,1.0,1.0,536,0,12
+413,5addd82c5542990dbb2f7eb9,dense_top5,comparison,hard,completed,no,no,1.0,1.0,526,0,7
+419,5a85c3a15542992a431d1b97,dense_top5,bridge,hard,completed,Ubisoft,Massive Entertainment,0.0,0.0,699,0,9
+424,5ade24e35542992fa25da6e6,dense_top5,bridge,hard,completed,CBS,CBS,1.0,1.0,1036,0,8
+429,5ae4bbf05542995ad6573e32,dense_top5,bridge,hard,completed,People v. Turner,People v. Turner,1.0,1.0,583,0,10
+432,5ac00278554299012d1db56b,dense_top5,comparison,hard,completed,film director,director,0.0,0.6666666666666666,714,0,8
+436,5ae0613d5542993d6555eb22,dense_top5,bridge,hard,completed,Monticello,Monticello,1.0,1.0,1019,0,9
+442,5a79258a55429974737f79a8,dense_top5,bridge,hard,completed,1200000 oilbbl/d,1200000 oilbbl/d,1.0,1.0,562,0,13
+445,5ab7f0995542995dae37e9fb,dense_top5,comparison,hard,completed,no,no,1.0,1.0,776,0,7
+447,5ae26fad554299495565da6f,dense_top5,bridge,hard,completed,Russian Ark,Russian Ark,1.0,1.0,685,0,8
+448,5ae0968955429924de1b7105,dense_top5,bridge,hard,completed,late 1960s and early 1970s,1960s and early 1970s,0.0,0.888888888888889,958,0,17
+450,5a7624b85542992db947372c,dense_top5,bridge,hard,completed,"January 18, 1813","January 18, 1813",1.0,1.0,512,0,13
+458,5ae40d405542996836b02c28,dense_top5,bridge,hard,completed,,North Avenue and First Avenue,0.0,0.0,700,0,6
+464,5a7568175542992d0ec05f88,dense_top5,bridge,hard,completed,Serial (Bad) Weddings,Serial,0.0,0.5,390,0,12
+467,5a7265825542997f827839a3,dense_top5,bridge,hard,completed,silver,a silver medal,0.0,0.6666666666666666,1288,0,8
+473,5ae2eb7f55429928c423955b,dense_top5,bridge,hard,completed,Dave Malloy,Dave Malloy,1.0,1.0,1052,0,9
+479,5ae30aa05542992decbdcdd7,dense_top5,bridge,hard,completed,Aaron Allston's Strike Force,Dark Heresy,0.0,0.0,707,0,12
+480,5adf0ae45542992d7e9f9286,dense_top5,bridge,hard,completed,Rabba Main Kya Karoon,Orissa,0.0,0.0,798,0,13
+483,5ab48f245542990594ba9c66,dense_top5,comparison,hard,completed,yes,yes,1.0,1.0,943,0,7
+484,5ae3a1aa5542994393b9e72d,dense_top5,bridge,hard,completed,Lucky,"""Lucky""",1.0,1.0,751,0,8
+487,5a827e8455429940e5e1a8dd,dense_top5,bridge,hard,completed,My Gorgeous Life,My Gorgeous Life,1.0,1.0,636,0,11
+492,5ae0847455429945ae959394,dense_top5,comparison,hard,completed,yes,no,0.0,0.0,554,0,7
+493,5a736f7c5542991f29ee2e18,dense_top5,bridge,hard,completed,Cherokee Nation,The Cherokee Nation,1.0,1.0,1482,0,9
+494,5a7f0be055429930675135fe,dense_top5,bridge,hard,completed,Minette Walters,Minette Walters,1.0,1.0,476,0,9
+497,5ab70c41554299110f219a9d,dense_top5,bridge,hard,completed,John Snow,John Snow,1.0,1.0,876,0,8

@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae4e29855429908b63264a9",
+  "dataset_index": 362,
+  "selected_indices": [
+    8,
+    3,
+    0,
+    2,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "e9021297c99856dba27fa8553a53ab68a0f937959ebddd197b3fd3fd4abd157c",
+  "request_fingerprint": "e36c87e02ce9da5dd716916269445c004d21007368676f1d830623770f9524fb",
+  "status": "completed",
+  "answer": "Culiacán",
+  "raw_output_text": "{\"answer\": \"Culiacán\"}",
+  "response_id": "resp_87e4cd8ccc45f599",
+  "input_tokens": 545,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

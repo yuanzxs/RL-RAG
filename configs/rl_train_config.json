@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    42,
+    413,
+    1211
+  ],
+  "steps_per_seed": 61440,
+  "cost_lambda": 0.1,
+  "eval_every": 2048,
+  "eval_questions": 100,
+  "device": "cpu",
+  "feature_fingerprint": "82da37b5db369663492f18a96aa87aadb474edcd4294c7d66d25b74385e35bde",
+  "training_split": "train",
+  "validation_split": "val",
+  "test_split_used_for_tuning": false
+}

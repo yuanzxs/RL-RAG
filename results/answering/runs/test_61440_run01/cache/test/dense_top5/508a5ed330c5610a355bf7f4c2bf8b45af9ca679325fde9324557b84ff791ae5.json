@@ -1,0 +1,25 @@
+{
+  "question_id": "5a85c3a15542992a431d1b97",
+  "dataset_index": 419,
+  "selected_indices": [
+    8,
+    0,
+    9,
+    1,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "a14376f22caa1d88aaf7bcf17dc32fb663c842fa8da67d87771fcb8c1dc292ac",
+  "request_fingerprint": "508a5ed330c5610a355bf7f4c2bf8b45af9ca679325fde9324557b84ff791ae5",
+  "status": "completed",
+  "answer": "Ubisoft",
+  "raw_output_text": "{\"answer\": \"Ubisoft\"}",
+  "response_id": "resp_aad8bbbfa6b581ac",
+  "input_tokens": 699,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

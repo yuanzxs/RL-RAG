@@ -1,0 +1,22 @@
+{
+  "question_id": "5abe67ae5542991f6610616b",
+  "dataset_index": 365,
+  "selected_indices": [
+    2,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "c49b4ce0d51f7b247ee6a7bb629d58e9c1fcfde2083747f5b0d527d8e7bf6522",
+  "request_fingerprint": "6d5676ece34fcfff492b977997863e1f21e976801b9bce0f6f55cb70a09da715",
+  "status": "completed",
+  "answer": "Seacoast Region",
+  "raw_output_text": "{\"answer\": \"Seacoast Region\"}",
+  "response_id": "resp_9a88b18a0679a19a",
+  "input_tokens": 425,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

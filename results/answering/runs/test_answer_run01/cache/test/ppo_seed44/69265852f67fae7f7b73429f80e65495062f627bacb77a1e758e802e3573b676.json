@@ -1,0 +1,25 @@
+{
+  "question_id": "5a84a65d5542992a431d1a83",
+  "dataset_index": 217,
+  "selected_indices": [
+    6,
+    4,
+    0,
+    9,
+    2
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "2d5f80a3f8c86e68f2fe5f677b24e8ad797dcd6a1e7fdf302e4b67881973ad96",
+  "request_fingerprint": "69265852f67fae7f7b73429f80e65495062f627bacb77a1e758e802e3573b676",
+  "status": "completed",
+  "answer": "University of Texas at Austin",
+  "raw_output_text": "{\"answer\": \"University of Texas at Austin\"}",
+  "response_id": "resp_ab2e7d5cfa6b4e15",
+  "input_tokens": 905,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

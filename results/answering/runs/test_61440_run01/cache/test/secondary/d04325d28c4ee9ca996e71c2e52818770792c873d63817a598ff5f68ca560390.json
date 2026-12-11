@@ -1,0 +1,24 @@
+{
+  "question_id": "5ab84f2c55429934fafe6d54",
+  "dataset_index": 411,
+  "selected_indices": [
+    1,
+    3,
+    6,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "93b1e2e5cf76704fdc55a7cfd0ca0b6c040e5f65a8f7591178e0f144aadb64d5",
+  "request_fingerprint": "d04325d28c4ee9ca996e71c2e52818770792c873d63817a598ff5f68ca560390",
+  "status": "completed",
+  "answer": "Alice's Adventures in Wonderland",
+  "raw_output_text": "{\"answer\": \"Alice's Adventures in Wonderland\"}",
+  "response_id": "resp_b6f5cbee8a3bcbe0",
+  "input_tokens": 422,
+  "cached_input_tokens": 0,
+  "output_tokens": 12
+}

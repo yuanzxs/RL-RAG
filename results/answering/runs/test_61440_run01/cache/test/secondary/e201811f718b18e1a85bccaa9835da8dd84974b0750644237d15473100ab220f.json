@@ -1,0 +1,24 @@
+{
+  "question_id": "5ae6371155429929b0807af1",
+  "dataset_index": 208,
+  "selected_indices": [
+    5,
+    1,
+    2,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "ddcab869ab7fb3346dc3938e8b34ee1e141da35918c9cf7cc517cecaa7fe9da4",
+  "request_fingerprint": "e201811f718b18e1a85bccaa9835da8dd84974b0750644237d15473100ab220f",
+  "status": "completed",
+  "answer": "Amsterdam Polka",
+  "raw_output_text": "{\"answer\": \"Amsterdam Polka\"}",
+  "response_id": "resp_9df66aeb6e47960a",
+  "input_tokens": 544,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

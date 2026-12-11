@@ -1,0 +1,23 @@
+{
+  "question_id": "5ae5ef105542996de7b71a72",
+  "dataset_index": 378,
+  "selected_indices": [
+    7,
+    6,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3c52884283bf71210d955ed453dace849c2a81de2ed2cdfa7b630c24ae5445bc",
+  "request_fingerprint": "5f55e7333901c3287f75413fc9b110307051a49ac0679af0dadfde68f171a251",
+  "status": "completed",
+  "answer": "Book of Judges",
+  "raw_output_text": "{\"answer\": \"Book of Judges\"}",
+  "response_id": "resp_97d28b33527924a3",
+  "input_tokens": 494,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

@@ -1,0 +1,4 @@
+﻿algorithm,seed,actual_timesteps,cost_lambda,mean_return,complete_hit_rate,mean_support_recall,mean_selected_docs,mean_word_tokens,stop_frequency,immediate_stop_frequency,training_seconds
+dqn,42,61440,0.1,1.20908515625,0.848,0.921,4.178,347.942,0.484,0.0,173.062
+dqn,413,61440,0.1,1.18877109375,0.834,0.914,4.262,364.106,0.446,0.0,167.687
+dqn,1211,61440,0.1,1.18393046875,0.828,0.908,4.142,353.458,0.512,0.0,163.328

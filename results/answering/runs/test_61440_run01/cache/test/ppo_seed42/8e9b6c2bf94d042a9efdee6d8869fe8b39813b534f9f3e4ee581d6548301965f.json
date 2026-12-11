@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab283d9554299449642c8d8",
+  "dataset_index": 44,
+  "selected_indices": [
+    7,
+    8,
+    9,
+    2,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "064f770047221ee227c7440cc738f25d614f2b870af3f110cdd87973e872e4a4",
+  "request_fingerprint": "8e9b6c2bf94d042a9efdee6d8869fe8b39813b534f9f3e4ee581d6548301965f",
+  "status": "completed",
+  "answer": "Owensboro, Kentucky",
+  "raw_output_text": "{\"answer\": \"Owensboro, Kentucky\"}",
+  "response_id": "resp_a6fc9c21bbe4bdfe",
+  "input_tokens": 948,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

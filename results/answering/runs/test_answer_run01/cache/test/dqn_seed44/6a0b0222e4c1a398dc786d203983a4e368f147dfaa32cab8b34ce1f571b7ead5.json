@@ -1,0 +1,22 @@
+{
+  "question_id": "5a8b515e55429971feec46bb",
+  "dataset_index": 25,
+  "selected_indices": [
+    7,
+    0
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "1f99c1301ba1f4dd69db1b7dacbef0fc2aac213522444e91b9d78c3b690b12ca",
+  "request_fingerprint": "6a0b0222e4c1a398dc786d203983a4e368f147dfaa32cab8b34ce1f571b7ead5",
+  "status": "completed",
+  "answer": "Red Dead Revolver",
+  "raw_output_text": "{\"answer\": \"Red Dead Revolver\"}",
+  "response_id": "resp_8f7cc7167378fe96",
+  "input_tokens": 338,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

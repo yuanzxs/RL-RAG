@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac516a855429924173fb59d",
+  "dataset_index": 377,
+  "selected_indices": [
+    1,
+    4,
+    2,
+    3,
+    7
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "1f2df2cdb5e43b9f9119786e4edd3471a257a29cfb9e0ca420634eaf0c1f983d",
+  "request_fingerprint": "b4de2103c909ac2fc5a6b90598dfaec56213d786eb9810561ef97308e6165a62",
+  "status": "completed",
+  "answer": "Down to the Bone",
+  "raw_output_text": "{\"answer\":\"Down to the Bone\"}",
+  "response_id": "resp_00862059dac2bb37016b17bcd8b99887d0bbaca8456e319009",
+  "input_tokens": 1182,
+  "cached_input_tokens": 0,
+  "output_tokens": 19
+}

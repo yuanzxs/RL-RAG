@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac0aa955542997d64295a49",
+  "dataset_index": 266,
+  "selected_indices": [
+    5,
+    0,
+    2,
+    8,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "9b99e825bc5203517a6605efa9345cdb6dcc216e197c5c657b0f65efd9ab63bb",
+  "request_fingerprint": "22cdebfd662edde1d693f48a5deee84f6b30b101ebb6521fbe41e90c9d61405c",
+  "status": "completed",
+  "answer": "Innviertel",
+  "raw_output_text": "{\"answer\": \"Innviertel\"}",
+  "response_id": "resp_87ce3e6c4b46766b",
+  "input_tokens": 627,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}

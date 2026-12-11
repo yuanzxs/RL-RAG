@@ -1,0 +1,24 @@
+{
+  "question_id": "5a85c3a15542992a431d1b97",
+  "dataset_index": 419,
+  "selected_indices": [
+    4,
+    8,
+    2,
+    1
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "f5d8e2e51ea3ca277cbcfdfecab17117d3d78f9504db84946f7b18718356b4ec",
+  "request_fingerprint": "c510a2243e4f4ff1d2f5888ff70db0d22e0eefb2e56065a562a76ed851eac1d7",
+  "status": "completed",
+  "answer": "Massive Entertainment",
+  "raw_output_text": "{\"answer\": \"Massive Entertainment\"}",
+  "response_id": "resp_91bee90b8f8a04c3",
+  "input_tokens": 581,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

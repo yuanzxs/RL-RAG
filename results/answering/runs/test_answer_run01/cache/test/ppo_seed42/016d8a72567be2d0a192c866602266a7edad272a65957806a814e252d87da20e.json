@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7a93115542995eb53be86f",
+  "dataset_index": 276,
+  "selected_indices": [
+    2,
+    1,
+    5,
+    6,
+    7
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "3268197939bc82addd6a4dfa28f70a6a774df624327c8e85ee873ce667cc028e",
+  "request_fingerprint": "016d8a72567be2d0a192c866602266a7edad272a65957806a814e252d87da20e",
+  "status": "completed",
+  "answer": "Sinngedichte",
+  "raw_output_text": "{\"answer\": \"Sinngedichte\"}",
+  "response_id": "resp_a32d632cf40349e4",
+  "input_tokens": 528,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

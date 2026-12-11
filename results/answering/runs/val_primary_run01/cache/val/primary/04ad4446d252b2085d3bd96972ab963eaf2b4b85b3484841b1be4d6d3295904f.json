@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae1170855429901ffe4ad73",
+  "dataset_index": 420,
+  "selected_indices": [
+    3,
+    4,
+    5,
+    2,
+    7
+  ],
+  "provider": "openai",
+  "api_style": "responses",
+  "model": "gpt-6-luna",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "918cbf169ea50998d8cb6d1e709e10a0c1fa96d6826b16a7117b55c8912a05c5",
+  "request_fingerprint": "04ad4446d252b2085d3bd96972ab963eaf2b4b85b3484841b1be4d6d3295904f",
+  "status": "completed",
+  "answer": "Mark Gill",
+  "raw_output_text": "{\"answer\":\"Mark Gill\"}",
+  "response_id": "resp_0912b581f489c4f2016b17bcda59a487d0b46e477950aa9b2d",
+  "input_tokens": 771,
+  "cached_input_tokens": 0,
+  "output_tokens": 17
+}

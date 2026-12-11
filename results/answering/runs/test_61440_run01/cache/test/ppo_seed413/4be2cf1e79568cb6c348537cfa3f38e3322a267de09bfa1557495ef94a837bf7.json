@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7a10755542996a35c170b1",
+  "dataset_index": 243,
+  "selected_indices": [
+    2,
+    0,
+    5,
+    3,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "ca2f249fb8cbc31debee9bd480c424f4e06703eab9d635342420fd2796b650b3",
+  "request_fingerprint": "4be2cf1e79568cb6c348537cfa3f38e3322a267de09bfa1557495ef94a837bf7",
+  "status": "completed",
+  "answer": "acidify its surroundings",
+  "raw_output_text": "{\"answer\": \"acidify its surroundings\"}",
+  "response_id": "resp_8b55a7ad8a582abe",
+  "input_tokens": 1298,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

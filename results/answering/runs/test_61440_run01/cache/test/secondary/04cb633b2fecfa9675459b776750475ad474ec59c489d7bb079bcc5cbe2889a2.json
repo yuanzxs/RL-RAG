@@ -1,0 +1,23 @@
+{
+  "question_id": "5ab67aba55429954757d32e7",
+  "dataset_index": 385,
+  "selected_indices": [
+    0,
+    9,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "57152168d93cbca1bdc29ec311109e1276b4a2bf5d169a9e9a66ec39c543e03a",
+  "request_fingerprint": "04cb633b2fecfa9675459b776750475ad474ec59c489d7bb079bcc5cbe2889a2",
+  "status": "completed",
+  "answer": "Imperial Japanese Army",
+  "raw_output_text": "{\"answer\": \"Imperial Japanese Army\"}",
+  "response_id": "resp_82694c9394244eb8",
+  "input_tokens": 520,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

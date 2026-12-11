@@ -1,0 +1,25 @@
+{
+  "question_id": "5abffc0d5542990832d3a1e2",
+  "dataset_index": 335,
+  "selected_indices": [
+    8,
+    6,
+    3,
+    5,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "646534f779ae78fee01b9c46a8e6502f27cc40e61caae03745b38e410559d3e4",
+  "request_fingerprint": "52aaad609f67dfeab8ae992d13e6a374e50e07d9c56141bbe0875d1c80b72fd4",
+  "status": "completed",
+  "answer": "nuclear weapons",
+  "raw_output_text": "{\"answer\": \"nuclear weapons\"}",
+  "response_id": "resp_b7aee4981c9a062b",
+  "input_tokens": 958,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

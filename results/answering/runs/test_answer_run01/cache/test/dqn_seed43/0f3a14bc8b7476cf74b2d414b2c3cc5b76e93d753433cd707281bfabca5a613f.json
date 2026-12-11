@@ -1,0 +1,23 @@
+{
+  "question_id": "5a7e37095542995ed0d166d5",
+  "dataset_index": 129,
+  "selected_indices": [
+    9,
+    3,
+    4
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "c3eacc8a58c0546798ad281c10dcc4b9c5beffe189691f44a46dda5a28aef047",
+  "request_fingerprint": "0f3a14bc8b7476cf74b2d414b2c3cc5b76e93d753433cd707281bfabca5a613f",
+  "status": "completed",
+  "answer": "Sinclair Hill",
+  "raw_output_text": "{\"answer\": \"Sinclair Hill\"}",
+  "response_id": "resp_9b8eb867cb846355",
+  "input_tokens": 276,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

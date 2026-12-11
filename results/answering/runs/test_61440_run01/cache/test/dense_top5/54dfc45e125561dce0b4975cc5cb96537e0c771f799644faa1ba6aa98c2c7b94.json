@@ -1,0 +1,25 @@
+{
+  "question_id": "5a7568175542992d0ec05f88",
+  "dataset_index": 464,
+  "selected_indices": [
+    0,
+    2,
+    6,
+    5,
+    7
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "8eb83d7a2f8445d033113e0c581cc6be8ff9f1a70dcfc6e068f847643c325078",
+  "request_fingerprint": "54dfc45e125561dce0b4975cc5cb96537e0c771f799644faa1ba6aa98c2c7b94",
+  "status": "completed",
+  "answer": "Serial (Bad) Weddings",
+  "raw_output_text": "{\"answer\": \"Serial (Bad) Weddings\"}",
+  "response_id": "resp_aeb1339d82cc8b2d",
+  "input_tokens": 390,
+  "cached_input_tokens": 0,
+  "output_tokens": 12
+}

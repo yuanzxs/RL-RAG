@@ -1,0 +1,25 @@
+{
+  "question_id": "5ae6537c5542991bbc9760c1",
+  "dataset_index": 357,
+  "selected_indices": [
+    2,
+    5,
+    8,
+    9,
+    7
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "786c240f500160e0723fe7dea3bcebb06dd612ddb8e3d20a7ca6d3f4cc5b2d61",
+  "request_fingerprint": "7b54d279324576b4e3c40bcdf02913b06abd732ba4bae86c80a8a55f1c758836",
+  "status": "completed",
+  "answer": "DreamWorks Animation",
+  "raw_output_text": "{\"answer\": \"DreamWorks Animation\"}",
+  "response_id": "resp_8f197dc342d484bc",
+  "input_tokens": 985,
+  "cached_input_tokens": 0,
+  "output_tokens": 9
+}

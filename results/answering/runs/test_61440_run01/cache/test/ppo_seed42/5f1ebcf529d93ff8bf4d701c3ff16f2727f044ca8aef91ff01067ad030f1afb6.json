@@ -1,0 +1,25 @@
+{
+  "question_id": "5a84f5195542994c784dda9d",
+  "dataset_index": 404,
+  "selected_indices": [
+    4,
+    0,
+    8,
+    6,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "30c257787d950d6697b4a7a897ca85c6883b064caff3680f551cf904438b5fa0",
+  "request_fingerprint": "5f1ebcf529d93ff8bf4d701c3ff16f2727f044ca8aef91ff01067ad030f1afb6",
+  "status": "completed",
+  "answer": "Israeli Ambassador to the United States",
+  "raw_output_text": "{\"answer\": \"Israeli Ambassador to the United States\"}",
+  "response_id": "resp_bf452d87314bd6cd",
+  "input_tokens": 619,
+  "cached_input_tokens": 0,
+  "output_tokens": 12
+}

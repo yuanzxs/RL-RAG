@@ -1,0 +1,25 @@
+{
+  "question_id": "5a812cd555429926c1cdacfc",
+  "dataset_index": 288,
+  "selected_indices": [
+    8,
+    0,
+    2,
+    5,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "2f7fdf66945429749d828af061cb8cfabc6e0c692a78c4fb816037cfb332606a",
+  "request_fingerprint": "f6e7e0cc615f9066c2a0c1567a79f181fc8b33bbb24ad5320dbfa09ce395012b",
+  "status": "completed",
+  "answer": "Flaming volcano",
+  "raw_output_text": "{\"answer\": \"Flaming volcano\"}",
+  "response_id": "resp_927d7510c23dea96",
+  "input_tokens": 567,
+  "cached_input_tokens": 0,
+  "output_tokens": 10
+}

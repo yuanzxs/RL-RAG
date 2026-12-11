@@ -1,0 +1,25 @@
+{
+  "question_id": "5ac0aa955542997d64295a49",
+  "dataset_index": 266,
+  "selected_indices": [
+    5,
+    2,
+    0,
+    7,
+    8
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "60fe6431dde38a564acc22713181ea0aab679540e08f19032c162254e99aab31",
+  "request_fingerprint": "6fed5418414ba5df2d4eb3b779549edd8f3a28e5d0ad2b783dedb3008b3b4800",
+  "status": "completed",
+  "answer": "Innviertel region of western Upper Austria",
+  "raw_output_text": "{\"answer\": \"Innviertel region of western Upper Austria\"}",
+  "response_id": "resp_b543d3dc77fbc155",
+  "input_tokens": 596,
+  "cached_input_tokens": 0,
+  "output_tokens": 16
+}

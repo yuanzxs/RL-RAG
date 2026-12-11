@@ -1,0 +1,4 @@
+﻿seed,env_steps_each,dqn_return,ppo_return,dqn_complete_hit_rate,ppo_complete_hit_rate,dqn_mean_docs,ppo_mean_docs,dqn_word_tokens,ppo_word_tokens,dqn_stop_frequency,ppo_stop_frequency
+42,61440,1.20908515625,1.220896875,0.848,0.898,4.178,4.99,347.942,445.704,0.484,0.0
+413,61440,1.18877109375,1.20237890625,0.834,0.862,4.262,4.62,364.106,400.95,0.446,0.222
+1211,61440,1.18393046875,1.2270828125,0.828,0.892,4.142,4.784,353.458,414.508,0.512,0.12

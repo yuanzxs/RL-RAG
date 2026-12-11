@@ -1,0 +1,25 @@
+{
+  "question_id": "5ab5a7f45542997d4ad1f1a5",
+  "dataset_index": 48,
+  "selected_indices": [
+    5,
+    0,
+    7,
+    1,
+    3
+  ],
+  "provider": "maas.bit",
+  "api_style": "responses",
+  "model": "deepseek-v4-flash",
+  "prompt_version": "hotpot_answer_v1",
+  "extractor_version": "json_answer_v1",
+  "prompt_fingerprint": "66f4d547901572e291e414c9e3e4e7dc24081625dc1ccc6ac83dc3560b5515a7",
+  "request_fingerprint": "31309aa00c1468b7c2ea8a7d86c9c759d48319eeb4c665131f4df2651d7d96f5",
+  "status": "completed",
+  "answer": "NASA Astrobiology Institute",
+  "raw_output_text": "{\"answer\": \"NASA Astrobiology Institute\"}",
+  "response_id": "resp_a6411a1a3aaec0e7",
+  "input_tokens": 888,
+  "cached_input_tokens": 0,
+  "output_tokens": 11
+}
