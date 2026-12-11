@@ -9,8 +9,7 @@
 | `configs/` | 数据划分、奖励和训练配置 |
 | `data/raw/`、`data/processed/` | 原始数据与特征缓存 |
 | `models/` | 训练检查点 |
-| [`results/`](results/README.md) | 按 BM25、dense、训练、分析和回答运行分类的结果；逐文件说明见目录 README |
-| [`manual/`](manual/README.md) | 课程规划、过程记录、截图和已填写的人工审核表 |
+| [`results/`]| 按 BM25、dense、训练、分析和回答运行分类的结果；逐文件说明见目录 README |
 | `test/` | 过程测试 |
 
 数据与模型可能较大，`.gitignore` 默认不跟踪这些内容；配置和汇总结果应保存以便复现。
